@@ -144,7 +144,6 @@ html:not(.screen-arch) body{height:auto!important;min-height:100%}
 }
 
 @media (min-width:1024px){#contentful-header#contentful-header#contentful-header .devello-nav-trigger,#contentful-header#contentful-header#contentful-header .devello-nav-trigger *,#contentful-header#contentful-header#contentful-header .devello-contact-button,#contentful-header#contentful-header#contentful-header .devello-contact-button *{font-weight:600!important}}
-#contentful-header#contentful-header#contentful-header .devello-service-subtitle{font-weight:400!important}
 #contentful-header#contentful-header#contentful-header a[href*="/mr-starter/"] .devello-service-subtitle{color:#a76ef8!important}
 #contentful-header#contentful-header#contentful-header a[href*="/mr-pro/"] .devello-service-subtitle{color:#10a0e8!important}
 #contentful-header#contentful-header#contentful-header a[href*="/mr-team/"] .devello-service-subtitle{color:#f75c66!important}
