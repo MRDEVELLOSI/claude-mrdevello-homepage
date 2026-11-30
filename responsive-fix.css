@@ -149,3 +149,6 @@ html:not(.screen-arch) body{height:auto!important;min-height:100%}
 #contentful-header#contentful-header#contentful-header a[href*="/mr-team/"] .devello-service-subtitle{color:#f75c66!important}
 #contentful-header#contentful-header#contentful-header a[href*="/mr-check/"] .devello-service-subtitle{color:#04b84c!important}
 #contentful-header#contentful-header#contentful-header a[href*="/mr-booster/"] .devello-service-subtitle{color:#f2b705!important}
+/* 헤더: 최상단에서는 배경 투명(히어로 효과가 헤더 뒤로 지나감), 스크롤하면 기존처럼 검정, 모바일 메뉴 열면 흰색 */
+#contentful-header.devello-site-header:not(.is-dark){background:transparent!important;box-shadow:none}
+#contentful-header.devello-site-header.devello-menu-open:not(.is-dark){background:#fff!important}

@@ -1,0 +1,47 @@
+/* 철학 히어로 — 워프 줌 (warp.js가 효과 레이어를 만듭니다). 배경은 처음부터 끝까지 흰색 */
+.axp .phw{position:relative;background:#fff!important;overflow-x:clip}
+.axp .phw .axh{position:relative;z-index:3;will-change:transform}
+.phw-fx{position:absolute;left:50%;width:100vw;transform:translateX(-50%);top:-64px;bottom:-360px;overflow:hidden;pointer-events:none;z-index:2}
+.phw-warp{position:absolute;inset:0;opacity:0}
+.phw-s{position:absolute;left:var(--cx);top:var(--cy);border-radius:4px;transform-origin:0 50%;opacity:0;will-change:transform}
+.phw-w{position:absolute;left:var(--cx);top:var(--cy);padding:12px 22px;border-radius:16px;background:#fff;box-shadow:0 20px 40px rgba(17,17,17,.10),inset 0 0 0 2px #e4e5e8;white-space:nowrap;text-align:left;opacity:0;z-index:3;will-change:transform,opacity}
+.phw-w b{display:block;font-size:12px;font-weight:800;letter-spacing:.04em;color:#999}
+.phw-w span{font-size:24px;font-weight:900;color:#111;letter-spacing:-.02em}
+.phw-req{box-shadow:0 20px 40px rgba(17,17,17,.10),inset 0 0 0 2px #f7aa9b}.phw-req b{color:#f0573c}
+.phw-ai span,.phw-bad span{color:#999;text-decoration:line-through;text-decoration-color:#f0573c;text-decoration-thickness:2px}
+.phw-int{box-shadow:0 20px 40px rgba(17,17,17,.10),inset 0 0 0 2px #2f8cf0}.phw-int b{color:#2f8cf0}
+.phw-msg{box-shadow:0 20px 40px rgba(17,17,17,.10),inset 0 0 0 2px #97c5f7}.phw-msg b,.phw-msg span{color:#2f8cf0}
+.phw-key{background:#fcd448;box-shadow:0 20px 40px rgba(17,17,17,.12),inset 0 0 0 2px #fcd448}.phw-key b{color:#111}.phw-key span{font-size:30px}
+.phw-ring{position:absolute;left:var(--bx);top:var(--by);width:700px;height:700px;border-radius:50%;border:4px solid;opacity:0;transform:translate(-50%,-50%) scale(.2)}
+.phw-dot{position:absolute;left:var(--bx);top:var(--by);border-radius:50%;opacity:0;z-index:4}
+.phw-dot.is-sq{border-radius:4px}
+.phw-spark{position:absolute;opacity:0;z-index:4;line-height:0}
+.phw-tag{position:absolute;left:50%;top:84px;padding:9px 18px;border-radius:999px;background:#111;color:#fff;font-size:15px;font-weight:800;white-space:nowrap;opacity:0;transform:translate(-50%,10px);z-index:5}
+
+/* 실행(15초 한 바퀴, 시작 지점은 마지막 장면) */
+.phw.is-run .axh{animation:phw-hero var(--T) var(--D) cubic-bezier(.6,0,.3,1) infinite}
+.phw.is-run .phw-warp{animation:phw-warp var(--T) var(--D) linear infinite}
+.phw.is-run .phw-s{animation-name:phw-s;animation-timing-function:linear;animation-iteration-count:infinite}
+.phw.is-run .phw-w{animation:phw-card var(--T) cubic-bezier(.5,0,.8,.6) infinite}
+.phw.is-run .phw-ring{animation:phw-ring var(--T) cubic-bezier(.2,.7,.3,1) infinite}
+.phw.is-run .phw-dot{animation:phw-burst var(--T) cubic-bezier(.15,.7,.3,1) infinite}
+.phw.is-run .phw-spark{animation:phw-spark var(--T) ease infinite}
+.phw.is-run .phw-tag{animation:phw-tag var(--T) ease infinite}
+.axp .phw.is-run h1 .mk{background-color:transparent;background-image:linear-gradient(#fcd448,#fcd448);background-repeat:no-repeat;background-position:0 0;background-size:0% 100%;transition:none;animation:phw-hl var(--T) var(--D) cubic-bezier(.6,0,.2,1) infinite}
+.phw.is-run .axh-st path{stroke-dashoffset:0!important;animation:none!important}
+.phw.is-run .axh-st svg{animation:phw-st var(--T) var(--D) cubic-bezier(.6,0,.2,1) infinite}
+.phw.is-paused *,.phw.is-paused,.phw.is-hidden *,.phw.is-hidden{animation-play-state:paused!important}
+
+@keyframes phw-hero{0%,27%{transform:scale(1);opacity:1;filter:blur(0)}33%{transform:scale(3.4);opacity:0;filter:blur(8px)}72%{transform:scale(.06);opacity:0;filter:blur(8px)}80%{transform:scale(1.06);opacity:1;filter:blur(0)}84%,100%{transform:scale(1);opacity:1;filter:blur(0)}}
+@keyframes phw-warp{0%,27%{opacity:0}31%,73%{opacity:1}78%,100%{opacity:0}}
+@keyframes phw-s{0%{transform:rotate(var(--a)) translateX(30px) scaleX(.1);opacity:0}20%{opacity:1}100%{transform:rotate(var(--a)) translateX(var(--L)) scaleX(1.4);opacity:0}}
+@keyframes phw-card{0%{transform:translate(-50%,-50%) scale(.08);opacity:0;filter:blur(4px)}2.5%{opacity:1;filter:blur(0)}7%{transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(calc(1.25 * var(--ks)));opacity:1;filter:blur(0)}11%,100%{transform:translate(calc(-50% + var(--x) * 2.3),calc(-50% + var(--y) * 2.3)) scale(calc(3 * var(--ks)));opacity:0;filter:blur(10px)}}
+@keyframes phw-ring{0%{opacity:0;transform:translate(-50%,-50%) scale(.2)}1%{opacity:1;transform:translate(-50%,-50%) scale(.4)}13%,100%{opacity:0;transform:translate(-50%,-50%) scale(2.6)}}
+@keyframes phw-burst{0%{opacity:0;transform:translate(0,0) scale(.2)}1%{opacity:1;transform:translate(0,0) scale(.6)}13%{opacity:1;transform:translate(var(--x),var(--y)) scale(1)}21%,100%{opacity:0;transform:translate(calc(var(--x) * 1.1),calc(var(--y) * 1.1 + 40px)) scale(.8)}}
+@keyframes phw-spark{0%{opacity:0;transform:translate(-50%,-50%) scale(0) rotate(0)}4%{opacity:1;transform:translate(-50%,-50%) scale(1.2) rotate(45deg)}9%{opacity:.6;transform:translate(-50%,-50%) scale(.7) rotate(90deg)}14%{opacity:1;transform:translate(-50%,-50%) scale(1.1) rotate(135deg)}21%,100%{opacity:0;transform:translate(-50%,-50%) scale(0) rotate(180deg)}}
+@keyframes phw-tag{0%,29%{opacity:0;transform:translate(-50%,10px)}33%,72%{opacity:1;transform:translate(-50%,0)}76%,100%{opacity:0;transform:translate(-50%,0)}}
+@keyframes phw-hl{0%,82%{background-size:0% 100%}89%,97%{background-size:100% 100%}100%{background-size:0% 100%}}
+@keyframes phw-st{0%,6%{clip-path:inset(0 100% 0 0)}12%,97%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
+@media (max-width:1023px){.phw-tag{font-size:13px;top:76px}.phw-w{padding:10px 16px;border-radius:14px}.phw-w span{font-size:20px}.phw-ring{width:420px;height:420px}}
+@media (max-width:640px){.phw-tag{display:none}}
+@media (prefers-reduced-motion:reduce){.phw-fx{display:none}}
