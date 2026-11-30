@@ -277,3 +277,67 @@
 }
 .ax .pc-bk .bk-days span.on b{animation:ax_pickb 10s steps(1) infinite}
 @keyframes ax_pickb{0%,70%{color:#222}73%,100%{color:#fff}}
+
+/* PC 컴팩트 (첫 화면 제외) */
+@media (min-width:1024px){
+#__page .axp .ax>section:not(:first-child){padding-top:96px!important;padding-bottom:96px!important}
+#__page .axp .ax [style="height:120px"]{height:64px!important}
+#__page .axp .ax [style="height:80px"]{height:40px!important}
+#__page .axp .ax [style="height:230px"]{height:96px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:64px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 64px"],#__page .axp .ax>section:not(:first-child) [style*="gap:72px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 72px"]{gap:40px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:56px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 56px"]{gap:32px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:40px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 40px"]{gap:28px!important}
+#__page .axp .ax>section:not(:first-child) [style*=";padding:40px;"],#__page .axp .ax>section:not(:first-child) [style*="; padding: 40px;"],#__page .axp .ax>section:not(:first-child) [style*=";padding:36px;"],#__page .axp .ax>section:not(:first-child) [style*="; padding: 36px;"],#__page .axp .ax>section:not(:first-child) [style*=";padding:32px;"],#__page .axp .ax>section:not(:first-child) [style*="; padding: 32px;"]{padding:26px!important}
+#__page .axp .ax>section:not(:first-child) [style*="min-height:260px"],#__page .axp .ax>section:not(:first-child) [style*="min-height: 260px"]{min-height:200px!important}
+#__page#__page .axp .ax>section:not(:first-child) .ts-p64{font-size:52px!important}
+#__page#__page .axp .ax>section:not(:first-child) .ts-p40{font-size:34px!important}
+#__page#__page .axp .ax>section:not(:first-child) .ts-p32{font-size:26px!important;font-weight:600!important}
+#__page#__page .axp .ax>section:not(:first-child) .ts-p24{font-size:20px!important;font-weight:600!important}
+#__page#__page .axp .ax>section:not(:first-child) .ts-p20{font-size:18px!important;font-weight:600!important}
+#__page#__page .axp .ax>section:not(:first-child) .ts-p18,#__page#__page .axp .ax>section:not(:first-child) .ts-18{font-size:16px!important;font-weight:400!important}
+#__page#__page .axp .ax>section:not(:first-child) .ts-p16,#__page#__page .axp .ax>section:not(:first-child) .ts-16{font-size:14px!important}
+#__page#__page .axp .ax>section:not(:first-child) .ts-p16.tw-700,#__page#__page .axp .ax>section:not(:first-child) .ts-16.tw-700,#__page#__page .axp .ax>section:not(:first-child) .ts-14.tw-700,#__page#__page .axp .ax>section:not(:first-child) .ts-p14.tw-700{font-weight:600!important}
+#__page#__page .axp .ax>section:not(:first-child) b,#__page#__page .axp .ax>section:not(:first-child) strong{font-weight:600!important}
+#__page .axp .ax>section:not(:first-child) [style*="font-weight:900"],#__page .axp .ax>section:not(:first-child) [style*="font-weight: 900"]{font-weight:700!important}
+#__page .axp .ax>section:not(:first-child) [style*="font-weight:800"],#__page .axp .ax>section:not(:first-child) [style*="font-weight: 800"]{font-weight:600!important}
+}
+/* 세로 길이 최소화 2차 */
+@media (min-width:1024px){
+#__page .axp .ax>section:not(:first-child){padding-top:80px!important;padding-bottom:80px!important}
+#__page .axp .ax [style="height:120px"]{height:48px!important}
+#__page .axp .ax [style="height:80px"]{height:28px!important}
+#__page .axp .ax [style="height:230px"]{height:72px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:64px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 64px"],#__page .axp .ax>section:not(:first-child) [style*="gap:72px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 72px"],#__page .axp .ax>section:not(:first-child) [style*="gap:120px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 120px"]{gap:32px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:56px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 56px"]{gap:28px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:40px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 40px"]{gap:24px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:32px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 32px"]{gap:20px!important}
+}
+@media (min-width:768px) and (max-width:1023px){
+#__page .axp .ax>section:not(:first-child){padding-top:64px!important;padding-bottom:64px!important}
+#__page .axp .ax [style="height:120px"]{height:40px!important}
+#__page .axp .ax [style="height:80px"]{height:24px!important}
+#__page .axp .ax [style="height:230px"]{height:56px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:64px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 64px"],#__page .axp .ax>section:not(:first-child) [style*="gap:72px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 72px"],#__page .axp .ax>section:not(:first-child) [style*="gap:120px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 120px"]{gap:28px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:56px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 56px"]{gap:24px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:40px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 40px"]{gap:20px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:32px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 32px"]{gap:16px!important}
+}
+@media (max-width:767px){
+#__page .axp .ax>section:not(:first-child){padding-top:44px!important;padding-bottom:44px!important}
+#__page .axp .ax [style="height:120px"]{height:24px!important}
+#__page .axp .ax [style="height:80px"]{height:16px!important}
+#__page .axp .ax [style="height:230px"]{height:32px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:64px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 64px"],#__page .axp .ax>section:not(:first-child) [style*="gap:72px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 72px"],#__page .axp .ax>section:not(:first-child) [style*="gap:120px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 120px"]{gap:28px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:56px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 56px"]{gap:24px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:40px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 40px"]{gap:20px!important}
+#__page .axp .ax>section:not(:first-child) [style*="gap:32px"],#__page .axp .ax>section:not(:first-child) [style*="gap: 32px"]{gap:16px!important}
+}
+@media (max-width:767px){#__page .axp [style*="grid-template-rows"]>div{height:120px!important}}
+@media (max-width:767px){
+#__page .axp .axtl [style*="aspect-ratio:16/9"],#__page .axp .axtl [style*="aspect-ratio: 16 / 9"]{aspect-ratio:auto!important;height:132px!important}
+#__page .axp [style*="grid-template-columns:200px"],#__page .axp [style*="grid-template-columns: 200px"]{padding:12px 16px!important;row-gap:2px!important}
+}
+@media (max-width:767px){
+#__page .axp .axrc{zoom:.84;gap:20px!important}
+#__page .axp [style*="justify-content:center;gap:56px;height:340px"],#__page .axp [style*="justify-content: center; gap: 56px; height: 340px"]{zoom:.75}
+}
