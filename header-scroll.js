@@ -1,0 +1,1 @@
+(function(){var h=document.getElementById('contentful-header');if(!h)return;var on=false;function u(){var s=(window.scrollY||document.documentElement.scrollTop)>8;if(s!==on){on=s;h.classList.toggle('is-dark',s);}}u();window.addEventListener('scroll',u,{passive:true});})();

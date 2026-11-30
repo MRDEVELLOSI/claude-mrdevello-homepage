@@ -122,3 +122,23 @@ html,*{scrollbar-width:thin}
   #__page #ai-build .ai-build__viewport [style*="grid-template-columns: minmax(0, 1fr) 200px"]>div:first-child>[style*="width: 120px"]{width:80%!important}
   #__page #ai-build .ai-build__browser-bar>span:nth-child(4){margin:0 0 0 8px!important;padding:0 10px!important;font-size:11px!important;height:24px!important}
 }
+
+/* 헤더: 끝까지 따라오기(body 높이 고정 해제) + 스크롤 시 검정 전환 */
+html:not(.screen-arch) body{height:auto!important;min-height:100%}
+#contentful-header.devello-site-header{transition:background-color .25s ease,box-shadow .25s ease}
+#contentful-header.devello-site-header .devello-header-logo svg,#contentful-header.devello-site-header .devello-contact-button,#contentful-header .devello-menu-toggle path{transition:color .25s ease,background-color .25s ease,stroke .25s ease}
+#contentful-header.devello-site-header.is-dark{background:#111!important;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+#contentful-header.is-dark .devello-header-logo svg{color:#fff!important}
+#contentful-header.is-dark .devello-header-logo svg [fill="currentColor"]{fill:#fff!important}
+#contentful-header.is-dark .devello-header-logo svg [stroke="currentColor"]{stroke:#fff!important}
+#contentful-header.devello-site-header .devello-header-logo svg *{transition:fill .25s ease,stroke .25s ease}
+#contentful-header.is-dark .devello-contact-button,#contentful-header.is-dark .devello-contact-button *{background:#fff!important;color:#111!important}
+#contentful-header.is-dark .devello-contact-button *{background:transparent!important}
+#contentful-header.is-dark .devello-contact-button:hover{background:#e6e6e6!important}
+#contentful-header.is-dark .devello-menu-toggle path{stroke:#fff!important}
+@media (min-width:1024px){
+  #contentful-header.is-dark .devello-primary-nav>.devello-nav-list>li>.devello-nav-group>.devello-nav-trigger,
+  #contentful-header.is-dark .devello-primary-nav>.devello-nav-list>li>.devello-nav-trigger{color:#fff!important}
+  #contentful-header.is-dark .devello-nav-list>li>.devello-nav-trigger:is(:hover,:focus-visible)::before,#contentful-header.is-dark .devello-nav-group>.devello-nav-trigger:is(:hover,:focus-visible)::before,#contentful-header.is-dark .devello-nav-group[open]>.devello-nav-trigger::before{background:rgba(255,255,255,.14)!important}
+  #contentful-header.is-dark .devello-primary-nav>.devello-nav-list>li>.devello-nav-group>.devello-nav-trigger svg,#contentful-header.is-dark .devello-primary-nav>.devello-nav-list>li>.devello-nav-group>.devello-nav-trigger svg *{stroke:#fff!important;color:#fff!important}
+}
