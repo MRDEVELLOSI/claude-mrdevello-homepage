@@ -45,3 +45,8 @@
 @media (max-width:1023px){.phw-tag{font-size:13px;top:76px}.phw-w{padding:10px 16px;border-radius:14px}.phw-w span{font-size:20px}.phw-ring{width:420px;height:420px}}
 @media (max-width:640px){.phw-tag{display:none}}
 @media (prefers-reduced-motion:reduce){.phw-fx{display:none}}
+/* 1회 재생 후 착지 상태 고정 (3초) */
+.phw.is-done .phw-fx{display:none}
+.phw.is-done .axh{animation:none!important;transform:none!important;opacity:1!important;filter:none!important}
+.axp .phw.is-done h1 .mk{animation:none!important;background-size:100% 100%!important}
+.phw.is-done .axh-st svg{animation:none!important;clip-path:none!important}

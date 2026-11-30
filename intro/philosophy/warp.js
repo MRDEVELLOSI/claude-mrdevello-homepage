@@ -1,9 +1,9 @@
-/* 철학 히어로 — 워프 줌: 흩어진 요구사항이 스쳐 지나가고 '의도한 대로'로 착지 (15초 반복) */
+/* 철학 히어로 — 워프 줌: 흩어진 요구사항이 스쳐 지나가고 '의도한 대로'로 착지 (로드 시 1회, 3초 안에 끝) */
 (() => {
   const sec = document.querySelector('.phw');
   if (!sec) return;
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const T = 15, D = -4.05; // 로드 즉시 워프(27%)부터 시작하고 이어서 반복
+  const T = 3.9, D = -1.05; // 로드 즉시 워프(27%)부터 시작 → 약 3초 뒤 착지 상태로 고정
   const C5 = ['#2f8cf0', '#fcd448', '#f0573c', '#1fa855', '#8b6cf0'];
   // 철학 페이지 본문 문구: 요구사항·AI가 채운 방식·어긋난 결과 ↔ 실제 의도·소통
   const REQ = [['“A를 만들어 주세요”', 'req'], ['객실 예약 서비스 만들어줘', 'req'], ['모든 예약을 1박 단위로 처리', 'ai'], ['A′ 비슷한데 달라요', 'bad'], ['예약할 때 전액 카드 결제', 'ai'],
@@ -81,6 +81,7 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
   sec.style.setProperty('--T', T + 's'); sec.style.setProperty('--D', D + 's');
   sec.classList.add('is-run');
+  setTimeout(() => sec.classList.add('is-done'), 3000);
   // 화면 밖이면 일시정지
   if ('IntersectionObserver' in window) new IntersectionObserver((en) => sec.classList.toggle('is-paused', !en[0].isIntersecting), { rootMargin: '200px 0px' }).observe(sec);
   document.addEventListener('visibilitychange', () => sec.classList.toggle('is-hidden', document.hidden));

@@ -360,3 +360,5 @@ main.q2{background:transparent!important}
 @keyframes phx_scan{0%,44%{top:0;opacity:0}45%{top:0;opacity:1}58%{top:calc(100% - 3px);opacity:1}61%,100%{top:calc(100% - 3px);opacity:0}}
 @media (max-width:767px){#__page .ax .bk-photo .php-search{gap:6px;padding:8px;border-radius:10px;grid-template-columns:1fr 1fr 1fr 1fr 28px}#__page .ax .bk-photo .php-search .php-b{height:18px}#__page .ax .bk-photo .php-round{width:28px!important;height:28px!important}#__page .ax .bk-photo .php-hero{gap:6px}#__page .ax .bk-photo .php-hero .php-b{max-height:16px}}
 @media (prefers-reduced-motion:reduce){#__page .ax .bk-photo .php-sk,#__page .ax .bk-photo .php-scan{display:none}#__page .ax .bk-photo .php-img{animation:none;clip-path:none}}
+/* 철학 '소통에 미쳐 있습니다' 사진: 모바일에서 REC 배지·흰색 라벨 칩 숨김 */
+@media (max-width:767px){#__page .axp [style*="background:rgba(0,0,0,.55);color:#fff;font-size:12px;font-weight:800"],#__page .axp [style*="position:absolute;left:14px;bottom:14px;padding:7px 12px;border-radius:1000px;background:#fff"]{display:none!important}}
