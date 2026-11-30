@@ -27,7 +27,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/intro/philosophy/warp.css?v=2"
+   "href": "/intro/philosophy/warp.css?v=3"
   },
   "inner": null
  },
@@ -43,7 +43,7 @@
   "tag": "script",
   "attrs": {
    "defer": "",
-   "src": "/intro/philosophy/warp.js?v=5"
+   "src": "/intro/philosophy/warp.js?v=6"
   },
   "inner": null
  },
@@ -146,7 +146,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/responsive-fix.css?v=32"
+   "href": "/responsive-fix.css?v=33"
   },
   "inner": null
  },
