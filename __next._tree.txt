@@ -21,7 +21,7 @@
 :HL["/mobile-fit.css?v=3","style"]
 :HL["/tail-motion.css?v=1","style"]
 :HL["/type-system.css?v=4","style"]
-:HL["/responsive-fix.css?v=23","style"]
+:HL["/responsive-fix.css?v=24","style"]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":"(home)","h":48,"c":"$Q2"}]]
-0:{"b":"S9Ut_S-lkHJVhNm4hfhHm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"zOicjtns9f1xL1anNdBkC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
