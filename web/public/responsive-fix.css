@@ -149,8 +149,8 @@ html:not(.screen-arch) body{height:auto!important;min-height:100%}
 #contentful-header#contentful-header#contentful-header a[href*="/mr-team/"] .devello-service-subtitle{color:#f75c66!important}
 #contentful-header#contentful-header#contentful-header a[href*="/mr-check/"] .devello-service-subtitle{color:#04b84c!important}
 #contentful-header#contentful-header#contentful-header a[href*="/mr-booster/"] .devello-service-subtitle{color:#f2b705!important}
-/* 헤더: 최상단에서는 배경 투명(히어로 효과가 헤더 뒤로 지나감), 스크롤하면 기존처럼 검정, 모바일 메뉴 열면 흰색 */
-#contentful-header.devello-site-header:not(.is-dark){background:transparent!important;box-shadow:none}
+/* 헤더: 최상단에서는 흰색(뒤 배경이 비치지 않음), 스크롤하면 검정 */
+#contentful-header.devello-site-header:not(.is-dark){background:#fff!important;box-shadow:none}
 #contentful-header.devello-site-header.devello-menu-open:not(.is-dark){background:#fff!important}
 /* ===== 히어로 그라데이션 번짐: 투명 헤더 뒤(위)와 다음 섹션(아래)까지 은은하게 ===== */
 /* 서비스 5종 — 상품 색으로 */
@@ -185,11 +185,3 @@ main.q2{background:transparent!important}
 #contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"],#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"] *{color:#9B5CFF!important}#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"] svg,#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"] svg *{stroke:#9B5CFF!important}
 #contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"],#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"] *{color:#0A9A68!important}#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"] svg,#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"] svg *{stroke:#0A9A68!important}
 
-/* 메인 섹션 제목 통일 */
-#__page#__page .mh-t1,#__page#__page .mh-t2{line-height:1.32!important;letter-spacing:-.035em!important}
-/* 메인 히어로 주제 칩: 모바일 2열 박스 */
-@media (max-width:767px){
-  #__page .devello-brief-topics{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important;width:100%;max-width:360px;margin-left:auto;margin-right:auto}
-  #__page .devello-brief-topics>button{width:100%;min-height:42px;padding:8px 10px!important;border-radius:12px!important;justify-content:center;text-align:center;white-space:nowrap}
-  #__page .devello-brief-topics>button:last-child:nth-child(odd){grid-column:1/-1}
-}
