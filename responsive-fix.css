@@ -185,3 +185,11 @@ main.q2{background:transparent!important}
 #contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"],#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"] *{color:#9B5CFF!important}#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"] svg,#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"] svg *{stroke:#9B5CFF!important}
 #contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"],#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"] *{color:#0A9A68!important}#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"] svg,#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"] svg *{stroke:#0A9A68!important}
 
+/* 메인 섹션 제목 통일 */
+#__page#__page .mh-t1,#__page#__page .mh-t2{line-height:1.32!important;letter-spacing:-.035em!important}
+/* 메인 히어로 주제 칩: 모바일 2열 박스 */
+@media (max-width:767px){
+  #__page .devello-brief-topics{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important;width:100%;max-width:360px;margin-left:auto;margin-right:auto}
+  #__page .devello-brief-topics>button{width:100%;min-height:42px;padding:8px 10px!important;border-radius:12px!important;justify-content:center;text-align:center;white-space:nowrap}
+  #__page .devello-brief-topics>button:last-child:nth-child(odd){grid-column:1/-1}
+}

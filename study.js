@@ -205,7 +205,7 @@
   const overhead=form.offsetHeight-field.offsetHeight+brief.offsetHeight-form.offsetHeight;
   const introSpace=sideBySide?0:intro.offsetHeight+parseFloat(getComputedStyle(brief).marginTop);
   const available=viewport-chrome-padding-overhead-introSpace-2;
-  const desired=Math.min(innerWidth<=600?220:280,Math.max(144,viewport*.27));
+  const desired=Math.min(innerWidth<=600?112:280,Math.max(innerWidth<=600?96:144,viewport*.27));
   const next=Math.max(48,Math.floor(Math.min(desired,available)));
   if(field.style.height!==next+'px')field.style.height=next+'px';
  }
