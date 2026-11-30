@@ -91,3 +91,10 @@
   /* WHY 상단 아래쪽 3D 아이콘이 섹션 경계에서 잘리지 않게 */
   #__page .wy-hero .wy-deco-3,#__page .wy-hero .wy-deco-4{top:auto!important;bottom:20px!important;width:110px!important;height:auto!important}
 }
+
+/* 스크롤바: 얇은 검정, 배경 투명 */
+html{scrollbar-color:#111 transparent}
+html,*{scrollbar-width:thin}
+::-webkit-scrollbar{width:6px;height:6px;background:transparent}
+::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:transparent}
+::-webkit-scrollbar-thumb{background:#111;border-radius:999px}
