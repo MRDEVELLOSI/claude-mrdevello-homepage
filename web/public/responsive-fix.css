@@ -285,3 +285,7 @@ main.q2{background:transparent!important}
 @media (max-width:1023px){#__page#__page#__page .axp .phw .axh p.ts-p24,#__page#__page#__page .axp .phw .axh p.ts-p24 .mk{font-size:22px!important;font-weight:700!important}#__page .axp .phw .phw-tag{font-size:12px!important}}
 @media (max-width:767px){#__page#__page#__page .axp .phw .axh p.ts-p24,#__page#__page#__page .axp .phw .axh p.ts-p24 .mk{font-size:18px!important}}
 #__page .axp .ax .pc-bk .bk-brand em{font-size:16px!important;font-weight:700!important}
+/* 스타일 가이드 정렬: /intro/story — 섹션 상단 여백 88/64/48 */
+#__page .st-closing,#__page .st-cta-sec{padding-top:88px!important}
+@media (max-width:1023px){#__page .st-closing,#__page .st-cta-sec{padding-top:64px!important}}
+@media (max-width:767px){#__page .st-closing,#__page .st-cta-sec{padding-top:48px!important}}
