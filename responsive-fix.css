@@ -142,3 +142,6 @@ html:not(.screen-arch) body{height:auto!important;min-height:100%}
   #contentful-header.is-dark .devello-nav-list>li>.devello-nav-trigger:is(:hover,:focus-visible)::before,#contentful-header.is-dark .devello-nav-group>.devello-nav-trigger:is(:hover,:focus-visible)::before,#contentful-header.is-dark .devello-nav-group[open]>.devello-nav-trigger::before{background:rgba(255,255,255,.14)!important}
   #contentful-header.is-dark .devello-primary-nav>.devello-nav-list>li>.devello-nav-group>.devello-nav-trigger svg,#contentful-header.is-dark .devello-primary-nav>.devello-nav-list>li>.devello-nav-group>.devello-nav-trigger svg *{stroke:#fff!important;color:#fff!important}
 }
+
+@media (min-width:1024px){#contentful-header#contentful-header#contentful-header .devello-nav-trigger,#contentful-header#contentful-header#contentful-header .devello-nav-trigger *,#contentful-header#contentful-header#contentful-header .devello-contact-button,#contentful-header#contentful-header#contentful-header .devello-contact-button *{font-weight:600!important}}
+#contentful-header#contentful-header .devello-service-subtitle{color:#10a0e8!important}
