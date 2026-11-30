@@ -328,3 +328,6 @@ main.q2{background:transparent!important}
 #__page#__page .axp .axtl>[class*="axtl-o"]:not(.axtl-o1){margin-top:40px}
 #__page .axp .axtl [style*="aspect-ratio:16/9"],#__page .axp .axtl [style*="aspect-ratio: 16 / 9"]{height:96px!important}
 }
+/* 대표이야기 02: 건축↔IT 비교 카드 묶음 사이 간격 (태블릿·모바일) */
+@media (max-width:1279px){#__page .st-sim .st-sim-cols{row-gap:24px!important}}
+@media (max-width:767px){#__page .st-sim .st-sim-cols{row-gap:16px!important}}
