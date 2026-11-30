@@ -21,7 +21,7 @@
   const ovR = document.createElement('div'); ovR.className = 'wd-ov';
   const ovL = document.createElement('div'); ovL.className = 'wd-ov';
   const fx = (cls, html, css) => { const e = document.createElement('div'); e.className = 'wd-fx ' + cls; e.innerHTML = html; Object.assign(e.style, css); return e; };
-  const arrow = fx('', `<svg viewBox="0 0 400 200" width="270" height="135"><path d="M20 20 L380 182" stroke="#111" stroke-width="7" stroke-linecap="round"/><path d="M380 182 L346 176 M380 182 L366 150" stroke="#111" stroke-width="7" stroke-linecap="round"/><path d="M20 20 l30 -6 l-10 26 z" fill="${C[1]}"/></svg>`, { left: '-270px', top: '-130px' });
+  const arrow = fx('', `<svg viewBox="0 0 400 200" width="270" height="135"><path d="M20 20 L380 182" stroke="#111" stroke-width="7" stroke-linecap="round"/><path d="M346.1 184.2 L380 182 L359.2 155.1" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M25.5 22.5 L5.1 28.7 M25.5 22.5 L16.6 3.1 M40.1 29 L19.7 35.2 M40.1 29 L31.2 9.7" fill="none" stroke="${C[1]}" stroke-width="6" stroke-linecap="round"/></svg>`, { left: '-267px', top: '-127px' });
   const mag = fx('wd-mag', [0, 1, 2, 3, 4, 2, 1, 0, 3].map((k) => `<span style="background:${C[k]}"></span>`).join(''), { left: '110px', top: '60px' });
   const DOCS = ['기획서', '화면설계', '개발문서', 'QA 리포트'], DC = [C[0], C[1], C[3], C[4]];
   const docs = DOCS.map((n, j) => fx('', `<div class="wd-doc" style="--c:${DC[j]};${j === 1 ? '--t:#9a6c00;' : ''}left:0;top:0"><b>${n}</b></div>`, { left: (-250 + j * 120) + 'px', top: (-170 + j * 46) + 'px' }));
