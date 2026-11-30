@@ -190,3 +190,26 @@
 #__page .axp [style*="position:relative;height:380px"]>div{padding:16px 14px!important;border-radius:16px!important;max-height:150px!important;overflow:hidden!important}
 #__page .axp [style*="position:relative;height:380px"]>div:last-child{grid-column:1/-1}
 }
+/* 굵기 덜어내기 + 한 단계 축소 (첫 화면 제외) */
+@media (max-width:1023px){
+#__page#__page .axp .ax>section:not(:first-child) .ts-m18,#__page#__page .axp .ax>section:not(:first-child) .ts-t18,#__page#__page .axp .ax>section:not(:first-child) .ts-18,#__page#__page .axp .ax>section:not(:first-child) .ts-m16,#__page#__page .axp .ax>section:not(:first-child) .ts-16{font-weight:400!important}
+#__page#__page .axp .ax>section:not(:first-child) .ts-m14.tw-700,#__page#__page .axp .ax>section:not(:first-child) .ts-14.tw-700,#__page#__page .axp .ax>section:not(:first-child) .ts-m12.tw-700{font-weight:600!important}
+#__page#__page .axp .ax>section:not(:first-child) b,#__page#__page .axp .ax>section:not(:first-child) strong{font-weight:600!important}
+#__page .axp .ax>section:not(:first-child) [style*="font-weight:900"],#__page .axp .ax>section:not(:first-child) [style*="font-weight: 900"]{font-weight:700!important}
+#__page .axp .ax>section:not(:first-child) [style*="font-weight:800"],#__page .axp .ax>section:not(:first-child) [style*="font-weight: 800"]{font-weight:600!important}
+}
+@media (max-width:767px){
+#__page#__page .axp .ax>section:not(:first-child) .ts-m22{font-size:18px!important;font-weight:600!important}
+#__page#__page .axp .ax>section:not(:first-child) .ts-m18,#__page#__page .axp .ax>section:not(:first-child) .ts-18{font-size:14px!important}
+#__page .axp .ax>section:not(:first-child) [style*="font-size:20px"][style*="900"]{font-size:18px!important}
+}
+@media (min-width:768px) and (max-width:1023px){
+#__page#__page .axp .ax>section:not(:first-child) .ts-t26{font-size:20px!important;font-weight:600!important}
+#__page#__page .axp .ax>section:not(:first-child) .ts-t22{font-size:18px!important;font-weight:600!important}
+}
+@media (max-width:767px){
+#__page#__page .axp .ax>section:not(:first-child) .ts-m18.ts-p20,#__page#__page .axp .ax>section:not(:first-child) .ts-m18.ts-p24{font-size:16px!important;font-weight:600!important}
+}
+@media (min-width:768px) and (max-width:1023px){
+#__page#__page .axp .ax>section:not(:first-child) .ts-t18.ts-p20,#__page#__page .axp .ax>section:not(:first-child) .ts-t22.ts-p20,#__page#__page .axp .ax>section:not(:first-child) .ts-t22.ts-p24{font-weight:600!important}
+}
