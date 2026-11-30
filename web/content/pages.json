@@ -135,7 +135,7 @@
   "slug": "portfolio-powder-room",
   "route": "/portfolio/powder-room/",
   "title": "파우더룸 · 1차 · 2차 · 3차 개발, 유지보수 | 미스터디벨로",
-  "description": "파우더룸은 화장품 리뷰와 체험단, 랭킹·어워드, 매거진이 모이는 뷰티 커뮤니티 앱입니다. 사용자는 체험단 이벤트에 참여해 미션을 제출하고, 공감지수와 등급을 쌓으며 오픈룸에서 나만의 파우더룸을 꾸밀 수 있습니다.",
+  "description": "파우더룸은 화장품 리뷰와 체험단, 랭킹·어워드, 매거진이 모이는 뷰티 커뮤니티 앱입니다. 월·수·금 열리는 체험단에 신청해 채널별 미션을 제출하고, 룸메 리뷰 기반 랭킹과 어워드, 오픈룸·매거진, 포인트로 이용하는 공감몰까지 하나의 앱에서 이어집니다.",
   "ogImage": "/portfolio/powder-room/og.jpg",
   "icon": null,
   "bodyClass": "ph-body-page portfolio-detail",
