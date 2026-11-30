@@ -55,3 +55,5 @@
   .wy-dots .wd-l{left:2%!important}
   .wy-dots .wd-r{left:52%!important}
 }
+.wy-page .wy-hero .wy-hs-m{display:none}
+@media (max-width:767px){.wy-page .wy-hero .wy-hs-pc{display:none}.wy-page .wy-hero .wy-hs-m{display:inline}.wy-page .wy-hero .wy-hs-m br{display:inline}}
