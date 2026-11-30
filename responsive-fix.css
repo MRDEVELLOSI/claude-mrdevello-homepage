@@ -179,3 +179,8 @@ main.pd-page .pd-hero::before{content:"";position:absolute;left:0;right:0;top:-6
 /* 문의하기 — 왼쪽 위 빛이 헤더 뒤까지 */
 main.q2 .q2-sec{overflow:visible!important;overflow-x:clip!important}
 main.q2{background:transparent!important}
+/* 헤더: 현재 메뉴 하단 보더 */
+@media (min-width:1024px){
+  #contentful-header .devello-nav-trigger.is-current::after{content:"";position:absolute;left:13px;right:13px;bottom:0;height:2px;border-radius:2px;background:#111;pointer-events:none}
+  #contentful-header.is-dark .devello-nav-trigger.is-current::after{background:#fff}
+}
