@@ -147,3 +147,5 @@
 .axp.sr-on .axlogo.sr .axlogo-mark{opacity:0;transform:scale(.55) rotate(-4deg);transition:opacity .35s ease .2s,transform .8s cubic-bezier(.34,1.56,.64,1) .2s}
 .axp.sr-on .axlogo.sr.is-in .axlogo-mark{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.axp.sr-on .axlogo.sr .axlogo-mark{opacity:1;transform:none;transition:none}.axp.sr-on .sr{opacity:1;transform:none;transition:none}.axp.sr-on .sr .mk{background-size:100% 100%}}
+
+@media (max-width:1023px){.axp .ax>section:first-child{box-sizing:border-box;min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);display:flex;flex-direction:column;justify-content:center}}
