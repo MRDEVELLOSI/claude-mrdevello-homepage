@@ -289,3 +289,5 @@ main.q2{background:transparent!important}
 #__page .st-closing,#__page .st-cta-sec{padding-top:88px!important}
 @media (max-width:1023px){#__page .st-closing,#__page .st-cta-sec{padding-top:64px!important}}
 @media (max-width:767px){#__page .st-closing,#__page .st-cta-sec{padding-top:48px!important}}
+/* WHY 히어로 도식 라벨: 2줄일 때 아래 잘림 방지 — 무대 바닥 기준으로 붙임 */
+@media (max-width:1279px){#__page .wy-dots .wd-lab{top:auto!important;bottom:6px!important}}
