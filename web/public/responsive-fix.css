@@ -179,8 +179,9 @@ main.pd-page .pd-hero::before{content:"";position:absolute;left:0;right:0;top:-6
 /* 문의하기 — 왼쪽 위 빛이 헤더 뒤까지 */
 main.q2 .q2-sec{overflow:visible!important;overflow-x:clip!important}
 main.q2{background:transparent!important}
-/* 헤더: 현재 메뉴 하단 보더 */
-@media (min-width:1024px){
-  #contentful-header .devello-nav-trigger.is-current::after{content:"";position:absolute;left:13px;right:13px;bottom:calc(50% - 16px);height:2px;border-radius:2px;background:#111;pointer-events:none}
-  #contentful-header.is-dark .devello-nav-trigger.is-current::after{background:#fff}
-}
+/* 헤더: 현재 메뉴는 메뉴별 컬러로 (흰·검정 배경 모두 대비 3.4:1 이상) */
+#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="ABOUT"],#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="ABOUT"] *{color:#F0562A!important}#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="ABOUT"] svg,#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="ABOUT"] svg *{stroke:#F0562A!important}
+#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="SERVICE"],#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="SERVICE"] *{color:#2F7BFF!important}#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="SERVICE"] svg,#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="SERVICE"] svg *{stroke:#2F7BFF!important}
+#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"],#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"] *{color:#9B5CFF!important}#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"] svg,#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="PORTFOLIO"] svg *{stroke:#9B5CFF!important}
+#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"],#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"] *{color:#0A9A68!important}#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"] svg,#contentful-header#contentful-header#contentful-header .devello-nav-trigger.is-current[data-cur="CONTENT"] svg *{stroke:#0A9A68!important}
+
