@@ -27,13 +27,13 @@
     if (reduceMQ.matches || !words.length) {
       paint(words[0] || '', 0);
     } else {
-      let w = 0, n = words[0].length, del = false, hold = 18;
+      let w = 0, n = words[0].length, del = false, hold = 18, pin = false;
       paint(words[0], 0);
       const tick = () => {
         const word = words[w];
         if (hold > 0) { hold--; }
         else if (!del) {
-          if (n < word.length) n++; else { del = true; hold = 18; }
+          if (n < word.length) n++; else { del = true; hold = pin ? 45 : 18; pin = false; }
         } else if (n > 0) n--;
         else { del = false; w = (w + 1) % words.length; hold = 3; }
         paint(words[w].slice(0, n), w);
@@ -43,7 +43,23 @@
         clearInterval(timer);
         if (!document.hidden) timer = setInterval(tick, 90);
       });
+      /* 칩 클릭: 아래로 이동하지 않고 최상단 문구를 해당 단어로 바로 바꿈 */
+      chips.forEach((c, i) => c.addEventListener('click', (e) => {
+        e.preventDefault();
+        clearInterval(timer);
+        w = i; n = 0; del = false; hold = 0; pin = true;
+        paint('', w);
+        timer = setInterval(tick, 90);
+      }));
     }
+    /* 모션 줄이기 환경: 클릭 즉시 단어 교체 */
+    if (reduceMQ.matches && words.length) {
+      chips.forEach((c, i) => c.addEventListener('click', (e) => { e.preventDefault(); paint(words[i], i); }));
+    }
+    chips.forEach((c) => {
+      c.setAttribute('role', 'button');
+      c.addEventListener('keydown', (e) => { if (e.key === ' ') { e.preventDefault(); c.click(); } });
+    });
   }
 
   /* ---------- 03 퀄리티: mrdevello.com 메인 캐러셀과 동일 동작 ---------- */

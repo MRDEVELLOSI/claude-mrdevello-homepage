@@ -17,11 +17,11 @@
 .wy-dots .wd-ov{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0}
 .wy-dots .wd-fx{position:absolute;opacity:0;transition:opacity .5s .35s,transform .7s .3s cubic-bezier(.2,.8,.2,1)}
 .wy-dots .wd-fx.is-on{opacity:1}
-.wy-dots .wd-lab{position:absolute;padding:8px 16px;border-radius:999px;font-size:15px;font-weight:800;white-space:nowrap;transform:translateX(-50%);transition:opacity .35s}
+.wy-dots .wd-lab{position:absolute;z-index:40;padding:8px 16px;border-radius:999px;font-size:15px;font-weight:800;white-space:nowrap;transform:translateX(-50%);transition:opacity .35s}
 .wy-dots .wd-lab.is-fade{opacity:0}
 .wy-dots .wd-l{background:#f1f2f4;color:#888;text-decoration:line-through;text-decoration-color:#f0573c;text-decoration-thickness:2px}
 .wy-dots .wd-r{background:#111;color:#fff}
-.wy-dots .wd-path{position:absolute;overflow:visible}
+.wy-dots .wd-path{position:absolute;overflow:visible;z-index:35}
 /* 과녁 화살 · 돋보기 · 문서 · 체크 */
 .wd-doc{position:absolute;width:190px;height:250px;border-radius:18px;background:#fff;box-shadow:0 16px 34px rgba(17,17,17,.1),inset 0 0 0 2px var(--c)}
 .wd-doc b{position:absolute;left:18px;top:16px;font-size:15px;font-weight:900;color:var(--t,var(--c))}

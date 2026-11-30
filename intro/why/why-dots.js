@@ -28,9 +28,13 @@
   const chk = fx('wd-chk', '✓', { left: '150px', top: '-70px' });
   const speed = fx('', C.map((c, j) => `<span class="wd-speed" style="left:${-380 + j * 70}px;top:${150 + j * 6}px;width:${60 - j * 6}px;background:${tint(c, .5)}"></span>`).join(''), { left: '0', top: '0' });
   const sand = fx('wd-sand', '⏳', { left: '150px', top: '120px' });
-  docs.forEach((d) => ovR.append(d)); [arrow, mag, chk, speed].forEach((e) => ovR.append(e)); ovL.append(sand);
-  // 문서 카드는 점 뒤에
-  st.prepend(ovR); st.append(ovL);
+  // 레이어 순서(z-index): 속도선(1) < 회색 점(2) < 모래시계(3) < 문서 카드 j(10+2j) < 카드 j의 점(11+2j) < 기본 색 점(20) < 화살·돋보기·체크(30) < 점선(35) < 라벨(40)
+  const ovT = document.createElement('div'); ovT.className = 'wd-ov';
+  const ovD = docs.map((d, j) => { const o = document.createElement('div'); o.className = 'wd-ov'; o.style.zIndex = 10 + 2 * j; o.append(d); return o; });
+  ovR.append(speed); [arrow, mag, chk].forEach((e) => ovT.append(e)); ovL.append(sand);
+  ovR.style.zIndex = 1; ovL.style.zIndex = 3; ovT.style.zIndex = 30;
+  gd.forEach((e) => { e.style.zIndex = 2; });
+  st.prepend(ovR); st.append(ovL, ...ovD, ovT);
   const labL = document.createElement('span'); labL.className = 'wd-lab wd-l';
   const labR = document.createElement('span'); labR.className = 'wd-lab wd-r';
   const path = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); path.setAttribute('class', 'wd-path');
@@ -64,9 +68,9 @@
   };
   const draw = (i) => {
     const g = geo(); const sm = small(); g.xr0 = g.xr; g.xr += (sm ? [0, 0, -20, -40, -30] : [0, -20, -110, -170, -120])[i] * g.s; g.sr = sm ? g.s * .82 : g.s; const pts = shapes[i](); const gp = gshapes[i](g.gw / g.s, g.gh / g.s);
-    cd.forEach((e, k) => { const [x, y, sz, c, o] = pts[k]; const z = sz * g.sr; e.style.width = e.style.height = z + 'px'; e.style.background = c; e.style.opacity = o; e.style.transform = `translate(${g.xr + x * g.sr - z / 2}px,${g.cy + y * g.sr - z / 2}px)`; e.style.transitionDelay = reduce ? '0s' : (k % 24) * 14 + 'ms'; });
+    cd.forEach((e, k) => { const [x, y, sz, c, o] = pts[k]; const z = sz * g.sr; e.style.zIndex = i === 3 ? 11 + 2 * Math.min(3, Math.floor(k / 30)) : 20; e.style.width = e.style.height = z + 'px'; e.style.background = c; e.style.opacity = o; e.style.transform = `translate(${g.xr + x * g.sr - z / 2}px,${g.cy + y * g.sr - z / 2}px)`; e.style.transitionDelay = reduce ? '0s' : (k % 24) * 14 + 'ms'; });
     gd.forEach((e, k) => { const [x, y, sz, o] = gp[k]; const z = sz * g.s; e.style.width = e.style.height = z + 'px'; e.style.background = '#d4d6db'; e.style.opacity = o; e.style.transform = `translate(${g.xl + x * g.s - z / 2}px,${g.cy + y * g.s - z / 2}px)`; e.style.transitionDelay = reduce ? '0s' : (k % 10) * 20 + 'ms'; });
-    ovR.style.transform = `translate(${g.xr}px,${g.cy}px) scale(${g.sr})`; ovL.style.transform = `translate(${g.xl}px,${g.cy}px) scale(${g.s})`;
+    ovR.style.transform = ovT.style.transform = `translate(${g.xr}px,${g.cy}px) scale(${g.sr})`; ovD.forEach((o) => { o.style.transform = ovR.style.transform; }); ovL.style.transform = `translate(${g.xl}px,${g.cy}px) scale(${g.s})`;
     arrow.classList.toggle('is-on', i === 1); mag.classList.toggle('is-on', i === 2); docs.forEach((d) => d.classList.toggle('is-on', i === 3));
     chk.classList.toggle('is-on', i === 4); speed.classList.toggle('is-on', i === 4); sand.classList.toggle('is-on', i === 4);
     const ly = small() ? g.labY - 14 : g.labY;
