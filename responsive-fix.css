@@ -202,3 +202,49 @@ main.q2{background:transparent!important}
 }
 /* 메인 증명 섹션 서브텍스트: 모바일 숨김 */
 @media (max-width:767px){#__page #proof-sections .pf-lead{display:none!important}}
+/* 메인 ⑤ 좋은 개발사의 기준: 모바일 컴팩트 */
+@media (max-width:767px){
+  #__page #development-standard .std__inner{padding-top:44px!important;padding-bottom:44px!important;gap:24px!important}
+  #__page #development-standard .std__side{gap:12px!important}
+  #__page #development-standard .std__lead{font-size:14px!important;line-height:1.6!important}
+  #__page #development-standard .std__blog{margin-top:12px!important}
+  #__page #development-standard .std__link{height:40px!important;min-height:0!important}
+  #__page #development-standard .std__row{padding-top:14px!important;padding-bottom:14px!important;gap:12px!important}
+  #__page#__page #development-standard .std__no{font-size:22px!important}
+  #__page#__page #development-standard .std__t{font-size:17px!important}
+  #__page #development-standard .std__img-wrap{width:44px!important;height:44px!important}
+  #__page #development-standard .std__img{width:44px!important;height:44px!important}
+}
+/* 메인 섹션 세로 여백 통일·축소 (PC 88 / 태블릿 64 / 모바일 48) */
+#__page #ai-build .ai-build__inner,#__page #why .why__inner,#__page #five-questions .fq__inner,#__page #development-standard .std__inner,#__page #proof-sections section.pf,#__page section#last-cta.ls{padding-top:88px!important;padding-bottom:88px!important}
+@media (max-width:1023px){#__page #ai-build .ai-build__inner,#__page #why .why__inner,#__page #five-questions .fq__inner,#__page #development-standard .std__inner,#__page #proof-sections section.pf,#__page section#last-cta.ls{padding-top:64px!important;padding-bottom:64px!important}}
+@media (max-width:767px){#__page #ai-build .ai-build__inner,#__page #why .why__inner,#__page #five-questions .fq__inner,#__page #development-standard .std__inner,#__page #proof-sections section.pf,#__page section#last-cta.ls{padding-top:48px!important;padding-bottom:48px!important}}
+/* 메인 내부 큰 간격 축소 */
+#__page #five-questions .sub{margin-top:48px!important}
+#__page #five-questions .close{margin-top:40px!important}
+#__page #proof-sections .pf-intro{margin-bottom:56px!important}
+#__page #last-cta .ls-svcs{margin-top:80px!important}
+#__page #last-cta .ls-cta{margin-top:72px!important}
+#__page #last-cta .ls-cta__in{padding-top:56px!important;padding-bottom:56px!important}
+@media (max-width:1023px){#__page #last-cta .ls-cta__in{padding-top:44px!important;padding-bottom:44px!important}#__page #last-cta .ls-cta__grid{gap:32px!important}}
+/* 메인 ⑩ 마지막 CTA: 모바일 컴팩트 */
+@media (max-width:767px){
+  #__page #five-questions .sub{margin-top:36px!important}
+  #__page #proof-sections .pf-intro{margin-bottom:36px!important}
+  #__page #last-cta .ls-intro{margin-bottom:24px!important}
+  #__page #last-cta .ls-card{padding:16px 18px!important;gap:8px!important}
+  #__page #last-cta .ls-card__top img{width:40px!important;height:40px!important}
+  #__page #last-cta .ls-way{margin-top:10px!important;padding:16px 20px!important}
+  #__page #last-cta .ls-svcs{margin-top:40px!important}
+  #__page #last-cta .ls-sub{margin-bottom:20px!important}
+  #__page #last-cta .ls-svc{padding:10px 6px!important;gap:6px!important}
+  #__page #last-cta .ls-svc__top img,#__page #last-cta .ls-svc__top svg{width:32px!important;height:32px!important}
+  #__page #last-cta .ls-det{padding:18px!important;gap:12px!important}
+  #__page #last-cta .ls-det__a{height:44px!important}
+  #__page #last-cta .ls-cta{margin-top:40px!important}
+  #__page #last-cta .ls-cta__in{padding:28px 20px!important}
+  #__page #last-cta .ls-cta__grid{gap:22px!important}
+  #__page #last-cta .ls-cta__l{gap:14px!important}
+  #__page #last-cta .ls-cta__card{padding:20px!important;gap:10px!important}
+  #__page #last-cta .ls-cta__btn{height:48px!important}
+}
