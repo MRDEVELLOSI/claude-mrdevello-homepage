@@ -3,7 +3,7 @@
   const sec = document.querySelector('.phw');
   if (!sec) return;
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const T = 15, D = -13.6; // 로드 시 마지막 장면(형광펜·폭죽)부터 보이고 이어서 반복
+  const T = 15, D = -4.05; // 로드 즉시 워프(27%)부터 시작하고 이어서 반복
   const C5 = ['#2f8cf0', '#fcd448', '#f0573c', '#1fa855', '#8b6cf0'];
   // 철학 페이지 본문 문구: 요구사항·AI가 채운 방식·어긋난 결과 ↔ 실제 의도·소통
   const REQ = [['“A를 만들어 주세요”', 'req'], ['예약 서비스 만들어줘', 'req'], ['모든 예약을 1시간으로 처리', 'ai'], ['A′ 비슷한데 달라요', 'bad'], ['예약할 때 카드 선결제', 'ai'],
