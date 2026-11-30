@@ -3,7 +3,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/study.css?v=d9481bc169"
+   "href": "/study.css?v=d9481bc170"
   },
   "inner": null
  },
@@ -27,7 +27,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/intro/why/why-dots.css?v=3"
+   "href": "/intro/why/why-dots.css?v=5"
   },
   "inner": null
  },
@@ -35,7 +35,7 @@
   "tag": "script",
   "attrs": {
    "defer": "",
-   "src": "/intro/why/why.js?v=6"
+   "src": "/intro/why/why.js?v=8"
   },
   "inner": null
  },
@@ -43,7 +43,7 @@
   "tag": "script",
   "attrs": {
    "defer": "",
-   "src": "/intro/why/why-dots.js?v=5"
+   "src": "/intro/why/why-dots.js?v=6"
   },
   "inner": null
  },

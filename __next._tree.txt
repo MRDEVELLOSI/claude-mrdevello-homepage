@@ -2,7 +2,7 @@
 :HL["/assets/a7935ac30fcaeedc96.css?v=f33315ae56","style"]
 :HL["/assets/228dd2f8c6d9aaa343.css?v=03a714c346","style"]
 :HL["/assets/4de152b42431b4c839.css?v=0a37c09a8a","style"]
-:HL["/study.css?v=d9481bc169","style"]
+:HL["/study.css?v=d9481bc170","style"]
 :HL["/assets/pretendard-variable.9599f12fd42f.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/page-experience.0be3a66ff9a5.css","style"]
 :HL["/supplied-section-font.css?v=c9619aec86","style"]
@@ -24,4 +24,4 @@
 :HL["/responsive-fix.css?v=8","style"]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":"(home)","h":48,"c":"$Q2"}]]
-0:{"b":"7HOmARlqSUQA9HBUBW83d","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JOgc1C2OjK7B0XU3BfjP1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

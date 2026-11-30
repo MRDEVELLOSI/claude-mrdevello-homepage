@@ -186,7 +186,7 @@ button,textarea{font-family:inherit}
 .devello-service-copy{display:block;min-width:0}
 .devello-service-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 9px;line-height:1.5}
 .devello-service-heading strong{color:#171717;font-size:14px;font-weight:650;letter-spacing:-.02em;white-space:nowrap}
-.devello-service-subtitle{color:#6e6e73;font-size:12px;font-weight:400;letter-spacing:-.025em;word-break:keep-all}
+.devello-service-subtitle{color:#171717;font-size:12px;font-weight:400;letter-spacing:-.025em;word-break:keep-all}
 .devello-service-description{display:block;margin-top:4px;color:#8b8b91;font-size:11px;font-weight:400;line-height:1.6;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere}
 @media(min-width:1024px){.devello-rich-nav-group .devello-nav-dropdown ul{max-height:calc(100dvh - 80px);overflow-y:auto}}
 @media(max-width:1023px){.devello-rich-nav-group>.devello-nav-dropdown{width:auto}.devello-rich-nav-group .devello-nav-dropdown ul{padding:0}.devello-rich-nav-group .devello-nav-dropdown .devello-service-row{gap:10px;padding:12px 2px}.devello-service-icon{flex-basis:36px;width:36px;height:36px}.devello-service-icon img{width:36px;height:36px}.devello-service-heading{gap:1px 7px}.devello-service-heading strong{font-size:13px}.devello-service-subtitle{font-size:11px}}

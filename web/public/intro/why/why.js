@@ -11,6 +11,7 @@
     const out = type.querySelector('.wy-type-t');
     const caret = type.querySelector('.wy-caret');
     const chips = [...document.querySelectorAll('.wy-kw')];
+    const subs = [...document.querySelectorAll('.wy-hero .wy-hsub')];
     const paint = (text, w) => {
       out.textContent = '';
       let n = 0;
@@ -23,6 +24,7 @@
       caret.style.background = CARET[w % CARET.length];
       out.style.setProperty('--wc', CARET[w % CARET.length]);
       chips.forEach((c, i) => c.classList.toggle('is-on', i === w));
+      subs.forEach((s, i) => { s.classList.toggle('is-on', i === w); if (i === w) s.removeAttribute('aria-hidden'); else s.setAttribute('aria-hidden', 'true'); });
     };
     if (reduceMQ.matches || !words.length) {
       paint(words[0] || '', 0);
