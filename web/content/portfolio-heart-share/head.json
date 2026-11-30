@@ -115,14 +115,14 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/responsive-fix.css?v=13"
+   "href": "/responsive-fix.css?v=15"
   },
   "inner": null
  },
  {
   "tag": "script",
   "attrs": {
-   "src": "/header-scroll.js?v=1",
+   "src": "/header-scroll.js?v=3",
    "defer": ""
   },
   "inner": null
