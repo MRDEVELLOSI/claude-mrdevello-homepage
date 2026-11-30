@@ -51,6 +51,14 @@
   "tag": "script",
   "attrs": {
    "defer": "",
+   "src": "/intro/philosophy/inq-lightbox.js?v=1"
+  },
+  "inner": null
+ },
+ {
+  "tag": "script",
+  "attrs": {
+   "defer": "",
    "src": "/navigation.js?v=e98175695b"
   },
   "inner": null
