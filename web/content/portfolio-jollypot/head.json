@@ -107,7 +107,7 @@
   "attrs": {
    "src": "/site-reveal.js?v=2",
    "defer": "",
-   "data-sel": ".pd-hero-txt > *,.pd-info-row,.pd-panel,.pd-scope,.pd-fig,.pd-ds,.pd-shots > *,.pd-next,.pd-aside > *,.pd-main > *"
+   "data-sel": ".pd-hero-txt > *,.pd-info-row,.pd-panel,.pd-scope,.pd-ds,.pd-next,.pd-aside > *"
   },
   "inner": null
  },
@@ -115,14 +115,14 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/responsive-fix.css?v=14"
+   "href": "/responsive-fix.css?v=13"
   },
   "inner": null
  },
  {
   "tag": "script",
   "attrs": {
-   "src": "/header-scroll.js?v=2",
+   "src": "/header-scroll.js?v=1",
    "defer": ""
   },
   "inner": null
