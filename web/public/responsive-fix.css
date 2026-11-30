@@ -301,3 +301,30 @@ main.q2{background:transparent!important}
 /* 철학: "전부 문서로 남깁니다" — 태블릿·모바일도 PC처럼 문서가 겹쳐 보이게 (세로 나열 대신) */
 @media (max-width:1023px){#__page#__page .axp [style*="position:relative;height:380px"]{display:block!important;position:relative!important;width:684px!important;max-width:none!important;height:360px!important;margin:8px auto 0!important}#__page#__page .axp [style*="position:relative;height:380px"]>div{position:absolute!important;width:236px!important;height:320px!important;max-height:none!important;padding:22px!important;overflow:visible!important;border-radius:16px!important;grid-column:auto!important}#__page#__page .axp [style*="position:relative;height:380px"]>div:nth-child(1){left:0px!important;top:0px!important;transform:rotate(-4deg)!important}#__page#__page .axp [style*="position:relative;height:380px"]>div:nth-child(2){left:112px!important;top:34px!important;transform:rotate(3deg)!important}#__page#__page .axp [style*="position:relative;height:380px"]>div:nth-child(3){left:224px!important;top:0px!important;transform:rotate(-2deg)!important}#__page#__page .axp [style*="position:relative;height:380px"]>div:nth-child(4){left:336px!important;top:34px!important;transform:rotate(4deg)!important}#__page#__page .axp [style*="position:relative;height:380px"]>div:nth-child(5){left:448px!important;top:0px!important;transform:rotate(-3deg)!important}}
 @media (max-width:767px){#__page#__page .axp [style*="position:relative;height:380px"]{zoom:.5;margin-top:4px!important}}
+/* 철학 타임라인: 태블릿·모바일 — 가운데 세로 라인 + 아이템 좌우 지그재그 */
+@media (max-width:1023px){
+#__page#__page .axp .axtl{display:grid!important;grid-template-columns:1fr 1fr!important;column-gap:48px!important;row-gap:0!important;grid-auto-rows:auto;position:relative;padding:8px 0}
+#__page#__page .axp .axtl::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:#111;border-radius:3px}
+#__page#__page .axp .axtl>[class*="axtl-o"]{position:relative;justify-content:flex-start!important;margin:0 0 24px}
+#__page#__page .axp .axtl>.axtl-o1{grid-column:1;grid-row:1/3}
+#__page#__page .axp .axtl>.axtl-o2{grid-column:2;grid-row:2/4;margin-top:56px}
+#__page#__page .axp .axtl>.axtl-o3{grid-column:1;grid-row:3/5;margin-top:56px}
+#__page#__page .axp .axtl>.axtl-o4{grid-column:2;grid-row:4/6;margin-top:56px}
+#__page#__page .axp .axtl>.axtl-o5{grid-column:1;grid-row:5/7;margin-top:56px}
+#__page#__page .axp .axtl>[class*="axtl-o"]::before{content:"";position:absolute;top:28px;width:18px;height:18px;border-radius:50%;box-shadow:0 0 0 5px #fff;z-index:2}
+#__page#__page .axp .axtl>.axtl-o1::before,#__page#__page .axp .axtl>.axtl-o3::before,#__page#__page .axp .axtl>.axtl-o5::before{right:-33px}
+#__page#__page .axp .axtl>.axtl-o2::before,#__page#__page .axp .axtl>.axtl-o4::before{left:-33px}
+#__page#__page .axp .axtl>.axtl-o1::before{background:#10a0e8}
+#__page#__page .axp .axtl>.axtl-o2::before{background:#04b84c}
+#__page#__page .axp .axtl>.axtl-o3::before{background:#f75c66}
+#__page#__page .axp .axtl>.axtl-o4::before{background:linear-gradient(135deg,#7B61FF,#2E8BFF);box-shadow:0 0 0 5px #fff,0 0 0 9px rgba(123,97,255,.22)}
+#__page#__page .axp .axtl>.axtl-o5::before{background:#fcd448;box-shadow:0 0 0 4px #fff,0 0 0 7px #111}
+}
+@media (max-width:767px){
+#__page#__page .axp .axtl{column-gap:28px!important}
+#__page#__page .axp .axtl>.axtl-o1::before,#__page#__page .axp .axtl>.axtl-o3::before,#__page#__page .axp .axtl>.axtl-o5::before{right:-23px}
+#__page#__page .axp .axtl>.axtl-o2::before,#__page#__page .axp .axtl>.axtl-o4::before{left:-23px}
+#__page#__page .axp .axtl>[class*="axtl-o"]::before{width:16px;height:16px;top:22px}
+#__page#__page .axp .axtl>[class*="axtl-o"]:not(.axtl-o1){margin-top:40px}
+#__page .axp .axtl [style*="aspect-ratio:16/9"],#__page .axp .axtl [style*="aspect-ratio: 16 / 9"]{height:96px!important}
+}
