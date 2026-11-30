@@ -252,3 +252,14 @@ main.q2{background:transparent!important}
 /* 스타일 가이드 정렬: 홀수 px 제거 */
 #__page #ai-build .ai-build__status-pill,#__page #ai-build .ai-build__feature,#__page #ai-build .ai-build__toolbar>span:not(.ai-build__generate),#__page #ai-build .ai-build__model{font-size:12px!important}
 #__page #ai-build .ai-build__model-dot{font-size:12px!important;font-weight:700!important}
+/* 스타일 가이드 정렬: /intro/why (섹션 여백 88/64/48, 홀수 px·800/900 제거) */
+#__page .wy-page .wy-sec{padding-top:88px!important;padding-bottom:88px!important}
+#__page .wy-page #why-3{padding-top:88px!important}
+#__page .wy-page .wy-cta-sec{padding-top:88px!important;padding-bottom:88px!important}
+#__page .wy-dots .wd-lab{font-size:14px!important;font-weight:600!important}
+#__page .wd-doc b{font-size:14px!important;font-weight:700!important}
+#__page .wy-dots .wd-fx{font-weight:700!important}
+@media (max-width:1023px){#__page .wy-page .wy-sec,#__page .wy-page .wy-cta-sec{padding-top:64px!important;padding-bottom:64px!important}#__page .wy-page #why-3{padding-top:64px!important}#__page .wy-dots .wd-lab{font-size:12px!important}}
+@media (max-width:767px){#__page .wy-page .wy-sec,#__page .wy-page .wy-cta-sec{padding-top:48px!important;padding-bottom:48px!important}#__page .wy-page #why-3{padding-top:48px!important}}
+#__page .wy-page .wy-hero .wy-hs-pc,#__page .wy-page .wy-hero .wy-hs-m{font-size:18px!important;font-weight:600!important}
+@media (max-width:767px){#__page .wy-page .wy-hero .wy-hs-pc,#__page .wy-page .wy-hero .wy-hs-m{font-size:16px!important}}
