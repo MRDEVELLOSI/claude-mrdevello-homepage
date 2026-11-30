@@ -133,7 +133,15 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/responsive-fix.css?v=7"
+   "href": "/responsive-fix.css?v=8"
+  },
+  "inner": null
+ },
+ {
+  "tag": "script",
+  "attrs": {
+   "src": "/header-scroll.js?v=1",
+   "defer": ""
   },
   "inner": null
  }
