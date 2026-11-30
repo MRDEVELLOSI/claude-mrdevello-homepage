@@ -114,3 +114,11 @@ html,*{scrollbar-width:thin}
   #__page #last-cta .ls-svc__kw{display:block;color:#222;font-size:14px!important;font-weight:700!important}
   #__page #last-cta .ls-svc.is-on .ls-svc__kw{color:rgba(255,255,255,.85)}
 }
+
+/* 메인 AI 데모(STEP 02): 모바일 스켈레톤 겹침 · 주소창 배지 겹침 */
+@media (max-width:700px){
+  #__page #ai-build .ai-build__viewport [style*="grid-template-columns: minmax(0, 1fr) 200px"]{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:12px!important}
+  #__page #ai-build .ai-build__viewport [style*="grid-template-columns: minmax(0, 1fr) 200px"]>div:first-child>div{max-width:100%}
+  #__page #ai-build .ai-build__viewport [style*="grid-template-columns: minmax(0, 1fr) 200px"]>div:first-child>[style*="width: 120px"]{width:80%!important}
+  #__page #ai-build .ai-build__browser-bar>span:nth-child(4){margin:0 0 0 8px!important;padding:0 10px!important;font-size:11px!important;height:24px!important}
+}
