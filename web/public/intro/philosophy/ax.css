@@ -161,3 +161,32 @@
 #__page#__page .axp .ts-t22{font-size:20px!important}
 #__page#__page .axp .ts-t18,#__page#__page .axp .ts-18{font-size:16px!important;font-weight:600!important}
 }
+/* 모바일 컴팩트 */
+@media (max-width:767px){
+#__page .axp .ax>section:not(:first-child){padding-top:56px!important;padding-bottom:56px!important}
+#__page .axp .ax [style="height:120px"]{height:32px!important}
+#__page .axp .ax [style="height:80px"]{height:24px!important}
+#__page .axp .ax [style="height:230px"]{height:48px!important}
+#__page .axp [style*="gap:120px"],#__page .axp [style*="gap: 120px"],#__page .axp [style*="gap:72px"],#__page .axp [style*="gap: 72px"],#__page .axp [style*="gap:64px"],#__page .axp [style*="gap: 64px"]{gap:32px!important}
+#__page .axp [style*="gap:56px"],#__page .axp [style*="gap: 56px"]{gap:28px!important}
+#__page .axp [style*="gap:40px"],#__page .axp [style*="gap: 40px"]{gap:24px!important}
+#__page .axp [style*="gap:32px"],#__page .axp [style*="gap: 32px"]{gap:20px!important}
+#__page .axp [style*=";padding:40px;"],#__page .axp [style*="; padding: 40px;"],#__page .axp [style*=";padding:36px;"],#__page .axp [style*="; padding: 36px;"],#__page .axp [style*=";padding:32px;"],#__page .axp [style*="; padding: 32px;"],#__page .axp [style*=";padding:32px\""]{padding:22px 20px!important}
+#__page .axp [style*=";padding:28px;"],#__page .axp [style*="; padding: 28px;"],#__page .axp [style*=";padding:26px;"],#__page .axp [style*="; padding: 26px;"],#__page .axp [style*=";padding:28px 20px;"],#__page .axp [style*="; padding: 28px 20px;"]{padding:20px 18px!important}
+#__page .axp [style*="padding:36px 32px 56px"],#__page .axp [style*="padding: 36px 32px 56px"]{padding:24px 20px 44px!important}
+#__page .axp [style*="padding:40px 0 20px"],#__page .axp [style*="padding: 40px 0 20px"]{padding:24px 0 8px!important}
+#__page .axp [style*="min-height:260px"],#__page .axp [style*="min-height: 260px"]{min-height:0!important}
+#__page .axp [style*="padding:20px 28px"],#__page .axp [style*="padding: 20px 28px"],#__page .axp [style*="padding:18px 28px"],#__page .axp [style*="padding: 18px 28px"]{padding-left:18px!important;padding-right:18px!important}
+}
+@media (max-width:767px){
+#__page .axp [style*="grid-template-columns:repeat(4,1fr);gap:14px"]{grid-template-columns:1fr 1fr!important;gap:10px!important}
+#__page .axp [style*="grid-template-columns:repeat(4,1fr);gap:14px"]>div{padding:18px 16px!important;border-radius:20px!important}
+#__page .axp [style*="grid-template-columns:repeat(5,1fr);gap:12px"]{grid-template-columns:1fr 1fr!important;gap:10px!important}
+#__page .axp [style*="grid-template-columns:repeat(5,1fr);gap:12px"]>div{padding:18px 16px!important}
+#__page .axp [style*="grid-template-columns:repeat(5,1fr);gap:12px"]>div:last-child{grid-column:1/-1!important}
+#__page .axp [style*="grid-template-rows"]{grid-template-columns:1fr 1fr!important;gap:8px!important}
+#__page .axp [style*="grid-template-rows"]>div{height:150px!important;border-radius:16px!important}
+#__page .axp [style*="position:relative;height:380px"]{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important}
+#__page .axp [style*="position:relative;height:380px"]>div{padding:16px 14px!important;border-radius:16px!important;max-height:150px!important;overflow:hidden!important}
+#__page .axp [style*="position:relative;height:380px"]>div:last-child{grid-column:1/-1}
+}
