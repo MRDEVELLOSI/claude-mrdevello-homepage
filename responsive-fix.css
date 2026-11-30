@@ -331,3 +331,5 @@ main.q2{background:transparent!important}
 /* 대표이야기 02: 건축↔IT 비교 카드 묶음 사이 간격 (태블릿·모바일) */
 @media (max-width:1279px){#__page .st-sim .st-sim-cols{row-gap:24px!important}}
 @media (max-width:767px){#__page .st-sim .st-sim-cols{row-gap:16px!important}}
+/* 철학: 정확한 의도 × 구현의 속도 = 결과 — 모바일에서 "=" 한 줄로 내려 가운데 */
+@media (max-width:767px){#__page .axp .axeq{flex:0 0 100%!important;width:100%;text-align:center;line-height:1;margin:-4px 0}}
