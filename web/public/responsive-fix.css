@@ -248,3 +248,5 @@ main.q2{background:transparent!important}
   #__page #last-cta .ls-cta__card{padding:20px!important;gap:10px!important}
   #__page #last-cta .ls-cta__btn{height:48px!important}
 }
+/* 메인 ⑦ 공신력 아코디언 설명문: 모바일 숨김 */
+@media (max-width:767px){#__page #proof-credibility .pf2-desc{display:none!important}}
