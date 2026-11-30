@@ -1,1 +1,3 @@
-(function(){var h=document.getElementById('contentful-header');if(!h)return;var on=false;function u(){var s=(window.scrollY||document.documentElement.scrollTop)>8;if(s!==on){on=s;h.classList.toggle('is-dark',s);}}u();window.addEventListener('scroll',u,{passive:true});})();
+(function(){var h=document.getElementById('contentful-header');if(!h)return;var on=false;function u(){var s=(window.scrollY||document.documentElement.scrollTop)>8;if(s!==on){on=s;h.classList.toggle('is-dark',s);}}u();window.addEventListener('scroll',u,{passive:true});
+var p=location.pathname,k=/^\/intro\//.test(p)?'ABOUT':/^\/mr-/.test(p)?'SERVICE':/^\/portfolio/.test(p)?'PORTFOLIO':/^\/content/.test(p)?'CONTENT':'';if(!k)return;
+var ts=h.querySelectorAll('.devello-primary-nav>.devello-nav-list>li .devello-nav-trigger');for(var i=0;i<ts.length;i++){if(ts[i].textContent.trim().toUpperCase().indexOf(k)===0){ts[i].classList.add('is-current');ts[i].setAttribute('aria-current','page');break;}}})();
