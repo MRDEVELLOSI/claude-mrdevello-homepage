@@ -156,7 +156,7 @@
  {
   "slug": "portfolio-celelink",
   "route": "/portfolio/celelink/",
-  "title": "셀레링크 · 유지보수 | 미스터디벨로",
+  "title": "셀레링크 · 1차 개발, 유지보수 | 미스터디벨로",
   "description": "셀레링크는 행사에 맞는 셀럽을 섭외하고, 견적 요청부터 채팅·결제까지 한 번에 연결하는 셀럽 섭외 플랫폼입니다. 의뢰서를 작성하면 조건에 맞는 셀럽에게 의뢰가 전달되고, 견적 확인과 채팅, 안전 결제, 행사 종료 후 정산까지 셀레링크 안에서 이어집니…",
   "ogImage": "/portfolio/celelink/og.jpg",
   "icon": null,
@@ -167,7 +167,7 @@
  {
   "slug": "portfolio-sharisu",
   "route": "/portfolio/sharisu/",
-  "title": "샤리수뷰티 · 유지보수 | 미스터디벨로",
+  "title": "샤리수뷰티 · 1차 개발, 유지보수 | 미스터디벨로",
   "description": "샤리수뷰티는 속눈썹펌 등 뷰티 시술을 온라인 강의와 오프라인 실습으로 배우는 뷰티 교육 플랫폼입니다. 코스와 패키지를 비교해 고르고, 쿠폰 적용과 결제, 동의서 서명과 수강까지 한 흐름으로 이어집니다.",
   "ogImage": "/portfolio/sharisu/og.jpg",
   "icon": null,
@@ -178,7 +178,7 @@
  {
   "slug": "portfolio-careerscan",
   "route": "/portfolio/careerscan/",
-  "title": "커리어스캔 · 유지보수 | 미스터디벨로",
+  "title": "커리어스캔 · 1차 개발, 유지보수 | 미스터디벨로",
   "description": "커리어스캔은 후보자와 함께 일했던 동료(레퍼리)의 평판을 모아 AI 분석 리포트로 제공하는 평판 조회 서비스입니다. 기업은 후보자 정보와 커스텀 질문으로 평판 조회를 요청하고, 레퍼리는 간편 인증으로 재직 이력을 확인한 뒤 평판을 작성합니다.",
   "ogImage": "/portfolio/careerscan/og.jpg",
   "icon": null,
@@ -200,7 +200,7 @@
  {
   "slug": "portfolio-pogeun",
   "route": "/portfolio/pogeun/",
-  "title": "포근포근 · 유지보수 | 미스터디벨로",
+  "title": "포근포근 · 1차 개발, 유지보수 | 미스터디벨로",
   "description": "포근포근은 반려동물과 함께 갈 수 있는 장소를 찾는 플레이스 서비스입니다. 카페·동물병원·미용실·장례업체까지 반려동물과 함께 갈 수 있는 곳을 한곳에 모으고, 대형견·실내 동반·야간 진료처럼 보호자에게 꼭 필요한 정보를 포근포근 필터로 빠르게 찾을 …",
   "ogImage": "/portfolio/pogeun/og.jpg",
   "icon": null,
