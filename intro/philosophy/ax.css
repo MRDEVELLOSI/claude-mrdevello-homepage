@@ -149,3 +149,15 @@
 @media (prefers-reduced-motion:reduce){.axp.sr-on .axlogo.sr .axlogo-mark{opacity:1;transform:none;transition:none}.axp.sr-on .sr{opacity:1;transform:none;transition:none}.axp.sr-on .sr .mk{background-size:100% 100%}}
 
 @media (max-width:1023px){.axp .ax>section:first-child{box-sizing:border-box;min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);display:flex;flex-direction:column;justify-content:center}}
+/* 모바일·태블릿 본문 크기 메인 기준으로 정렬 */
+@media (max-width:767px){
+#__page#__page .axp .ts-m22{font-size:20px!important}
+#__page#__page .axp .ts-t26.ts-m26{font-size:22px!important}
+#__page#__page .axp .ts-m18,#__page#__page .axp .ts-18{font-size:16px!important;font-weight:600!important}
+#__page#__page .axp .ts-m16,#__page#__page .axp .ts-16{font-size:14px!important;font-weight:600!important}
+}
+@media (min-width:768px) and (max-width:1023px){
+#__page#__page .axp .ts-t26{font-size:22px!important}
+#__page#__page .axp .ts-t22{font-size:20px!important}
+#__page#__page .axp .ts-t18,#__page#__page .axp .ts-18{font-size:16px!important;font-weight:600!important}
+}
