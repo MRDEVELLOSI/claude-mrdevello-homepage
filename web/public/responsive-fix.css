@@ -200,3 +200,5 @@ main.q2{background:transparent!important}
   #__page .pf-nav{flex-wrap:nowrap!important;justify-content:center;gap:5px!important}
   #__page .pf-nav .pf-pill{padding:0 8px!important;gap:4px;white-space:nowrap;flex:none}
 }
+/* 메인 증명 섹션 서브텍스트: 모바일 숨김 */
+@media (max-width:767px){#__page #proof-sections .pf-lead{display:none!important}}
