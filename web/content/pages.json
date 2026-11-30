@@ -116,7 +116,7 @@
   "description": "수많은 클라이언트가 인정한 미스터디벨로의 실력. 현대 HMG, 링스쿨, 파라다이스호텔 등 미스터디벨로가 만든 앱·웹 서비스를 확인하세요.",
   "ogImage": null,
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-page",
+  "bodyClass": "ph-body-page portfolio-page hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
