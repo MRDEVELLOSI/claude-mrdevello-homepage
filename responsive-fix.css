@@ -152,3 +152,30 @@ html:not(.screen-arch) body{height:auto!important;min-height:100%}
 /* 헤더: 최상단에서는 배경 투명(히어로 효과가 헤더 뒤로 지나감), 스크롤하면 기존처럼 검정, 모바일 메뉴 열면 흰색 */
 #contentful-header.devello-site-header:not(.is-dark){background:transparent!important;box-shadow:none}
 #contentful-header.devello-site-header.devello-menu-open:not(.is-dark){background:#fff!important}
+/* ===== 히어로 그라데이션 번짐: 투명 헤더 뒤(위)와 다음 섹션(아래)까지 은은하게 ===== */
+/* 서비스 5종 — 상품 색으로 */
+main[data-page-id="service_mr_starter"]{--bl:206,176,251}
+main[data-page-id="service_mr_pro"]{--bl:16,160,232}
+main[data-page-id="service_mr_team"]{--bl:252,108,40}
+main[data-page-id="service_mr_check"]{--bl:4,184,76}
+main[data-page-id="service_mr_booster"]{--bl:252,212,72}
+main[data-page-id^="service_mr_"]>section:first-of-type{position:relative;background:transparent!important;overflow:visible!important;overflow-x:clip!important}
+main[data-page-id^="service_mr_"]>section:first-of-type::before{content:"";position:absolute;left:0;right:0;top:-64px;bottom:-340px;z-index:-1;pointer-events:none;
+  background:
+   radial-gradient(480px at 3% 16%,rgba(var(--bl),.17) 0%,rgba(var(--bl),.075) 38%,rgba(var(--bl),0) 78%),
+   radial-gradient(540px at 98% 56%,rgba(var(--bl),.14) 0%,rgba(var(--bl),.06) 38%,rgba(var(--bl),0) 80%),
+   radial-gradient(1000px 340px at 50% 80%,rgba(var(--bl),.06) 0%,rgba(var(--bl),0) 72%),
+   linear-gradient(180deg,rgba(var(--bl),.06) 0,rgba(var(--bl),0) 240px)}
+main[data-page-id="service_mr_team"]>section:first-of-type::before,main[data-page-id="service_mr_check"]>section:first-of-type::before,main[data-page-id="service_mr_booster"]>section:first-of-type::before{opacity:.75}
+main[data-page-id^="service_mr_"]>section:first-of-type+section{background:transparent!important}
+@media (max-width:720px){main[data-page-id^="service_mr_"]>section:first-of-type::before{bottom:-220px;background:
+   radial-gradient(340px at 0% 10%,rgba(var(--bl),.22) 0%,rgba(var(--bl),.08) 45%,rgba(var(--bl),0) 80%),
+   radial-gradient(360px at 100% 60%,rgba(var(--bl),.16) 0%,rgba(var(--bl),.06) 45%,rgba(var(--bl),0) 80%),
+   linear-gradient(180deg,rgba(var(--bl),.10) 0,rgba(var(--bl),0) 200px)}}
+/* 포트폴리오 목록·상세 — 히어로 빛 번짐을 자르지 않음(글자 뒤로) */
+main.pf-page .pf-hero,main.pd-page .pd-hero{background:transparent!important;overflow:visible!important;overflow-x:clip!important}
+main.pf-page .pf-glow>*,main.pd-page .pd-glow>*{z-index:-1}
+main.pd-page .pd-hero::before{content:"";position:absolute;left:0;right:0;top:-64px;height:420px;z-index:-1;pointer-events:none;opacity:.55;background:radial-gradient(680px 320px at 10% 34%,var(--pd-glow1,rgba(0,170,210,.2)),rgba(255,255,255,0) 75%)}
+/* 문의하기 — 왼쪽 위 빛이 헤더 뒤까지 */
+main.q2 .q2-sec{overflow:visible!important;overflow-x:clip!important}
+main.q2{background:transparent!important}

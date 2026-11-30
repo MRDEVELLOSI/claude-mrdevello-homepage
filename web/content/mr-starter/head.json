@@ -186,7 +186,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/mr-starter/starter-v1.css?v=6"
+   "href": "/mr-starter/starter-v1.css?v=8"
   },
   "inner": null
  },
@@ -234,7 +234,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/responsive-fix.css?v=11"
+   "href": "/responsive-fix.css?v=13"
   },
   "inner": null
  },
