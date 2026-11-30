@@ -305,3 +305,11 @@
 #proof-sections .pf1-row{grid-template-columns:auto minmax(0,1fr);}
 #proof-sections .pf1-row img{grid-column:1/-1;width:100%;height:auto;aspect-ratio:16/9}
 }
+/* 증명 네비 고정 바 */
+#proof-sections .pf-stick{position:fixed;left:0;right:0;top:64px;z-index:40;background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid #ececec;padding:10px 16px;transform:translateY(-12px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,transform .25s,visibility 0s .25s}
+#proof-sections .pf-stick.is-on{transform:none;opacity:1;visibility:visible;pointer-events:auto;transition:opacity .25s,transform .25s}
+#proof-sections .pf-stick .pf-nav{margin:0 auto}
+#proof-sections .pf-stick .pf-pill{height:40px;padding:0 16px;font-size:14px;gap:6px}
+#proof-sections .pf-stick .pf-pill:hover,#proof-sections .pf-stick .pf-pill.is-on{padding:0 15px}
+#proof-sections .pf-stick .pf-pill span{font-size:12px}
+@media (max-width:767px){#proof-sections .pf-stick{padding:8px 10px}#proof-sections .pf-stick .pf-pill{height:34px;font-size:12px}}
