@@ -1,0 +1,49 @@
+/* WHY 히어로 — 흩어진 점 → 미스터디벨로 도식 (단어 5개에 맞춰 모양이 바뀜) */
+.wy-page .wy-hero .wy-deco{display:none!important}
+/* 말풍선: 검정 테두리 + 빨간 취소선 */
+.wy-page .wy-hero .wy-bubble{padding:10px 22px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1.5px #111}
+.wy-page .wy-hero .wy-bubble .wy-strike{color:#111;text-decoration-color:#f0573c;text-decoration-thickness:3px}
+.wy-page .wy-hero .wy-h1{font-weight:800}
+/* 칩: 흰 바탕 + 색 테두리, 선택된 칩만 색 채움 */
+.wy-page .wy-hero .wy-kw{background:#fff;box-shadow:inset 0 0 0 2px var(--c);color:#111}
+.wy-page .wy-hero .wy-kw b{color:var(--c)}
+.wy-page .wy-hero .wy-kw.is-on{background:var(--c);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--c) 35%,transparent)}
+.wy-page .wy-hero .wy-kw.is-on b{color:#fff}
+.wy-page .wy-hero .wy-kw.wy-c-yellow.is-on,.wy-page .wy-hero .wy-kw.wy-c-yellow.is-on b{color:#111}
+.wy-page .wy-hero .wy-hero-in{z-index:2}
+/* 무대 */
+.wy-dots{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.wy-dots i{position:absolute;left:0;top:0;border-radius:50%;will-change:transform;transition:transform .9s cubic-bezier(.65,0,.25,1),width .9s,height .9s,background-color .6s,opacity .6s}
+.wy-dots .wd-ov{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0}
+.wy-dots .wd-fx{position:absolute;opacity:0;transition:opacity .5s .35s,transform .7s .3s cubic-bezier(.2,.8,.2,1)}
+.wy-dots .wd-fx.is-on{opacity:1}
+.wy-dots .wd-lab{position:absolute;padding:8px 16px;border-radius:999px;font-size:15px;font-weight:800;white-space:nowrap;transform:translateX(-50%);transition:opacity .35s}
+.wy-dots .wd-lab.is-fade{opacity:0}
+.wy-dots .wd-l{background:#f1f2f4;color:#888;text-decoration:line-through;text-decoration-color:#f0573c;text-decoration-thickness:2px}
+.wy-dots .wd-r{background:#111;color:#fff}
+.wy-dots .wd-path{position:absolute;overflow:visible}
+/* 과녁 화살 · 돋보기 · 문서 · 체크 */
+.wd-doc{position:absolute;width:190px;height:250px;border-radius:18px;background:#fff;box-shadow:0 16px 34px rgba(17,17,17,.1),inset 0 0 0 2px var(--c)}
+.wd-doc b{position:absolute;left:18px;top:16px;font-size:15px;font-weight:900;color:var(--t,var(--c))}
+.wd-mag{position:absolute;width:170px;height:170px;border-radius:50%;border:8px solid #111;background:rgba(255,255,255,.9);display:grid;grid-template-columns:repeat(3,1fr);place-items:center;padding:22px;box-sizing:border-box}
+.wd-mag span{width:30px;height:30px;border-radius:50%}
+.wd-mag:after{content:"";position:absolute;right:-48px;bottom:-30px;width:60px;height:16px;border-radius:10px;background:#111;transform:rotate(45deg)}
+.wd-chk{position:absolute;width:110px;height:110px;border-radius:50%;background:#1fa855;color:#fff;font-size:58px;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 40px rgba(31,168,85,.4)}
+.wd-speed{position:absolute;height:4px;border-radius:4px}
+.wd-sand{position:absolute;font-size:44px;filter:grayscale(1);opacity:.5}
+/* 태블릿·모바일: 문구 아래 도식 띠로 */
+@media (max-width:1279px){
+  .wy-page .wy-hero{height:auto!important;min-height:calc(100dvh - 64px)}
+  .wy-dots{position:relative;inset:auto;width:100%;max-width:760px;height:280px;margin:28px auto 0}
+  .wy-dots .wd-lab{font-size:12px;padding:6px 11px}
+}
+@media (max-width:700px){
+  .wy-dots{height:220px;margin-top:18px}
+  .wy-dots .wd-lab{font-size:11px;padding:5px 9px}
+}
+@media (prefers-reduced-motion:reduce){.wy-dots i,.wy-dots .wd-fx,.wy-dots .wd-lab{transition:none}}
+@media (max-width:1279px){
+  .wy-dots .wd-lab{transform:none!important;white-space:normal;text-align:center;width:46%;line-height:1.35;border-radius:14px}
+  .wy-dots .wd-l{left:2%!important}
+  .wy-dots .wd-r{left:52%!important}
+}

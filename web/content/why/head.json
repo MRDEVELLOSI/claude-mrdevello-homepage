@@ -24,10 +24,26 @@
   "inner": null
  },
  {
+  "tag": "link",
+  "attrs": {
+   "rel": "stylesheet",
+   "href": "/intro/why/why-dots.css?v=2"
+  },
+  "inner": null
+ },
+ {
   "tag": "script",
   "attrs": {
    "defer": "",
    "src": "/intro/why/why.js?v=5"
+  },
+  "inner": null
+ },
+ {
+  "tag": "script",
+  "attrs": {
+   "defer": "",
+   "src": "/intro/why/why-dots.js?v=4"
   },
   "inner": null
  },
