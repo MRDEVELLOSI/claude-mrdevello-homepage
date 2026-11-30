@@ -57,3 +57,9 @@
 }
 .wy-page .wy-hero .wy-hs-m{display:none}
 @media (max-width:767px){.wy-page .wy-hero .wy-hs-pc{display:none}.wy-page .wy-hero .wy-hs-m{display:inline}.wy-page .wy-hero .wy-hs-m br{display:inline}}
+.wy-page .wy-after li{position:relative}
+.wy-page .wy-after li:not(:last-child):not(:nth-last-child(2)){margin-right:20px}
+.wy-page .wy-after li:not(:last-child):not(:nth-last-child(2)):after{content:'→';position:absolute;right:-21px;top:50%;width:20px;margin:0;transform:translateY(-52%);text-align:center;color:rgba(255,255,255,.8);font-weight:700;line-height:1}
+@media (max-width:1279px){.wy-page .wy-after li{padding:0 10px}.wy-page .wy-after li:not(:last-child):not(:nth-last-child(2)){margin-right:16px}.wy-page .wy-after li:not(:last-child):not(:nth-last-child(2)):after{right:-17px;width:16px}}
+@media (max-width:767px){.wy-page .wy-voice{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:6px}.wy-page .wy-voice-ctx{order:0;white-space:normal}.wy-page .wy-voice-b{max-width:100%}}
+@media (min-width:701px) and (max-width:1350px){#why-3 .mrd-quality__rail{margin-left:24px}}
