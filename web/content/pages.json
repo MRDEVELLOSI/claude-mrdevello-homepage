@@ -146,7 +146,7 @@
   "slug": "portfolio-celegram",
   "route": "/portfolio/celegram/",
   "title": "셀레그램 · 유지보수 | 미스터디벨로",
-  "description": "셀레그램은 좋아하는 셀럽·인플루언서에게 생일, 고백, 응원, 위로 등 특별한 순간을 위한 맞춤 축하 영상을 주문하는 플랫폼입니다. 인플루언서 찾기와 의뢰하기, 후기 관리와 정산까지 팬과 셀럽을 잇는 과정을 하나의 서비스로 연결했습니다.",
+  "description": "셀레그램은 생일, 고백, 응원, 위로처럼 팬이 원하는 순간에 맞춰 셀럽이 맞춤 영상을 만들어 주는, 팬과 셀럽을 잇는 감성 콘텐츠 플랫폼입니다. 셀럽에게는 새로운 수익과 팬과의 연결 기회를, 팬에게는 잊지 못할 순간을 선물합니다. 셀럽 찾기와 의뢰,…",
   "ogImage": "/portfolio/celegram/og.jpg",
   "icon": null,
   "bodyClass": "ph-body-page portfolio-detail",
