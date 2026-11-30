@@ -54,7 +54,7 @@
     e.innerHTML = `<svg viewBox="0 0 24 24" width="${s}" height="${s}"><path d="M12 0 C13 8 16 11 24 12 C16 13 13 16 12 24 C11 16 8 13 0 12 C8 11 11 8 12 0Z" fill="${C5[c]}"/></svg>`;
     e.style.animationDelay = at(82); e.dataset.x = x; e.dataset.y = y; fx.append(e); return e;
   });
-  const tag = el('div', 'phw-tag'); tag.textContent = '흩어진 요구사항을 지나 → 의도로'; tag.style.animationDelay = at(0); fx.append(tag);
+
   sec.prepend(fx);
 
   // 화면 크기에 맞춰 중심·거리 계산
