@@ -98,3 +98,19 @@ html,*{scrollbar-width:thin}
 ::-webkit-scrollbar{width:6px;height:6px;background:transparent}
 ::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:transparent}
 ::-webkit-scrollbar-thumb{background:#111;border-radius:999px}
+
+/* 메인 서비스 선택: 모바일 3+2 카드, 문구 최소화 */
+#__page #last-cta .ls-svc__kw{display:none}
+@media (max-width:700px){
+  #__page #last-cta .ls-svc-row{display:grid!important;grid-template-columns:repeat(6,1fr);gap:8px!important;height:auto!important;flex-direction:initial!important}
+  #__page #last-cta .ls-svc-row>.ls-svc{grid-column:span 2}
+  #__page #last-cta .ls-svc-row>.ls-svc:nth-child(n+4){grid-column:span 3}
+  #__page #last-cta .ls-svc,#__page #last-cta .ls-svc.is-on{flex:none!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:8px;padding:16px 8px!important;border-radius:18px!important;text-align:center;min-height:0;height:auto!important}
+  #__page #last-cta .ls-svc__top{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important}
+  #__page #last-cta .ls-svc__no,#__page #last-cta .ls-svc__sit{display:none!important}
+  #__page #last-cta .ls-svc img,#__page #last-cta .ls-svc.is-on img{width:48px!important;height:48px!important;margin:0!important}
+  #__page #last-cta .ls-svc__bot{display:flex!important;flex-direction:column!important;align-items:center!important;gap:2px}
+  #__page #last-cta .ls-svc__name{font-size:12px!important;white-space:nowrap}
+  #__page #last-cta .ls-svc__kw{display:block;color:#222;font-size:14px!important;font-weight:700!important}
+  #__page #last-cta .ls-svc.is-on .ls-svc__kw{color:rgba(255,255,255,.85)}
+}
