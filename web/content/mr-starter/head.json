@@ -34,7 +34,7 @@
   "tag": "script",
   "attrs": {
    "defer": "",
-   "src": "/mr-starter/starter.js?v=29d42a7514-c1"
+   "src": "/mr-starter/starter.js?v=29d42a7515-c1"
   },
   "inner": null
  },
@@ -234,7 +234,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/responsive-fix.css?v=39"
+   "href": "/responsive-fix.css?v=40"
   },
   "inner": null
  },
