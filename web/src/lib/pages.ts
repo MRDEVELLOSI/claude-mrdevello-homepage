@@ -55,11 +55,22 @@ function normalizeLd(json: string, slug: string): string {
     if (Array.isArray(v)) return v.map((x) => walk(x, key));
     if (v && typeof v === 'object') {
       const o = v as Record<string, unknown>;
-      if (key && key !== '@graph' && isOurOrg(o) && !o.email) return ORG_ID;
+      if (key && key !== '@graph' && isOurOrg(o)) return ORG_ID;
       const out: Record<string, unknown> = {};
       for (const [k, x] of Object.entries(o)) out[k] = walk(x, k);
       if (out['@type'] === 'Service' && !out['@id']) out['@id'] = `${url}#service`;
-      if ((out['@type'] === 'WebPage' || out['@type'] === 'AboutPage' || out['@type'] === 'ContactPage' || out['@type'] === 'CollectionPage') && !out['@id']) out['@id'] = `${url}#webpage`;
+      if (out['@type'] === 'WebPage' || out['@type'] === 'AboutPage' || out['@type'] === 'ContactPage' || out['@type'] === 'CollectionPage') {
+        if (!out['@id']) out['@id'] = `${url}#webpage`;
+        out.description = getPage(slug).description;
+        if (!out.inLanguage) out.inLanguage = 'ko-KR';
+        if (!out.isPartOf) out.isPartOf = { '@id': `${SITE_URL}/#website` };
+        if (getPage(slug).route !== '/' && !out.breadcrumb) out.breadcrumb = { '@id': `${url}#breadcrumb` };
+      }
+      if (out['@type'] === 'BreadcrumbList') {
+        if (!out['@id']) out['@id'] = `${url}#breadcrumb`;
+        const items = out.itemListElement as Record<string, unknown>[] | undefined;
+        if (Array.isArray(items) && items[0] && items[0].position === 1) items[0].name = '홈';
+      }
       return out;
     }
     if (typeof v === 'string' && (key === 'url' || key === 'item' || key === '@id' || key === 'image') && v.startsWith('/')) return SITE_URL + v;

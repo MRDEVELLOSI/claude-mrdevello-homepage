@@ -17,6 +17,9 @@
 - 인스타그램: https://www.instagram.com/mr.devello/
 - 스레드: https://www.threads.com/@mr.devello
 
+## 홈
+- [미스터디벨로 홈](https://d2ufacxk4b6xve.cloudfront.net/): 미스터디벨로는 70개 이상의 프로젝트에서 쌓은 경험을 바탕으로, 스타트업의 MVP부터 기업의 앱·웹·플랫폼까지 기획·디자인·개발·운영 전 과정을 함께합니다. 고객의 비즈니스를 이해하고, 의도한 서비스를 구현합니다.
+
 ## 서비스
 - [MR.STARTER · 서비스 기획·프로토타입](https://d2ufacxk4b6xve.cloudfront.net/mr-starter/): 아이디어만 있어도 괜찮습니다. 기획서 수십 장 대신 눌러보는 프로토타입 링크로 화면과 흐름을 먼저 확인하고, 결과물을 본 뒤 개발 여부를 결정하는 서비스 기획 MR.STARTER.
 - [MR.PRO · IT 턴키 개발 프로젝트](https://d2ufacxk4b6xve.cloudfront.net/mr-pro/): 비즈니스를 이해하는 앱·웹 턴키 개발. 720시간 사전 기획과 전담 PM, 매주 미팅으로 서비스 기획부터 디자인, 개발, 테스트와 출시까지 미스터디벨로가 한 팀으로 함께합니다.
@@ -25,7 +28,7 @@
 - [MR.BOOSTER · AX 전환 프로젝트](https://d2ufacxk4b6xve.cloudfront.net/mr-booster/): 반복 업무는 AI에게, 우리 팀은 더 중요한 일에. 업무·데이터 진단부터 작은 범위의 PoC 검증, 시스템 연결까지 우리 회사에 맞는 AX 전환을 함께 살펴봅니다.
 
 ## 회사 소개
-- [WHY? · 미스터디벨로를 선택해야 하는 다섯 가지 이유](https://d2ufacxk4b6xve.cloudfront.net/intro/why/): 팀의 밀도, 의도 해석, 퀄리티, 산출물, 대응속도. 외주가 다 거기서 거기라고 생각한다면, 미스터디벨로가 다른 다섯 가지를 확인해 보세요.
+- [WHY? · 미스터디벨로를 선택해야 하는 다섯 가지 이유](https://d2ufacxk4b6xve.cloudfront.net/intro/why/): 팀의 밀도, 의도 해석, 퀄리티, 산출물, 대응속도. 외주가 다 거기서 거기라고 생각한다면, 미스터디벨로가 다른 다섯 가지 이유를 직접 확인해 보세요.
 - [철학 · 의뢰한 대로가 아닌, 의도한 대로](https://d2ufacxk4b6xve.cloudfront.net/intro/philosophy/): AI 시대에도 핵심은 구현이 아니라 소통. 의도를 파악하지 못한 구현이 만드는 문제와, 기획 720시간·매주 정기미팅으로 의도부터 확인하는 미스터디벨로의 개발 철학.
 - [대표이야기 · 건축을 하던 제가, 개발사를 만든 이유](https://d2ufacxk4b6xve.cloudfront.net/intro/story/): 건축학도에서 개발자로, 2평 소호 사무실에서 홍대입구 60평까지. 의뢰한 대로가 아닌 의도한 대로 만드는 개발사를 세운 미스터디벨로 대표 송익주의 이야기.
 

@@ -109,6 +109,21 @@ for p in pages:
         fail(r, '개발 빌드인데 index 허용')
     # JSON-LD
     types = []
+    defined, refs = set(), []
+
+    def scan(v):
+        if isinstance(v, dict):
+            if set(v.keys()) == {'@id'}:
+                refs.append(v['@id'])
+            elif '@id' in v:
+                defined.add(v['@id'])
+            if v.get('@type') == 'Organization' and '@id' not in v and re.search(r'미스터\s?디벨로|MR\.DEVELLO', str(v.get('name', ''))):
+                fail(r, f'회사 엔티티 중복(@id 미참조) {v.get("name")}')
+            for x in v.values():
+                scan(x)
+        elif isinstance(v, list):
+            for x in v:
+                scan(x)
     for j in a.ld:
         try:
             d = json.loads(j)
@@ -116,8 +131,16 @@ for p in pages:
             fail(r, f'JSON-LD 파싱 실패 {e}')
             continue
         g = d.get('@graph', [d]) if isinstance(d, dict) else d
+        scan(g)
         for x in g:
             types.append(x.get('@type'))
+            if x.get('@type') in ('WebPage', 'AboutPage', 'ContactPage', 'CollectionPage'):
+                if not x.get('isPartOf'):
+                    fail(r, f'{x["@type"]} isPartOf 없음')
+                if r != '/' and not x.get('breadcrumb'):
+                    fail(r, f'{x["@type"]} breadcrumb 연결 없음')
+                if x.get('description') != desc:
+                    fail(r, f'{x["@type"]} description ≠ meta description')
             for k, v in x.items():
                 if k in ('url', 'item') and isinstance(v, str) and not v.startswith('http'):
                     fail(r, f'JSON-LD 상대 URL {k}={v}')
@@ -125,6 +148,9 @@ for p in pages:
                 n = len(x['mainEntity'])
                 if n != a.details:
                     fail(r, f'FAQPage {n}개 ≠ 화면 FAQ {a.details}개')
+    for ref in refs:
+        if ref not in defined:
+            fail(r, f'끊어진 @id 참조 {ref}')
     for need in ('ProfessionalService', 'WebSite'):
         if need not in types:
             fail(r, f'{need} 없음')

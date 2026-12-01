@@ -565,3 +565,5 @@ a,button,summary,[role=button]{-webkit-tap-highlight-color:transparent}
 /* 접근성: 본문 바로가기(키보드 포커스 시에만 보임) */
 .site-skip{position:fixed;left:16px;top:-100px;z-index:10000;padding:10px 16px;border-radius:10px;background:#111;color:#fff!important;font-size:16px;font-weight:600;text-decoration:none;transition:top .15s}
 .site-skip:focus,.site-skip:focus-visible{top:12px;outline:2px solid #fcd448;outline-offset:2px}
+/* (교차검증 수정) 타이포 클래스 ts-m14 의 #__page#__page 우선순위를 넘어서도록 */
+@media (pointer:coarse) and (max-width:1279px){#__page#__page :is(input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select):not(#_){font-size:16px!important}}
