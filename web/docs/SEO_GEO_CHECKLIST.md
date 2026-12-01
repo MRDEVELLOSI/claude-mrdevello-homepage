@@ -15,6 +15,7 @@
 | A6 | 언어 alternate | ✅ | `hreflang="ko-KR"` + `x-default` |
 | A7 | 개발 서버 noindex | ✅ | `SITE_INDEXABLE` 미설정 빌드는 noindex·robots 차단 유지 |
 | A8 | 404 페이지 noindex | ✅ | 404는 색인 제외 |
+| A10 | .txt 응답 charset | ⛔ | nginx 에 `charset utf-8;` 필요 (llms.txt 를 브라우저로 직접 열 때 한글 깨짐 방지) — 서버 설정 영역 |
 | A9 | 구 사이트 URL 301 | ⛔ | 기존 mrdevello.com 경로 목록이 필요. 서버(nginx) 설정 영역 → 목록 주시면 리다이렉트 페이지로 대응 가능 |
 
 ## B. 메타 태그
@@ -74,6 +75,11 @@
 | F3 | LCP 이미지 우선순위 | ✅ | 첫 화면 대표 이미지 `fetchpriority="high"`, lazy 금지 |
 | F4 | CSS 용량 | 🟡 | 공통 Tailwind 번들 1.9MB — 미사용 규칙 제거는 화면 깨짐 위험이 커 이번엔 측정만, 별도 작업 권장 |
 | F5 | 캐시 무효화 | ✅ | 수정된 CSS·JS는 내용 해시로 `?v=` 갱신 |
+
+## 교차검증 기록
+- 1차: `scripts/seo-audit.py` 빌드 산출물 전수 검사 (개발·운영 빌드 모두 실패 0)
+- 2차: 별도 검토 에이전트가 라이브 사이트 독립 검사 → 지적 6건(iOS 문의 입력창 14px, 포트폴리오 breadcrumb @id 끊김, WebPage 연결 누락, 문의 페이지 회사 엔티티 중복, WHY 설명 78자, llms.txt 홈 링크) 전부 수정, 검사 스크립트에 해당 항목 추가
+- 3차: 수정본 배포 후 라이브 HTML 을 내려받아 재검사 → 실패 0
 
 ## G. 운영 시 체크 (코드 외)
 - 정식 오픈 빌드: `SITE_INDEXABLE=true NEXT_PUBLIC_SITE_URL=https://mrdevello.com ./web/scripts/publish-root.sh`
