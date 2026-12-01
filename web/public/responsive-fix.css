@@ -517,3 +517,36 @@ main.q2{background:transparent!important}
 
 /* STARTER hero phone: Safari(WebKit) aspect-ratio min-content 폭 버그 → 우측 잘림 방지 */
 body.starter-body #starter_hero .phoneview{aspect-ratio:auto!important;min-width:0!important}
+
+/* ── SERVICE: 모바일 가로 스와이프 / 태블릿 2열·스와이프 (.sw) ── */
+@media (max-width:767px){
+  #__page .sw{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:stretch!important;grid-template-columns:none!important;
+    overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
+    gap:12px!important;margin-left:-20px!important;margin-right:-20px!important;padding:4px 20px 6px!important;scroll-padding-left:20px;scroll-padding-right:20px;scrollbar-width:none;-ms-overflow-style:none}
+  #__page .sw>*{flex:0 0 84%!important;width:84%!important;max-width:none!important;min-width:0!important;margin:0!important;scroll-snap-align:start;grid-column:auto!important;grid-row:auto!important}
+  #__page .sw.sw-top{align-items:flex-start!important}
+}
+@media (min-width:768px) and (max-width:1023px){
+  #__page .sw:not(.sw-hero):not(.fit-grid){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+  #__page .sw:not(.sw-hero):not(.fit-grid)>*{grid-column:auto!important;grid-row:auto!important;min-width:0!important;margin:0!important}
+  #__page .sw.sw-odd:not(.sw-hero):not(.fit-grid){display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:stretch!important;grid-template-columns:none!important;
+    overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
+    margin-left:-20px!important;margin-right:-20px!important;padding:4px 20px 6px!important;scroll-padding-left:20px;scroll-padding-right:20px;scrollbar-width:none;-ms-overflow-style:none}
+  #__page .sw.sw-odd:not(.sw-hero):not(.fit-grid)>*{flex:0 0 calc((100% - 54px)/2.25)!important;width:auto!important;max-width:none!important;scroll-snap-align:start}
+}
+#__page .sw::-webkit-scrollbar{display:none}
+#__page .sw>[aria-hidden="true"]:empty{display:none!important}
+.sw-dots{display:none;justify-content:center;align-items:center;gap:6px;margin-top:14px;height:8px}
+.sw-dots i{display:block;width:6px;height:6px;border-radius:999px;background:#d6d8dd;transition:width .25s ease,background-color .25s ease}
+.sw-dots i.on{width:18px;background:#111}
+.sw-dots.dk i{background:rgba(255,255,255,.3)}.sw-dots.dk i.on{background:#fff}
+@media (max-width:767px){.sw-dots{display:flex}}
+@media (min-width:768px) and (max-width:1023px){.sw-odd:not(.sw-hero):not(.fit-grid)+.sw-dots{display:flex}}
+/* BOOSTER 3시간→20분 흐름: 모바일 2열 칩으로 압축 */
+@media (max-width:767px){
+  #__page .bst-flow>div>div:nth-child(2){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px 8px!important;flex-wrap:nowrap!important}
+  #__page .bst-flow>div>div:nth-child(2)>div{width:auto!important;flex:none!important;gap:4px!important}
+  #__page .bst-flow>div>div:nth-child(2)>div>span:first-child{height:44px!important}
+  #__page .bst-flow>div{padding:20px 0!important;gap:12px!important}
+}
+@media (max-width:1023px){#__page .sw>span{display:none!important}}
