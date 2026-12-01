@@ -372,3 +372,5 @@ main.q2{background:transparent!important}
 #__page.service-style-b main .lv-band,.service-style-b main .lv-band,body .service-style-b main .lv-band,#__page#__page .lv-band,#__page#__page #faq.s1-keep,#__page#__page #sample.s1-keep{padding-top:88px!important;padding-bottom:88px!important}
 @media (max-width:1023px){#__page#__page .lv-band,#__page#__page #faq.s1-keep,#__page#__page #sample.s1-keep,.service-style-b main .lv-band{padding-top:64px!important;padding-bottom:64px!important}}
 @media (max-width:767px){#__page#__page .lv-band,#__page#__page #faq.s1-keep,#__page#__page #sample.s1-keep,.service-style-b main .lv-band{padding-top:48px!important;padding-bottom:48px!important}}
+/* MR.STARTER '설계도면 → 모델하우스' 노랑 화살표: 모바일에서 숨김 */
+@media (max-width:767px){#__page .svl [style*="position:absolute;left:50%;top:140px;transform:translate(-50%,0);width:68px;height:68px;border-radius:68px;background:#fcd448"]{display:none!important}}
