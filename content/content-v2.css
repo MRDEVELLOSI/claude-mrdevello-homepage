@@ -222,7 +222,7 @@
 .cx2 .cx2-end-g{background:rgba(255,255,255,.1);color:#fff!important;border:1px solid rgba(255,255,255,.18)}
 .cx2 .cx2-end-g:hover{background:rgba(255,255,255,.18)}
 /* UP NEXT 카드 */
-.cx2 .cx2-next{position:relative;display:flex;flex-direction:column;gap:14px;padding:16px;border-radius:24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff!important;transition:transform .25s,border-color .25s;backdrop-filter:blur(6px)}
+.cx2 .cx2-next{position:relative;display:flex;flex-direction:column;gap:14px;padding:16px;border-radius:24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff!important;transition:transform .25s,border-color .25s;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .cx2 .cx2-next:hover{transform:translateY(-4px) rotate(-.5deg);border-color:#fcd448}
 .cx2 .cx2-next-lbl{position:absolute;top:-13px;left:22px;padding:5px 12px;border-radius:999px;background:#f75c66;color:#fff;font-size:12px;font-weight:900;letter-spacing:.08em}
 .cx2 .cx2-next-scr{position:relative;display:flex;flex-direction:column;gap:16px;padding:28px 22px 22px;border-radius:16px;background:#fff;color:#111;aspect-ratio:16/10}

@@ -550,3 +550,18 @@ body.starter-body #starter_hero .phoneview{aspect-ratio:auto!important;min-width
   #__page .bst-flow>div{padding:20px 0!important;gap:12px!important}
 }
 @media (max-width:1023px){#__page .sw>span{display:none!important}}
+/* Safari(WebKit): 다수 요소의 filter:blur 전환이 페이지 크래시 유발 → 등장 애니메이션에서 blur 제거(투명도·이동은 유지) */
+.st-anim [data-sr],.st-anim [data-sr=photo],.wy-anim [data-sr],.wy-anim [data-sr=photo]{filter:none!important}
+/* ── 크로스브라우징 공통 ── */
+html{-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%}
+/* iOS Safari·인앱: 16px 미만 입력창은 포커스 시 화면이 강제 확대됨 → 터치 기기에서 16px */
+@media (pointer:coarse) and (max-width:1279px){input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select{font-size:16px!important}}
+/* 터치 시 회색 하이라이트 제거(포커스 표시는 유지) */
+a,button,summary,[role=button]{-webkit-tap-highlight-color:transparent}
+/* WHY 비교 박스 아이콘이 태블릿에서 화면 밖으로 4px 넘쳐 가로 스크롤 발생(Safari·Firefox) */
+@media (max-width:1279px){#__page .wy-cmp-ico{right:-6px}}
+/* SEO(CLS): 크기 속성을 새로 넣은 이미지(data-dim)는 기존과 같은 크기로 그리되, 로딩 전 비율만 예약 */
+:where(img[data-dim]){width:auto;height:auto}
+/* 접근성: 본문 바로가기(키보드 포커스 시에만 보임) */
+.site-skip{position:fixed;left:16px;top:-100px;z-index:10000;padding:10px 16px;border-radius:10px;background:#111;color:#fff!important;font-size:16px;font-weight:600;text-decoration:none;transition:top .15s}
+.site-skip:focus,.site-skip:focus-visible{top:12px;outline:2px solid #fcd448;outline-offset:2px}

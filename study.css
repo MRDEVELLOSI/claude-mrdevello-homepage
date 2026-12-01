@@ -9,7 +9,7 @@ html{scrollbar-gutter:stable}
 .devello-nav-list{display:flex;align-items:center;gap:4px;margin:0;padding:0;list-style:none}
 .devello-nav-list>li{margin:0;padding:0}
 .devello-nav-group{position:relative}
-.devello-nav-trigger{display:flex;align-items:center;gap:7px;min-height:64px;padding:0 13px;color:#111;font-size:14px!important;font-weight:500!important;white-space:nowrap;list-style:none;user-select:none}
+.devello-nav-trigger{display:flex;align-items:center;gap:7px;min-height:64px;padding:0 13px;color:#111;font-size:14px!important;font-weight:500!important;white-space:nowrap;list-style:none;-webkit-user-select:none;user-select:none}
 .devello-nav-trigger::-webkit-details-marker{display:none}
 .devello-nav-trigger:hover,.devello-nav-group[open]>.devello-nav-trigger{color:#111}
 .devello-nav-trigger[aria-current="page"]{color:#111}

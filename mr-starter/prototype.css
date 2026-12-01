@@ -238,7 +238,7 @@
 #appframe .banner b{font-size:14px;font-weight:800;color:#15142B;display:block}
 #appframe .banner span{font-size:12px;color:#3F4A1A}
 #appframe .banner i{font-size:30px;font-style:normal}
-#appframe .app .tabbar{background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-top:1px solid var(--ap-border)}
+#appframe .app .tabbar{background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--ap-border)}
 #appframe .app .tabbar .tab{color:var(--ap-text3);font-weight:600}
 #appframe .app .tabbar .tab.active{color:var(--ap-primary)}
 #appframe .app .tabbar .plus{width:52px;height:52px;border-radius:50%;background:var(--ap-primary);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:-26px;box-shadow:0 8px 20px rgba(108,92,231,.4)}
