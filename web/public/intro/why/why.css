@@ -239,7 +239,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 /* 카톡 원문 팝업 */
 .wy-modal-open{overflow:hidden}
 .wy-kkm{width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:24px;background:#fff;color:#111;box-shadow:0 30px 80px rgba(0,0,0,.35)}
-.wy-kkm::backdrop{background:rgba(10,14,22,.62);backdrop-filter:blur(3px)}
+.wy-kkm::backdrop{background:rgba(10,14,22,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
 .wy-kkm-in{display:flex;flex-direction:column;max-height:calc(100dvh - 24px)}
 .wy-kkm-h{display:flex;align-items:center;gap:10px;padding:16px 16px 12px 22px}
 .wy-kkm-h p{margin:0;font-size:16px;font-weight:700}

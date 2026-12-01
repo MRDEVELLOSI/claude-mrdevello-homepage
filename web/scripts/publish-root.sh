@@ -7,7 +7,10 @@ cd "$(dirname "$0")/.."            # web/
 # 정식 오픈 전(검색 비노출) 빌드는 개발 서버 주소로 canonical·OG 이미지 절대경로를 만든다 → 링크 공유 썸네일이 개발 서버에서도 보임.
 # 오픈 시: SITE_INDEXABLE=true NEXT_PUBLIC_SITE_URL=https://mrdevello.com ./scripts/publish-root.sh
 if [ "${SITE_INDEXABLE:-}" != "true" ]; then export NEXT_PUBLIC_SITE_URL="${NEXT_PUBLIC_SITE_URL:-https://d2ufacxk4b6xve.cloudfront.net}"; fi
+python3 scripts/gen-llms.py            # GEO: /llms.txt · /llms-full.txt (SITE_URL 반영)
 npm run build
+python3 scripts/strip-next-runtime.py  # 정적 페이지에 불필요한 Next 런타임·RSC 데이터 제거
+python3 scripts/gen-404.py             # 한국어 404 (noindex)
 ROOT="$(cd .. && pwd)"
 KEEP='^(web/|README\.md$|\.gitignore$)'
 # 이전 산출물 제거 (web/ 와 README 제외)

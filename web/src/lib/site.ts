@@ -39,6 +39,15 @@ export const ORG = {
   ],
 };
 
+/** SERVICE 5종 — 회사 schema 의 서비스 목록·llms.txt 에 사용 */
+export const SERVICES = [
+  { route: '/mr-starter/', name: 'MR.STARTER · 서비스 기획·프로토타입', description: '아이디어를 정리하고, 눌러볼 수 있는 프로토타입 링크로 화면과 흐름을 확인하는 서비스 기획.' },
+  { route: '/mr-pro/', name: 'MR.PRO · IT 턴키 개발 프로젝트', description: '기획·디자인·개발·출시까지 한 팀이 전담하는 앱·웹 턴키 개발.' },
+  { route: '/mr-team/', name: 'MR.TEAM · 운영·개선 개발팀 구독', description: '출시 이후 서비스 운영과 기능 개선을 함께하는 개발팀 구독제.' },
+  { route: '/mr-check/', name: 'MR.CHECK · 서비스 진단·개선', description: '보안·운영비·검색(SEO·GEO)을 종합 진단하고 우선순위대로 개선.' },
+  { route: '/mr-booster/', name: 'MR.BOOSTER · AX 전환 프로젝트', description: '반복 업무를 찾아 AI 스킬·자동화·사내 AI로 줄이는 AX 전환.' },
+];
+
 /** 전 페이지 공통 JSON-LD: 회사(ProfessionalService) + 웹사이트 */
 export function orgJsonLd() {
   const a = ORG.address;
@@ -61,6 +70,12 @@ export function orgJsonLd() {
         taxID: ORG.taxID,
         address: { '@type': 'PostalAddress', streetAddress: a.streetAddress, addressLocality: a.addressLocality, addressRegion: a.addressRegion, addressCountry: a.addressCountry },
         areaServed: 'KR',
+        contactPoint: [{ '@type': 'ContactPoint', contactType: 'customer service', telephone: ORG.telephone, email: ORG.email, areaServed: 'KR', availableLanguage: ['Korean'] }],
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: '미스터디벨로 서비스',
+          itemListElement: SERVICES.map((s, i) => ({ '@type': 'Offer', position: i + 1, itemOffered: { '@type': 'Service', '@id': `${SITE_URL}${s.route}#service`, name: s.name, description: s.description, url: `${SITE_URL}${s.route}` } })),
+        },
         knowsAbout: ['모바일 앱 개발', '웹 서비스 개발', '플랫폼 개발', 'MVP 개발', '턴키 개발', 'IT 외주 개발', '서비스 기획', 'UI/UX 디자인', '운영·유지보수', 'AI 전환(AX)'],
         sameAs: ORG.sameAs,
       },

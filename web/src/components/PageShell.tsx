@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import HeadNodes from './HeadNodes';
 import JsonLd from './JsonLd';
-import { getPage, readHead } from '@/lib/pages';
+import { getPage, pageJsonLd, readHead } from '@/lib/pages';
 import { orgJsonLd } from '@/lib/site';
 
 function parseStyle(s: string | null) {
@@ -21,7 +21,9 @@ export default function PageShell({ slug, children, extraHead }: { slug: string;
     <html lang="ko" className={p.htmlClass || undefined} style={parseStyle(p.htmlStyle)} suppressHydrationWarning>
       <head>
         <meta name="theme-color" content="#ffffff" />
+        <meta name="color-scheme" content="only light" />
         <JsonLd data={orgJsonLd()} />
+        {(() => { const ld = pageJsonLd(slug); return ld ? <JsonLd data={ld} /> : null; })()}
         <HeadNodes nodes={readHead(slug)} />
         {extraHead}
       </head>

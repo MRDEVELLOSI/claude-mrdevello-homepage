@@ -47,7 +47,7 @@ body.starter-body[data-starter-concept=c] #starter_hero#starter_hero .study-one{
 body.starter-body[data-starter-concept=c] #starter_hero#starter_hero .starter-hero-contents dl>div{border-radius:18px;border-color:#ebebee}
 body.starter-body[data-starter-concept=c] #starter_hero#starter_hero .starter-card-icon{background:none;border:1px solid color-mix(in srgb,var(--card-color) 30%,white);border-radius:12px}
 body.starter-body[data-starter-concept=c] #starter_hero#starter_hero .starter-live-demo{position:relative}
-.study-object{position:absolute;pointer-events:none;user-select:none;object-fit:contain;z-index:-1;animation:study-float 7s ease-in-out infinite}
+.study-object{position:absolute;pointer-events:none;-webkit-user-select:none;user-select:none;object-fit:contain;z-index:-1;animation:study-float 7s ease-in-out infinite}
 .study-object--puzzle{width:148px;height:148px;left:-112px;top:45px;transform:rotate(-13deg)}
 .study-object--cursor{width:130px;height:130px;right:-102px;bottom:140px;transform:rotate(9deg);animation-delay:-3s}
 .study-symbol{position:absolute;width:34px;height:34px;pointer-events:none;z-index:-1;opacity:.85}

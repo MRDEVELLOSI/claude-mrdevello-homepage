@@ -46,7 +46,7 @@
 .ax .mq{display:flex;gap:10px;width:max-content;animation:ax_mq 46s linear infinite}.ax .mq2{display:flex;gap:10px;width:max-content;animation:ax_mq2 52s linear infinite}
 .ax .fl{animation:ax_float 5s ease-in-out infinite}
 .ax .caret{animation:ax_caret 1s steps(1) infinite}
-.ax .blur{filter:blur(5px);user-select:none}
+.ax .blur{filter:blur(5px);-webkit-user-select:none;user-select:none}
 @keyframes ax_type{0%,6%{max-width:0}26%,100%{max-width:11.5em}}
 @keyframes ax_caret2{0%,49%{opacity:1}50%,100%{opacity:0}}
 @keyframes ax_send{0%,27%{transform:scale(1)}30%{transform:scale(.86)}33%,100%{transform:scale(1)}}

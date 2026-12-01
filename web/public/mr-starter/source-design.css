@@ -18,7 +18,7 @@
 .starter-source .btn.w{color:var(--ink)}
 .starter-source .tag{font-size:13px;font-weight:500;line-height:1.5;letter-spacing:0;background:var(--blue-s);color:var(--blue-d)}
 .starter-source .tag.d{background:#292929;color:#d7d0ec}
-.starter-source>.nav{position:relative;top:auto;z-index:20;backdrop-filter:none;background:#fff;border-block:1px solid var(--line);box-shadow:none}
+.starter-source>.nav{position:relative;top:auto;z-index:20;-webkit-backdrop-filter:none;backdrop-filter:none;background:#fff;border-block:1px solid var(--line);box-shadow:none}
 .starter-source>.nav .in{height:auto;min-height:72px}
 .starter-source>.nav .logo{font-weight:600;font-size:14px;letter-spacing:0}.starter-source>.nav .logo span{font-size:13px}
 .starter-source>.nav .nl{gap:24px;font-size:14px;color:var(--ink)}
