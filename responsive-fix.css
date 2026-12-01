@@ -506,3 +506,11 @@ main.q2{background:transparent!important}
 #__page .fx-chat{gap:5px}#__page .fx-chat .m:not(:last-of-type) em{display:none}
 #__page .fx-bars .ln span{right:auto;left:0}
 @media (max-width:767px){#__page .fit-x .fv{height:184px}#__page .fx-acc{gap:5px}#__page .fx-acc .a{padding:6px 10px}}
+/* MR.STARTER 히어로 폰 목업: 모바일에서 좌우 여백 확보(오른쪽 잘림 방지) */
+@media (max-width:767px){#__page #starter_hero .phonebox{margin-left:auto!important;margin-right:auto!important}#__page #starter_hero .starter-live-demo{overflow:visible!important}}
+/* 스타일 가이드 정렬: CONTENT·문의 — 섹션 여백 88/64/48 */
+#__page#__page #ch-youtube,#__page#__page #ch-blog,#__page#__page #ch-instagram,#__page#__page #ch-news{padding-top:88px!important;padding-bottom:88px!important}
+#__page#__page #cx2-cta-wrap,#__page#__page .cx2-cta-wrap{padding-top:88px!important}
+#__page#__page #inquiry-contact{padding-bottom:88px!important}
+@media (max-width:1023px){#__page#__page #ch-youtube,#__page#__page #ch-blog,#__page#__page #ch-instagram,#__page#__page #ch-news{padding-top:64px!important;padding-bottom:64px!important}#__page#__page #cx2-cta-wrap,#__page#__page .cx2-cta-wrap{padding-top:64px!important}#__page#__page #inquiry-contact{padding-bottom:64px!important}}
+@media (max-width:767px){#__page#__page #ch-youtube,#__page#__page #ch-blog,#__page#__page #ch-instagram,#__page#__page #ch-news{padding-top:48px!important;padding-bottom:48px!important}#__page#__page #cx2-cta-wrap,#__page#__page .cx2-cta-wrap{padding-top:48px!important}#__page#__page #inquiry-contact{padding-bottom:48px!important}}

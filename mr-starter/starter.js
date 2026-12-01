@@ -68,7 +68,7 @@ document.querySelectorAll('.starter-source a[href^="#"]').forEach(function(a){
  function fit(){
   var available=stage.clientWidth;if(!available)return;
   var desktop=matchMedia('(min-width:1024px)').matches;
-  var cap=desktop?350:320,maxHeight=desktop?Math.min(680,Math.max(560,innerHeight-300)):800;
+  var cap=desktop?350:(innerWidth<768?Math.min(300,stage.clientWidth-24):320),maxHeight=desktop?Math.min(680,Math.max(560,innerHeight-300)):800;
   var grid=stage.closest('.service-hero-grid'),caption=stage.querySelector('.stagedone');
   if(matchMedia('(min-width:1280px)').matches&&grid.clientHeight>0)maxHeight=Math.min(680,Math.max(240,grid.clientHeight-caption.offsetHeight-18));
   var width=Math.min(available,cap,maxHeight/856*402),scale=Math.max(.1,width/402);
