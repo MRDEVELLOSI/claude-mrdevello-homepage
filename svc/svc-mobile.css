@@ -168,9 +168,9 @@
 /* FAQ 질문: 검정 글자 + 상품색 하이라이트 */
 #__page .svl summary:has(.fq-t),#__page .svl details[open] summary:has(.fq-t){color:#111!important}
 #__page .svl .fq-w{display:block;flex:1;min-width:0}
-#__page .svl .fq-t{display:inline;color:#111;padding:0 4px;margin:0 -4px;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(transparent 58%,var(--fq-h) 58%)}
-#__page .lv-starter{--fq-h:rgba(167,110,248,.38)}
-#__page .lv-pro{--fq-h:rgba(16,160,232,.32)}
-#__page .lv-team{--fq-h:rgba(252,108,40,.32)}
-#__page .lv-check{--fq-h:rgba(4,184,76,.3)}
-#__page .lv-booster{--fq-h:#ffe273}
+#__page .svl .fq-t{display:inline;color:#111;text-decoration:underline;text-decoration-color:var(--fq-h);text-decoration-thickness:3px;text-underline-offset:5px;text-decoration-skip-ink:none}
+#__page .lv-starter{--fq-h:#A76EF8}
+#__page .lv-pro{--fq-h:#10A0E8}
+#__page .lv-team{--fq-h:#FC6C28}
+#__page .lv-check{--fq-h:#04B84C}
+#__page .lv-booster{--fq-h:#FCD448}
