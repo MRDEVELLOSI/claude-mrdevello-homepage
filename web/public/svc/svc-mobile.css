@@ -103,3 +103,21 @@
   #__page#__page .mx-g2.mx-noart>*>div:last-child img{width:32px!important;height:32px!important}
 }
 @media (max-width:767px){#__page#__page .mx-cut5>p:nth-of-type(n+6){display:none!important}}
+
+/* STARTER: 보통은 vs MR.STARTER 진행 순서 비교 */
+.sx-flow{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.sx-row{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;gap:12px;padding:12px 14px;border-radius:16px}
+.sx-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sx-chips span{padding:8px 12px;border-radius:10px;line-height:1.3}
+.sx-chips i{font-style:normal}
+.sx-old{background:rgba(255,255,255,.4)}
+.sx-old .sx-lb{color:#8a7a45}
+.sx-old span{background:rgba(17,17,17,.06);color:#8f8a7a}
+.sx-old i{color:#b9a866}
+.sx-new{background:#fff;border:2px solid #7560c9;box-shadow:0 10px 24px rgba(117,96,201,.18)}
+.sx-new .sx-lb{color:#7560c9}
+.sx-new span{background:#f1edfb;color:#4b3c9e}
+.sx-new span.on{background:#7560c9;color:#fff}
+.sx-new span.end{background:#111;color:#fff}
+.sx-new i{color:#7560c9}
+@media (max-width:767px){.sx-row{grid-template-columns:minmax(0,1fr);gap:8px;padding:12px}.sx-chips span{padding:7px 10px}}
