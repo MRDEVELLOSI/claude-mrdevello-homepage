@@ -20,3 +20,4 @@
  #starter_hero#starter_hero .shf-list>li::before{top:44px;bottom:2px;left:19px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,#d9d4f5 0 6px,transparent 6px 12px)}
  #starter_hero#starter_hero .shf-n{margin-top:2px}
 }
+@media (min-width:768px) and (max-width:1279px){#starter_hero#starter_hero .shf-list{gap:20px}#starter_hero#starter_hero .shf-list>li::before{right:-16px}}
