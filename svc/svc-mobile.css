@@ -384,3 +384,34 @@
 @media(max-width:1023px){#__page .cpc{grid-template-columns:1fr}#__page .cpc .live{position:static}}
 @media(max-width:767px){#__page .cpc{margin-top:40px}#__page .cpc .tl::before{left:20px}#__page .cpc .it{width:auto;margin-left:52px!important;padding:16px}#__page .cpc .it::after{left:-52px!important;right:auto!important;width:34px;height:34px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){#__page .cpc .it{opacity:1;transform:none;animation:none!important}}
+/* CHECK 9개 영역: 높이 줄이기 (PC 2단, 태블릿·모바일 체크 항목 칩) */
+@media(min-width:1024px){
+#__page .c9i .paper{padding:28px 32px}
+#__page .c9i .pg:not([hidden]){display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);column-gap:36px;align-items:start}
+#__page .c9i .pg>.ph{grid-column:1/-1;grid-row:1;margin-bottom:6px}
+#__page .c9i .pg>h3{grid-column:1;grid-row:2}
+#__page .c9i .pg>.tg{grid-column:1;grid-row:3;margin-bottom:14px}
+#__page .c9i .pg>.fig{grid-column:1;grid-row:4/6;margin:0}
+#__page .c9i .pg>.ck9-out{grid-column:1;grid-row:6;margin-top:14px}
+#__page .c9i .pg>.tb:not(.fdt){grid-column:2;grid-row:2/5;margin:10px 0 12px}
+#__page .c9i .pg>.tb.fdt{grid-column:2;grid-row:5/7;margin:0}
+#__page .c9i .tb .th,#__page .c9i .tb .tr{padding:6px 8px}
+#__page .c9i .stamp{top:auto!important;right:auto!important;left:calc(46% - 110px);bottom:64px!important;width:76px;height:76px}
+}
+@media(max-width:1023px){
+#__page .c9i .tb:not(.fdt){display:flex;flex-wrap:wrap;gap:6px}
+#__page .c9i .tb:not(.fdt) .th{display:none}
+#__page .c9i .tb:not(.fdt) .tr{display:inline-flex;align-items:center;gap:4px;padding:6px 10px;border:0;border-radius:8px;background:#F5F7F6;font-size:12px;line-height:1.35}
+#__page .c9i .tb:not(.fdt) .tr::before{content:"✓";color:#04B84C;font-weight:900}
+#__page .c9i .tb:not(.fdt) .tr .ok{display:none}
+#__page .c9i .fig>small{display:none}
+#__page .c9i .fig{margin-bottom:12px}
+}
+@media(min-width:768px) and (max-width:1023px){#__page .c9i .stamp{top:-18px!important;bottom:auto!important;right:-10px!important;left:auto!important;width:64px;height:64px}}
+@media(min-width:1024px){#__page .c9i .fig>small{display:none}}
+/* BOOSTER 결과물 카드: 상단 영역·그림 박스 높이 통일 */
+@media(min-width:768px){
+#__page .bx-out>.card>div:first-child{height:256px;min-height:0!important;padding:24px!important;justify-content:stretch!important;box-sizing:border-box}
+#__page .bx-out>.card>div:first-child>div:first-child{flex:1 1 auto;min-height:0;box-sizing:border-box;justify-content:center;align-content:center}
+#__page .bx-out>.card>div:last-child{flex:1;padding:24px 28px 28px!important}
+}
