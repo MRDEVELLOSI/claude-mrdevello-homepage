@@ -704,3 +704,4 @@ br.mo-br,br.tb-br,br.pc-br,br.mt-br{display:none}
 #__page .bx-out>.card:nth-child(6)>div:first-child>div>div{animation:bx_q 5s ease .9s infinite both}
 @keyframes bx_q{0%{opacity:0;transform:translateY(10px) scale(.96)}12%,86%{opacity:1;transform:none}96%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){#__page .bx-out *{animation:none!important}}
+@media (max-width:1023px){#contentful-header#contentful-header#contentful-header .devello-contact-button,#contentful-header#contentful-header#contentful-header .devello-contact-button *{font-weight:700!important}}
