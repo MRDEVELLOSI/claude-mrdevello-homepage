@@ -121,3 +121,7 @@
 .sx-new span.end{background:#111;color:#fff}
 .sx-new i{color:#7560c9}
 @media (max-width:767px){.sx-row{grid-template-columns:minmax(0,1fr);gap:8px;padding:12px}.sx-chips span{padding:7px 10px}}
+.mx-even strong{background:transparent!important;font-weight:400}
+.mx-even .mx-cmp-h .b{color:#111}
+.mx-even .mx-cmp-h>*{background:#f7f7f9!important}
+.mx-even>div>em,.mx-even>div>strong{color:#333}
