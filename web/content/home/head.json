@@ -51,7 +51,7 @@
   "tag": "link",
   "attrs": {
    "rel": "preload",
-   "href": "/assets/pretendard-subset.5c7247768a.woff2",
+   "href": "/assets/pretendard-subset.252c4520d0.woff2",
    "as": "font",
    "type": "font/woff2",
    "crossorigin": ""
@@ -62,7 +62,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/page-experience.0be3a66ff9a5.css?v=9fbc58bf"
+   "href": "/page-experience.0be3a66ff9a5.css?v=92a7669c"
   },
   "inner": null
  },
@@ -83,7 +83,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/supplied-section-font.css?v=7e013fad"
+   "href": "/supplied-section-font.css?v=db513170"
   },
   "inner": null
  },

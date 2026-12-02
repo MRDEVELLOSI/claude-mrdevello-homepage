@@ -1,6 +1,6 @@
 (()=>{
  'use strict';
- const routes=new Set(["/", "/mr-starter/", "/mr-team/", "/mr-pro/", "/mr-booster/", "/intro/philosophy/", "/inquiry/", "/mr-check/"]);
+ const routes=new Set(["/", "/mr-starter/", "/mr-pro/", "/mr-team/", "/mr-check/", "/mr-booster/", "/inquiry/", "/intro/why/", "/intro/philosophy/", "/intro/story/", "/portfolio/", "/portfolio/writing-museum/", "/portfolio/powder-room/", "/portfolio/celegram/", "/portfolio/celelink/", "/portfolio/sharisu/", "/portfolio/careerscan/", "/portfolio/k-architecture/", "/portfolio/pogeun/", "/portfolio/jollypot/", "/portfolio/comhwal/", "/portfolio/hyundai/", "/portfolio/link-school/", "/portfolio/paradise-busan/", "/portfolio/paradise-incheon/", "/portfolio/vroong/", "/portfolio/ocu/", "/portfolio/ttokttok365/", "/portfolio/dear-monday/", "/portfolio/atrasan/", "/portfolio/phone-people/", "/portfolio/nolto/", "/portfolio/artiket/", "/portfolio/drdp/", "/portfolio/pet-era/", "/portfolio/kingsland/", "/portfolio/unsae-now/", "/portfolio/heart-share/", "/content/"]);
  const requested=new Set();
  function prefetch(event){
   const link=event.target.closest?.('a[href]');
@@ -13,6 +13,7 @@
  }
  document.addEventListener('pointerover',prefetch,{passive:true});
  document.addEventListener('focusin',prefetch);
+ document.addEventListener('touchstart',prefetch,{passive:true});
  if('serviceWorker' in navigator){
   const register=()=>navigator.serviceWorker.register('/font-cache.bd41f6cc3c6c.js',{scope:'/',updateViaCache:'none'}).catch(()=>{});
   if(document.readyState==='complete')register();else addEventListener('load',register,{once:true});
