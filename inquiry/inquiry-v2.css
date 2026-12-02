@@ -14,7 +14,7 @@
 .q2-left-in{position:sticky;top:110px;display:flex;flex-direction:column;gap:30px}
 .q2-hand{width:96px;height:96px;object-fit:contain;margin-bottom:-6px}
 .q2 h1{font-size:64px;font-weight:900;line-height:1.2;letter-spacing:-.055em}
-.q2-blue{color:#10a0e8}.q2-yellow{color:#f5b70a}
+.q2-blue{color:#10a0e8}.q2-yellow{color:#FCD448}
 .q2-lead{display:flex;flex-direction:column;gap:8px}.q2-lead b{font-size:20px;font-weight:800}.q2-lead span{font-size:16px;color:#888;line-height:1.6}
 .q2-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .q2-steps li{display:flex;flex-direction:column;gap:8px;padding-top:14px;border-top:3px solid color-mix(in srgb,var(--c) 60%,#fff)}

@@ -1,9 +1,9 @@
 /* Shared SERVICE hero slots. Values are implementation choices, not reference measurements. */
-body.starter-body{--service-hero-accent:#7560c9;--service-hero-badge:#6b55ba;--service-hero-line:#ded5f1;--service-hero-tint:#f1edf9}
-body.pro-body{--service-hero-accent:#1687df;--service-hero-badge:#0b78cf;--service-hero-line:#c8e3ff;--service-hero-tint:#e4f2ff}
-body.team-body{--service-hero-accent:#e0742b;--service-hero-badge:#e0742b;--service-hero-line:#f3d8c2;--service-hero-tint:#fdf1e6}
-body.check-body{--service-hero-accent:#34634c;--service-hero-badge:#34634c;--service-hero-line:#cbded1;--service-hero-tint:#eef8f2}
-body.ax-body{--service-hero-accent:#966522;--service-hero-badge:#85551c;--service-hero-line:#ead9b3;--service-hero-tint:#fff8e8}
+body.starter-body{--service-hero-accent:#A76EF8;--service-hero-badge:#8B5CF6;--service-hero-line:#ded5f1;--service-hero-tint:#f1edf9}
+body.pro-body{--service-hero-accent:#10A0E8;--service-hero-badge:#0B93DB;--service-hero-line:#c8e3ff;--service-hero-tint:#e4f2ff}
+body.team-body{--service-hero-accent:#FC6C28;--service-hero-badge:#FC6C28;--service-hero-line:#f3d8c2;--service-hero-tint:#fdf1e6}
+body.check-body{--service-hero-accent:#04B84C;--service-hero-badge:#04B84C;--service-hero-line:#cbded1;--service-hero-tint:#eef8f2}
+body.ax-body{--service-hero-accent:#E5A000;--service-hero-badge:#E5A000;--service-hero-line:#ead9b3;--service-hero-tint:#fff8e8}
 body:is(.starter-body,.pro-body,.team-body,.ax-body) :is(#starter_hero,#pro_hero,#team_hero,#check_hero,#booster_hero){padding-top:72px;padding-bottom:80px}
 body:is(.starter-body,.pro-body,.team-body,.ax-body) :is(#starter_hero,#pro_hero,#team_hero,#check_hero,#booster_hero) .service-hero-grid{align-items:start}
 body:is(.starter-body,.pro-body,.team-body,.ax-body) :is(#starter_hero,#pro_hero,#team_hero,#check_hero,#booster_hero) .service-hero-grid .service-hero-copy{align-self:start;min-width:0;font-size:16px;line-height:1.6}

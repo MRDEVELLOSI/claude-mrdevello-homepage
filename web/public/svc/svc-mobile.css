@@ -114,12 +114,12 @@
 .sx-old .sx-lb{color:#8a7a45}
 .sx-old span{background:rgba(17,17,17,.06);color:#8f8a7a}
 .sx-old i{color:#b9a866}
-.sx-new{background:#fff;border:2px solid #7560c9;box-shadow:0 10px 24px rgba(117,96,201,.18)}
-.sx-new .sx-lb{color:#7560c9}
-.sx-new span{background:#f1edfb;color:#4b3c9e}
-.sx-new span.on{background:#7560c9;color:#fff}
+.sx-new{background:#fff;border:2px solid #A76EF8;box-shadow:0 10px 24px rgba(167,110,248,.18)}
+.sx-new .sx-lb{color:#A76EF8}
+.sx-new span{background:#f1edfb;color:#8B5CF6}
+.sx-new span.on{background:#A76EF8;color:#fff}
 .sx-new span.end{background:#111;color:#fff}
-.sx-new i{color:#7560c9}
+.sx-new i{color:#A76EF8}
 @media (max-width:767px){.sx-row{grid-template-columns:minmax(0,1fr);gap:8px;padding:12px}.sx-chips span{padding:7px 10px}}
 .mx-even strong{background:transparent!important;font-weight:400}
 .mx-even .mx-cmp-h .b{color:#111}

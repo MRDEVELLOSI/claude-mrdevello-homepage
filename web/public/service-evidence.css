@@ -1,10 +1,10 @@
 /* Service-specific imagery and tangible deliverables. Layout values are implementation
    proposals from DEVELLO_UI_GUIDELINES.md, not reference measurements. */
-.starter-body{--evidence-tint:#f1eef7;--evidence-accent:#7560c9}
-.pro-body{--evidence-tint:#eff5ff;--evidence-accent:#3766ae}
-.team-body{--evidence-tint:#fdf1e6;--evidence-accent:#e0742b}
-.care-body{--evidence-tint:#eef8f2;--evidence-accent:#34634c}
-.ax-body{--evidence-tint:#fff8e8;--evidence-accent:#85551c}
+.starter-body{--evidence-tint:#f1eef7;--evidence-accent:#A76EF8}
+.pro-body{--evidence-tint:#eff5ff;--evidence-accent:#10A0E8}
+.team-body{--evidence-tint:#fdf1e6;--evidence-accent:#FC6C28}
+.care-body{--evidence-tint:#eef8f2;--evidence-accent:#04B84C}
+.ax-body{--evidence-tint:#fff8e8;--evidence-accent:#E5A000}
 /* Keep each service's original soft brand gradient from its own stylesheet. */
 body :is(.starter-hero,.pro-hero,.team-hero,.care-hero,.ax-hero){padding-top:72px;padding-bottom:48px}
 body :is(.starter-hero-inner,.pro-hero-inner,.team-hero .hero-inner,.ax-hero-inner){padding-top:0;padding-bottom:0}

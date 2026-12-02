@@ -20,7 +20,7 @@
   #__page#__page#__page .svl [style="display:flex;gap:12px"]:has(>span[style*="align-self:center;font-size:26px"])>div{min-width:0!important;padding:24px 20px!important}
   /* MR.BOOSTER 진행 방식: POC 괄호 라벨이 제목과 겹치지 않게 */
   #__page#__page#__page .svl [style*="margin-top:56px;position:relative"]{margin-top:32px!important}
-  #__page#__page#__page .svl [style*="margin-top:56px;position:relative"]>span[style*="border:2px solid #f5b70a"]{display:none}
+  #__page#__page#__page .svl [style*="margin-top:56px;position:relative"]>span[style*="border:2px solid #FCD448"]{display:none}
   #__page#__page#__page .svl [style*="margin-top:56px;position:relative"]>span[style*="position:absolute;left:25%"]{position:static!important;display:table!important;transform:none!important;margin:0 0 14px!important}
   /* 콘텐츠 상단 바로가기 탭 */
   #__page#__page#__page .ch-jump-in{justify-content:center;gap:4px;padding-left:12px;padding-right:12px}
@@ -383,9 +383,9 @@ main.q2{background:transparent!important}
 #__page .fit-grid .fv-sub{font-size:12px;font-weight:600;color:#9A9A9A;margin-top:-4px}
 #__page .fit-grid .fv-doc i{display:block;height:6px;border-radius:6px;background:#EDEEF0;width:92%}
 #__page .fit-grid .fv-doc i.s{width:68%}#__page .fit-grid .fv-doc i.s2{width:80%}
-#__page .fit-grid .fv-link{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;border:1.5px solid #7560C9;background:#F4F1FC}
-#__page .fit-grid .fv-play{flex:none;width:22px;height:22px;border-radius:50%;background:#7560C9;color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center}
-#__page .fit-grid .fv-link span:last-child{display:flex;flex-direction:column;font-size:12px;font-weight:600;color:#7560C9;line-height:1.3}
+#__page .fit-grid .fv-link{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;border:1.5px solid #A76EF8;background:#F4F1FC}
+#__page .fit-grid .fv-play{flex:none;width:22px;height:22px;border-radius:50%;background:#A76EF8;color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center}
+#__page .fit-grid .fv-link span:last-child{display:flex;flex-direction:column;font-size:12px;font-weight:600;color:#A76EF8;line-height:1.3}
 #__page .fit-grid .fv-link em{font-style:normal;font-size:12px;font-weight:700;color:#111}
 #__page .fit-grid .fv-cur{position:absolute;width:26px;height:26px;left:calc(50% + 34px);top:118px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.2))}
 #__page .fit-grid .fv-slides{position:relative;width:96px;height:72px}

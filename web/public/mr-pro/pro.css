@@ -1,6 +1,6 @@
 /* Dimensions, timing and neutral tokens follow the common guide's proposals.
-   PRO tint #eff5ff is inherited from the existing service menu; #3766ae is a page accent. */
-:root{--font-sans:"Pretendard",sans-serif;--pro-ink:#0d0d0d;--pro-muted:#4e535c;--pro-caption:#727780;--pro-line:#e5e5e5;--pro-tint:#eff5ff;--pro-accent:#3766ae}
+   PRO tint #eff5ff is inherited from the existing service menu; #10A0E8 is a page accent. */
+:root{--font-sans:"Pretendard",sans-serif;--pro-ink:#0d0d0d;--pro-muted:#4e535c;--pro-caption:#727780;--pro-line:#e5e5e5;--pro-tint:#eff5ff;--pro-accent:#10A0E8}
 html{font-family:var(--font-sans);scroll-behavior:smooth;scroll-padding-top:96px}
 body.pro-body{font-family:var(--font-sans);font-size:16px;line-height:1.6;color:var(--pro-ink);-webkit-font-smoothing:antialiased}
 .pro-body a{color:inherit;text-decoration:none}.pro-body button{font:inherit;cursor:pointer}.pro-body a,.pro-body button{-webkit-tap-highlight-color:transparent}

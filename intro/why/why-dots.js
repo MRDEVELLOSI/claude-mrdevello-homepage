@@ -24,7 +24,7 @@
   const arrow = fx('', `<svg viewBox="0 0 400 200" width="270" height="135"><path d="M20 20 L380 182" stroke="#111" stroke-width="7" stroke-linecap="round"/><path d="M346.1 184.2 L380 182 L359.2 155.1" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M25.5 22.5 L5.1 28.7 M25.5 22.5 L16.6 3.1 M40.1 29 L19.7 35.2 M40.1 29 L31.2 9.7" fill="none" stroke="${C[1]}" stroke-width="6" stroke-linecap="round"/></svg>`, { left: '-267px', top: '-127px' });
   const mag = fx('wd-mag', [0, 1, 2, 3, 4, 2, 1, 0, 3].map((k) => `<span style="background:${C[k]}"></span>`).join(''), { left: '110px', top: '60px' });
   const DOCS = ['기획서', '화면설계', '개발문서', 'QA 리포트'], DC = [C[0], C[1], C[3], C[4]];
-  const docs = DOCS.map((n, j) => fx('', `<div class="wd-doc" style="--c:${DC[j]};${j === 1 ? '--t:#9a6c00;' : ''}left:0;top:0"><b>${n}</b></div>`, { left: (-250 + j * 120) + 'px', top: (-170 + j * 46) + 'px' }));
+  const docs = DOCS.map((n, j) => fx('', `<div class="wd-doc" style="--c:${DC[j]};${j === 1 ? '--t:#E5A000;' : ''}left:0;top:0"><b>${n}</b></div>`, { left: (-250 + j * 120) + 'px', top: (-170 + j * 46) + 'px' }));
   const chk = fx('wd-chk', '✓', { left: '150px', top: '-70px' });
   const speed = fx('', C.map((c, j) => `<span class="wd-speed" style="left:${-340 + j * 70}px;top:${150 + j * 6}px;width:${60 - j * 6}px;background:${tint(c, .5)}"></span>`).join(''), { left: '0', top: '0' });
   const sand = fx('wd-sand', '⏳', { left: '150px', top: '120px' });

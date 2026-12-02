@@ -11,7 +11,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/intro/story/story.css?v=fc852a59"
+   "href": "/intro/story/story.css?v=04e581ba"
   },
   "inner": null
  },
@@ -114,7 +114,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/responsive-fix.css?v=643d4d42"
+   "href": "/responsive-fix.css?v=59d977d0"
   },
   "inner": null
  },

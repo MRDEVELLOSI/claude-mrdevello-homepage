@@ -1,9 +1,9 @@
 /* 서비스 히어로 · 시안 A — 연결된 3단계 흐름 (5개 상품 공통) */
-#starter_hero{--shf-c:#7560c9;--shf-tx:#7560c9;--shf-on:#fff;--shf-l:#d9d4f5;--shf-sh:rgba(117,96,201,.28)}
-#pro_hero{--shf-c:#1687df;--shf-tx:#1687df;--shf-on:#fff;--shf-l:#c9e1f7;--shf-sh:rgba(22,135,223,.26)}
-#team_hero{--shf-c:#e0742b;--shf-tx:#e0742b;--shf-on:#fff;--shf-l:#f6d6bf;--shf-sh:rgba(224,116,43,.26)}
-#check_hero{--shf-c:#34634c;--shf-tx:#34634c;--shf-on:#fff;--shf-l:#c6d8ce;--shf-sh:rgba(52,99,76,.26)}
-#booster_hero{--shf-c:#f5b70a;--shf-tx:#9a6c00;--shf-on:#111;--shf-l:#f3dc9a;--shf-sh:rgba(245,183,10,.3)}
+#starter_hero{--shf-c:#A76EF8;--shf-tx:#A76EF8;--shf-on:#fff;--shf-l:#E3D3FC;--shf-sh:rgba(167,110,248,.28)}
+#pro_hero{--shf-c:#10A0E8;--shf-tx:#10A0E8;--shf-on:#fff;--shf-l:#BDE5F9;--shf-sh:rgba(16,160,232,.26)}
+#team_hero{--shf-c:#FC6C28;--shf-tx:#FC6C28;--shf-on:#fff;--shf-l:#FED3BE;--shf-sh:rgba(252,108,40,.26)}
+#check_hero{--shf-c:#04B84C;--shf-tx:#04B84C;--shf-on:#fff;--shf-l:#B4EBC9;--shf-sh:rgba(4,184,76,.26)}
+#booster_hero{--shf-c:#FCD448;--shf-tx:#E5A000;--shf-on:#111;--shf-l:#FDE9A4;--shf-sh:rgba(252,212,72,.3)}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf{margin-top:32px;max-width:608px;width:100%;text-align:left;word-break:keep-all;overflow-wrap:break-word}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf>.shf-lbl{display:block;margin:0 0 16px;line-height:1.5;color:#6b6b76;letter-spacing:-.01em}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf>.shf-lbl::before{content:none;display:none}

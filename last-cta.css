@@ -171,7 +171,7 @@
 #last-cta .ls-h2{font-size:40px}
 #last-cta .ls-svc[data-i="4"].is-on .ls-svc__sit{color:#111!important}
 #last-cta .ls-svc[data-i="4"].is-on .ls-svc__no,#last-cta .ls-svc[data-i="4"].is-on .ls-svc__name{color:rgba(17,17,17,.7)!important}
-#last-cta .ls-svc[data-i="4"]:not(.is-on) .ls-svc__no,#last-cta .ls-svc[data-i="4"]:not(.is-on) .ls-svc__name{color:#b07f00!important}
+#last-cta .ls-svc[data-i="4"]:not(.is-on) .ls-svc__no,#last-cta .ls-svc[data-i="4"]:not(.is-on) .ls-svc__name{color:#E5A000!important}
 #last-cta .ls-det[data-i="4"] .ls-det__h b{color:#d99f00!important}
 @media (max-width:700px){
 #last-cta .ls-quote{font-size:16px;flex-wrap:wrap;justify-content:center}

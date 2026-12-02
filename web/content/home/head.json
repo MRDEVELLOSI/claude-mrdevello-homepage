@@ -192,7 +192,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/last-cta.css?v=6"
+   "href": "/last-cta.css?v=87ea9eb1"
   },
   "inner": null
  },
@@ -232,7 +232,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/responsive-fix.css?v=643d4d42"
+   "href": "/responsive-fix.css?v=59d977d0"
   },
   "inner": null
  },
