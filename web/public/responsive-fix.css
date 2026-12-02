@@ -573,3 +573,12 @@ a,button,summary,[role=button]{-webkit-tap-highlight-color:transparent}
 .site-skip:focus,.site-skip:focus-visible{top:12px;outline:2px solid #fcd448;outline-offset:2px}
 /* (교차검증 수정) 타이포 클래스 ts-m14 의 #__page#__page 우선순위를 넘어서도록 */
 @media (pointer:coarse) and (max-width:1279px){#__page#__page :is(input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select):not(#_){font-size:16px!important}}
+/* 개행: 제목은 균형 있게, 하이라이트는 한 줄로, 문단은 외톨이 줄 방지 */
+:is(h1,h2,h3,.ts-p96,.ts-p64,.ts-p40,.ts-p32){text-wrap:balance}
+:is(.sd,p.ts-p18,p.ts-p16){text-wrap:pretty}
+.mk,.st-mk,.st-u{white-space:nowrap}
+br.mo-br,br.tb-br,br.pc-br,br.mt-br{display:none}
+@media (max-width:767px){br.mo-br,br.mt-br{display:inline}}
+@media (min-width:768px) and (max-width:1023px){br.tb-br,br.mt-br{display:inline}}
+@media (min-width:1024px){br.pc-br{display:inline}}
+@media (max-width:767px){br.no-mo{display:none}}

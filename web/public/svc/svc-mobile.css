@@ -1,6 +1,6 @@
 /* 서비스 상세 5종 · 태블릿/모바일 정렬과 카드 노출 (슬라이드 없이 모두 보이기) */
-.mo-t,.mo-br{display:none}
-@media (max-width:767px){.pc-t{display:none!important}.mo-t{display:inline}br.mo-br{display:inline}}
+.mo-t{display:none}
+@media (max-width:767px){.pc-t{display:none!important}.mo-t{display:inline}}
 
 /* 태블릿: 좌우 여백을 헤더·히어로(40px)에 맞춤 */
 @media (min-width:768px) and (max-width:1023px){

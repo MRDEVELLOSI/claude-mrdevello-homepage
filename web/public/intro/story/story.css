@@ -228,7 +228,7 @@ html{scroll-behavior:smooth;scroll-padding-top:100px}
   .st-ch-panel{padding:56px 24px;border-radius:28px}
   .st-ch-icon{width:84px;height:84px;right:16px;top:20px}
   .st-ch h2{font-size:30px}
-  .st-ch h2 br,.st-p br,.st-p-md br,.st-closing h2 br,.st-end br{display:none}
+  .st-p br,.st-p-md br{display:none}
   .st-h3{margin-top:56px!important;font-size:26px}
   .st-p{font-size:16px}.st-p-md{font-size:18px}.st-p-lg{font-size:20px}
   .st-end,.st-end-u,.st-end-center{margin-top:44px!important;font-size:24px}
@@ -404,7 +404,7 @@ html{scroll-behavior:smooth;scroll-padding-top:100px}
 .st-anim .st-think-bub[data-sr]{transform-origin:0 100%}
 .st-think-avw{display:block;width:112px;height:112px;border-radius:999px;overflow:hidden;border:5px solid #fff;box-shadow:0 12px 28px rgba(0,0,0,.12);background:#dfe9f3}
 .st-think-avw .st-think-av{width:100%;height:100%;border:0;box-shadow:none;border-radius:0;object-fit:cover;object-position:50% 0;transform:scale(1.75);transform-origin:50% 44%}
-@media (max-width:767px){.st-think-avw{width:84px;height:84px}.st-think-bub .st-ask-q br{display:none}.st-think-q1{left:10px}}
+@media (max-width:767px){.st-think-avw{width:84px;height:84px}.st-think-q1{left:10px}}
 /* ── 챕터 3D 아이콘: 더 크게, 좌우로 여러 개 ── */
 .st-ch .st-ch-icon,.st-ch-1 .st-ch-icon,.st-ch-4 .st-ch-icon{width:150px;height:150px;top:-44px;right:48px}
 .st-ch-deco{width:132px;height:132px;z-index:2}
