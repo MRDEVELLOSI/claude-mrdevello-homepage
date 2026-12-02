@@ -583,3 +583,23 @@ br.mo-br,br.tb-br,br.pc-br,br.mt-br{display:none}
 @media (min-width:1024px){br.pc-br{display:inline}}
 @media (max-width:767px){br.no-mo{display:none}}
 @media (max-width:1023px){:is(.sd,.service-hero-description,.shf-d,.lead,p.ts-p18,.st-p){text-wrap:balance}}
+/* STARTER 이런 분께 — 카드 1·2 애니메이션 */
+#__page .fit-grid .c1 .fv-cur{animation:fv_cur 3.2s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes fv_cur{0%{transform:translate(46px,40px);opacity:0}12%{opacity:1}45%{transform:translate(-8px,-10px)}52%{transform:translate(-8px,-10px) scale(.82)}60%{transform:translate(-8px,-10px) scale(1)}88%{transform:translate(-8px,-10px);opacity:1}100%{transform:translate(-8px,-10px);opacity:0}}
+#__page .fit-grid .c1 .fv-link{animation:fv_link 3.2s ease infinite}
+@keyframes fv_link{0%,48%{box-shadow:0 0 0 0 rgba(167,110,248,0);transform:scale(1)}54%{box-shadow:0 0 0 6px rgba(167,110,248,.25);transform:scale(1.05)}70%,100%{box-shadow:0 0 0 12px rgba(167,110,248,0);transform:scale(1)}}
+#__page .fit-grid .c1 .fv-play{animation:fv_play 3.2s ease infinite}
+@keyframes fv_play{0%,50%{background:#A76EF8}56%,80%{background:#111}100%{background:#A76EF8}}
+#__page .fit-grid .c1 .fv-doc{animation:fv_float 4s ease-in-out infinite}
+@keyframes fv_float{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(-3deg) translateY(-5px)}}
+#__page .fit-grid .c2 .fv-slides{animation:fv_slides 3.6s ease infinite}
+@keyframes fv_slides{0%,20%{opacity:1;transform:none}55%,85%{opacity:.45;transform:scale(.92) rotate(-4deg)}100%{opacity:1;transform:none}}
+#__page .fit-grid .c2 .fv-arr{animation:fv_arr 1.2s ease-in-out infinite}
+@keyframes fv_arr{0%,100%{transform:translateX(-3px)}50%{transform:translateX(4px)}}
+#__page .fit-grid .c2 .fv-phone{animation:fv_phone 3.6s ease infinite}
+@keyframes fv_phone{0%,20%{transform:translateY(6px) scale(.96)}50%,90%{transform:none;box-shadow:0 14px 28px rgba(4,184,76,.22)}100%{transform:translateY(6px) scale(.96)}}
+#__page .fit-grid .c2 .fv-phone i{background:linear-gradient(90deg,#EDEEF0 0,#dff5e8 50%,#EDEEF0 100%);background-size:200% 100%;animation:fv_shim 1.8s linear infinite}
+@keyframes fv_shim{to{background-position:-200% 0}}
+#__page .fit-grid .c2 .fv-ph-btn{animation:fv_btn 1.8s ease-in-out infinite}
+@keyframes fv_btn{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){#__page .fit-grid .c1 *,#__page .fit-grid .c2 *,#__page .fit-grid .c1 .fv-doc,#__page .fit-grid .c2 .fv-slides,#__page .fit-grid .c2 .fv-phone{animation:none!important}}

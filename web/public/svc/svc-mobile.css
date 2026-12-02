@@ -125,3 +125,43 @@
 .mx-even .mx-cmp-h .b{color:#111}
 .mx-even .mx-cmp-h>*{background:#f7f7f9!important}
 .mx-even>div>em,.mx-even>div>strong{color:#333}
+/* MR.TEAM 인수 섹션 (시안 B) */
+#__page .th-b{margin-top:56px;display:grid;grid-template-columns:380px 1fr;gap:20px;word-break:keep-all;text-align:left}
+#__page .th-b *{box-sizing:border-box}
+#__page .th-box{padding:32px;border-radius:24px;background:#111;color:#fff}
+#__page .th-box small{display:block;color:#FCD448}
+#__page .th-box h3{margin:8px 0 18px;line-height:1.4;color:#fff}
+#__page .th-box ul{margin:0;padding:0}
+#__page .th-box li{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-top:1px solid rgba(255,255,255,.12)}
+#__page .th-box li em{font-style:normal;padding:4px 10px;border-radius:999px;background:rgba(252,108,40,.22);color:#FF9A6A}
+#__page .th-tags{margin-top:18px;display:flex;flex-direction:column;gap:8px}
+#__page .th-tags p{margin:0;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.07);color:rgba(255,255,255,.8);line-height:1.6}
+#__page .th-tags b{color:#fff}
+#__page .th-steps{margin:0;padding:0;display:grid;grid-template-columns:1fr;grid-auto-rows:1fr;gap:12px}
+#__page .th-steps li{list-style:none;position:relative;padding:24px 24px 24px 88px;border-radius:20px;background:#fff;border:1px solid #E5E5E5;display:flex;flex-direction:column;justify-content:center;gap:6px}
+#__page .th-steps i{position:absolute;left:24px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:14px;background:#FFEDE5;color:#FC6C28;display:grid;place-items:center;font-style:normal}
+#__page .th-steps li:first-child i{background:#FC6C28;color:#fff}
+#__page .th-steps b{color:#111}
+#__page .th-steps p{margin:0;line-height:1.6;color:#555}
+@media (max-width:1023px){#__page .th-b{grid-template-columns:1fr}#__page .th-steps{grid-template-columns:1fr 1fr;grid-auto-rows:auto}}
+@media (max-width:767px){#__page .th-b{margin-top:40px}#__page .th-box{padding:24px}#__page .th-steps{grid-template-columns:1fr}#__page .th-steps li{padding:18px 18px 18px 76px}#__page .th-steps i{left:18px}}
+/* MR.TEAM 구독 유형 (STARTER 받으시는 것 레이아웃) */
+#__page .tp-tabs{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:12px;word-break:keep-all}
+#__page .tp-tab{padding:20px 24px;border-radius:16px;background:#fff;border:1.5px solid rgba(252,108,40,.35);display:flex;flex-direction:column;gap:4px}
+#__page .tp-tab small{color:#FC6C28}
+#__page .tp-tab b{color:#111}
+#__page .tp-tab p{margin:0;color:#555;line-height:1.55}
+#__page .tp-card{margin-top:20px;padding:20px 32px 12px;color:#111;border:1px solid #eceef0}
+#__page .tp-tbl{width:100%;border-collapse:collapse;table-layout:fixed}
+#__page .tp-tbl th{padding:16px 12px;text-align:center;color:#FC6C28;background:rgba(252,108,40,.08)}
+#__page .tp-tbl th:nth-child(2){border-radius:16px 0 0 0}#__page .tp-tbl th:nth-child(3){border-radius:0 16px 0 0}
+#__page .tp-tbl th.tp-l{background:none;width:40%}
+#__page .tp-tbl td{padding:13px 10px;border-top:1px solid #ececf0;line-height:1.45;word-break:keep-all}
+#__page .tp-tbl .tp-l{text-align:left;color:#111}
+#__page .tp-tbl .tp-c{text-align:center;color:#333}
+#__page .tp-tbl tr>td:nth-child(n+2){background:rgba(252,108,40,.03)}
+@media (max-width:767px){#__page .tp-tabs{margin-top:32px;gap:8px}#__page .tp-tab{padding:14px 14px}#__page .tp-card{padding:8px 10px 4px}#__page .tp-tbl th{padding:12px 6px}#__page .tp-tbl th.tp-l{width:34%}#__page .tp-tbl td{padding:11px 6px}}
+/* 지금 상황에 맞는 서비스 카드 아이콘 */
+#__page .fit-card .fit-ic{position:absolute;top:24px;right:24px;width:72px;height:72px;object-fit:contain;pointer-events:none}
+#__page .fit-card>span:first-of-type,#__page .fit-card>h3{padding-right:80px}
+@media (max-width:767px){#__page .fit-card .fit-ic{top:18px;right:18px;width:56px;height:56px}#__page .fit-card>span:first-of-type,#__page .fit-card>h3{padding-right:64px}}
