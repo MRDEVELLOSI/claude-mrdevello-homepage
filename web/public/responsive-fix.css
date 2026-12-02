@@ -542,6 +542,12 @@ body.starter-body #starter_hero .phoneview{aspect-ratio:auto!important;min-width
 .sw-dots.dk i{background:rgba(255,255,255,.3)}.sw-dots.dk i.on{background:#fff}
 @media (max-width:767px){.sw-dots{display:flex}}
 @media (min-width:768px) and (max-width:1023px){.sw-odd:not(.sw-hero):not(.fit-grid)+.sw-dots{display:flex}}
+/* 태블릿: 3개짜리 카드 묶음은 슬라이드 대신 3열로 모두 노출 */
+@media (min-width:768px) and (max-width:1023px){
+  #__page#__page .sw.sw-odd:not(.sw-hero):not(.fit-grid):not(:has(>:nth-child(4))){display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important;overflow:visible!important;scroll-snap-type:none;margin-left:0!important;margin-right:0!important;padding:0!important}
+  #__page#__page .sw.sw-odd:not(.sw-hero):not(.fit-grid):not(:has(>:nth-child(4)))>*{flex:none!important;width:auto!important;min-width:0!important}
+  .sw-odd:not(.sw-hero):not(.fit-grid):not(:has(>:nth-child(4)))+.sw-dots{display:none!important}
+}
 /* BOOSTER 3시간→20분 흐름: 모바일 2열 칩으로 압축 */
 @media (max-width:767px){
   #__page .bst-flow>div>div:nth-child(2){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px 8px!important;flex-wrap:nowrap!important}
