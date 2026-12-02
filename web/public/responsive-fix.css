@@ -671,3 +671,36 @@ br.mo-br,br.tb-br,br.pc-br,br.mt-br{display:none}
 #__page .fx-flag{animation:fx_flag 5s ease infinite both}
 @keyframes fx_flag{0%,30%{opacity:0;transform:translateY(-6px)}40%,86%{opacity:1;transform:none}96%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){#__page .fit-x *{animation:none!important}}
+/* BOOSTER 손에 남는 결과물 카드 애니메이션 */
+#__page .bx-out>.card>div:first-child>div{--d:0s}
+/* 1 업무 지도: 칸이 차례로 채워짐 */
+#__page .bx-out>.card:nth-child(1)>div:first-child>div>span[style*="height:30px"]{animation:bx_cell 4.5s ease infinite both}
+#__page .bx-out>.card:nth-child(1)>div:first-child>div>span:nth-child(n+8){animation-delay:.1s}
+#__page .bx-out>.card:nth-child(1)>div:first-child>div>span:nth-child(n+14){animation-delay:.45s}
+#__page .bx-out>.card:nth-child(1)>div:first-child>div>span:nth-child(n+20){animation-delay:.8s}
+#__page .bx-out>.card:nth-child(1)>div:first-child>div>span:nth-child(6n+3){animation-delay:.2s}
+@keyframes bx_cell{0%{transform:scale(.3);opacity:0}14%,86%{transform:none;opacity:1}100%{transform:scale(.3);opacity:0}}
+/* 2 스킬 세트: 파일이 하나씩 들어옴 */
+#__page .bx-out>.card:nth-child(2)>div:first-child>div>p{animation:bx_file 5s ease infinite both}
+#__page .bx-out>.card:nth-child(2)>div:first-child>div>p:nth-child(2){animation-delay:.35s}#__page .bx-out>.card:nth-child(2)>div:first-child>div>p:nth-child(3){animation-delay:.7s}#__page .bx-out>.card:nth-child(2)>div:first-child>div>p:nth-child(4){animation-delay:1.05s}#__page .bx-out>.card:nth-child(2)>div:first-child>div>p:nth-child(5){animation-delay:1.4s}
+@keyframes bx_file{0%{opacity:0;transform:translateX(-14px)}10%,88%{opacity:1;transform:none}100%{opacity:0}}
+/* 3 1장 가이드: 단계가 차례로 강조 */
+#__page .bx-out>.card:nth-child(3)>div:first-child>div>p{border-radius:8px;animation:bx_step 4.5s ease infinite}
+#__page .bx-out>.card:nth-child(3)>div:first-child>div>p:nth-of-type(2){animation-delay:1.5s}#__page .bx-out>.card:nth-child(3)>div:first-child>div>p:nth-of-type(3){animation-delay:3s}
+@keyframes bx_step{0%,100%{background:transparent;transform:none}8%,28%{background:rgba(252,108,40,.12);transform:translateX(4px)}36%{background:transparent;transform:none}}
+#__page .bx-out>.card:nth-child(3)>div:first-child>div{animation:bx_float 4s ease-in-out infinite}
+@keyframes bx_float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+/* 4 실습 교육: 체크가 차례로 찍힘 */
+#__page .bx-out>.card:nth-child(4)>div:first-child>div>p>span:first-child{animation:bx_tick 4.5s ease infinite both}
+#__page .bx-out>.card:nth-child(4)>div:first-child>div>p:nth-of-type(2)>span:first-child{animation-delay:.6s}#__page .bx-out>.card:nth-child(4)>div:first-child>div>p:nth-of-type(3)>span:first-child{animation-delay:1.2s}
+@keyframes bx_tick{0%,8%{transform:scale(0)}18%{transform:scale(1.25)}24%,88%{transform:scale(1)}100%{transform:scale(0)}}
+/* 5 전후 리포트: 막대가 차오르고 도입 후 막대는 짧게 */
+#__page .bx-out>.card:nth-child(5)>div:first-child>div i{transform-origin:0 50%;animation:bx_bar 4.6s cubic-bezier(.3,0,.2,1) infinite both}
+#__page .bx-out>.card:nth-child(5)>div:first-child>div>div>div>i:nth-child(2){animation-delay:.5s}
+#__page .bx-out>.card:nth-child(5)>div:first-child>div>div:last-child i{animation:none}
+@keyframes bx_bar{0%{transform:scaleX(0)}24%,88%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+/* 6 사내 전용 AI: 질문 → 답변 순서로 */
+#__page .bx-out>.card:nth-child(6)>div:first-child>div>p{animation:bx_q 5s ease infinite both}
+#__page .bx-out>.card:nth-child(6)>div:first-child>div>div{animation:bx_q 5s ease .9s infinite both}
+@keyframes bx_q{0%{opacity:0;transform:translateY(10px) scale(.96)}12%,86%{opacity:1;transform:none}96%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){#__page .bx-out *{animation:none!important}}
