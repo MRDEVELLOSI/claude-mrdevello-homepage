@@ -1,0 +1,93 @@
+/* 서비스 상세 5종 · 태블릿/모바일 정렬과 카드 노출 (슬라이드 없이 모두 보이기) */
+.mo-t,.mo-br{display:none}
+@media (max-width:767px){.pc-t{display:none!important}.mo-t{display:inline}br.mo-br{display:inline}}
+
+/* 태블릿: 좌우 여백을 헤더·히어로(40px)에 맞춤 */
+@media (min-width:768px) and (max-width:1023px){
+  #__page#__page .lv-in{padding-left:40px;padding-right:40px}
+  #__page#__page #faq .wrap{padding-left:0;padding-right:0}
+}
+@media (max-width:767px){
+  #__page#__page #faq .wrap{padding-left:0;padding-right:0}
+}
+
+/* 슬라이드 해제: 태블릿·모바일 모두 카드 전부 노출 */
+@media (max-width:1023px){
+  #__page#__page .sw:not(.sw-hero){overflow:visible!important;scroll-snap-type:none!important;margin-left:0!important;margin-right:0!important;padding:0!important}
+  #__page#__page .sw:not(.sw-hero)>*{flex:none!important;width:auto!important;max-width:none!important;min-width:0!important}
+  #__page#__page .sw:not(.sw-hero)>[aria-hidden="true"]:empty{display:none!important}
+  .sw-dots{display:none!important}
+}
+@media (min-width:768px) and (max-width:1023px){
+  #__page#__page .sw.sw-odd:not(.sw-hero):not(.fit-grid){display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important}
+}
+@media (max-width:767px){
+  #__page#__page .sw:not(.sw-hero){display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+}
+
+/* ── 모바일 전용 블록 / 숨김 ── */
+.mx{display:none}
+@media (max-width:767px){
+  #__page#__page .mx{display:block}
+  #__page#__page#__page .mxh{display:none!important}
+}
+
+/* ── 모바일: 2장 비교 카드를 나란히(이미지형) ── */
+@media (max-width:767px){
+  #__page#__page .sw.mx-pair:not(.sw-hero){grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;position:relative}
+  #__page#__page .mx-pair>.card{border-radius:16px!important}
+  #__page#__page .mx-pair>.card svg,#__page#__page .mx-pair>.card img{height:112px!important}
+  #__page#__page .mx-pair>.card>div:last-child{padding:12px 12px 14px!important;gap:4px!important}
+  #__page#__page .mx-pair>span{top:38px!important;width:34px!important;height:34px!important;font-size:16px!important;z-index:2}
+}
+
+/* ── 모바일: 번호 카드 → 한 줄 요약형 ── */
+@media (max-width:767px){
+  #__page#__page .sw.mx-rows:not(.sw-hero){gap:8px!important}
+  #__page#__page .mx-rows>*{position:relative;display:grid!important;grid-template-columns:auto minmax(0,1fr);column-gap:12px!important;row-gap:4px!important;align-content:start;padding:16px!important;min-height:0!important;transform:none!important}
+  #__page#__page .mx-rows>*>*{grid-column:2;margin:0!important}
+  #__page#__page .mx-rows>*>:first-child{grid-column:1;grid-row:1/span 2;align-self:start;line-height:1.3!important;white-space:nowrap;min-width:26px}
+  #__page#__page .mx-rows>*>div:first-child{display:contents}
+  #__page#__page .mx-rows>*>div:first-child>:first-child{grid-column:1;grid-row:1/span 2;align-self:start;line-height:1.3!important}
+  #__page#__page .mx-rows>*>div:first-child>.pill{position:absolute;top:14px;right:14px;grid-column:auto}
+  #__page#__page .mx-rows>*:has(.pill) h3{padding-right:72px}
+  #__page#__page .mx-rows>* p{line-height:1.55!important}
+}
+
+/* ── 모바일: 문제 카드(일러스트+설명) → 가로 행 ── */
+@media (max-width:767px){
+  #__page#__page .fit-grid{gap:8px!important}
+  #__page#__page .fit-grid .fit-c{flex-direction:row!important;align-items:center!important;gap:14px!important;padding:12px 14px 12px 12px!important;overflow:hidden}
+  #__page#__page .fit-grid .fv{flex:0 0 260px!important;width:260px!important;height:260px!important;transform:scale(.42);transform-origin:0 0;margin:0 -150.8px -150.8px 0!important;border-radius:36px!important}
+  #__page#__page .fit-grid .fit-c>div:last-child{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+  #__page#__page .fit-grid .fit-c h3{margin:0!important;line-height:1.4!important}
+  #__page#__page .fit-grid .fit-c p{margin:0!important;line-height:1.55!important}
+}
+
+/* ── 모바일: 비교표 ── */
+.mx-cmp{border-radius:20px;background:#fff;border:1px solid #ececf0;overflow:hidden}
+.mx-cmp>div{display:grid;grid-template-columns:84px minmax(0,1fr) minmax(0,1fr);align-items:center}
+.mx-cmp>div>*{padding:11px 10px;line-height:1.45;word-break:keep-all}
+.mx-cmp>div+div{border-top:1px solid #f0f0f3}
+.mx-cmp-h>*{padding-top:14px!important;padding-bottom:12px!important}
+.mx-cmp-h .a{color:#999}
+.mx-cmp-h .b{color:var(--c)}
+.mx-cmp span{color:#888}
+.mx-cmp em{font-style:normal;color:#999}
+.mx-cmp strong{color:#111;background:var(--t)}
+.mx-cmp-h strong{background:var(--t)}
+.mx-cmp>div>strong{align-self:stretch;display:flex;align-items:center}
+
+/* ── 모바일: 2열 미니 카드 ── */
+@media (max-width:767px){
+  #__page#__page .sw.mx-g2:not(.sw-hero){grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  #__page#__page .mx-g2>*{padding:14px!important;border-radius:16px!important;min-height:0!important;gap:6px!important;transform:none!important}
+  #__page#__page .mx-g2>.mx-full{grid-column:1/-1!important;grid-row:auto!important}
+  #__page#__page .mx-g2.mx-noart>*>:first-child{display:none!important}
+  #__page#__page .mx-g2>.mx-lead{flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:12px!important}
+  #__page#__page .mx-g2>.mx-lead img{width:44px!important;height:44px!important}
+  #__page#__page .mx-rows.mx-ico img{width:40px!important;height:40px!important}
+  #__page#__page .mx-chips{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important}
+  #__page#__page .mx-chips>b{display:none!important}
+  #__page#__page .mx-chips>span{padding:12px 0!important}
+}
