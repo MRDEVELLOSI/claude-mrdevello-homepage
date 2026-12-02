@@ -22,6 +22,8 @@ export default function PageShell({ slug, children, extraHead }: { slug: string;
       <head>
         <meta name="theme-color" content="#ffffff" />
         <meta name="color-scheme" content="only light" />
+        {/* 크롬·엣지·삼성 인터넷: 링크에 마우스를 올리거나 누르기 시작하면 다음 페이지를 미리 받아 둠 → 페이지 전환 즉시 */}
+        <script type="speculationrules" dangerouslySetInnerHTML={{ __html: JSON.stringify({ prefetch: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/*.*' } }] }, eagerness: 'moderate' }] }) }} />
         <JsonLd data={orgJsonLd()} />
         {(() => { const ld = pageJsonLd(slug); return ld ? <JsonLd data={ld} /> : null; })()}
         <HeadNodes nodes={readHead(slug)} />

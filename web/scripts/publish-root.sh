@@ -8,6 +8,11 @@ cd "$(dirname "$0")/.."            # web/
 # 오픈 시: SITE_INDEXABLE=true NEXT_PUBLIC_SITE_URL=https://mrdevello.com ./scripts/publish-root.sh
 if [ "${SITE_INDEXABLE:-}" != "true" ]; then export NEXT_PUBLIC_SITE_URL="${NEXT_PUBLIC_SITE_URL:-https://d2ufacxk4b6xve.cloudfront.net}"; fi
 python3 scripts/gen-llms.py            # GEO: /llms.txt · /llms-full.txt (SITE_URL 반영)
+python3 scripts/subset-font.py         # 사이트에 쓰인 글자만 담은 폰트(2MB→약 200KB) — 문구가 바뀌면 자동 반영
+for h in 93a44be20de215bbef 228dd2f8c6d9aaa343 4de152b42431b4c839; do  # 홈 대형 CSS 미사용 규칙 제거(1.9MB→약 280KB)
+  python3 scripts/purge-css.py public/assets/$h.css public/assets/$h.p.css
+done
+python3 scripts/bust-cache.py          # 바뀐 CSS·JS 의 ?v= 캐시 버전 갱신
 npm run build
 python3 scripts/strip-next-runtime.py  # 정적 페이지에 불필요한 Next 런타임·RSC 데이터 제거
 python3 scripts/gen-404.py             # 한국어 404 (noindex)
