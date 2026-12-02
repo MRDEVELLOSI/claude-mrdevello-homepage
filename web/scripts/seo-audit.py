@@ -185,7 +185,7 @@ if len(locs) != len(pages):
     fail('sitemap', f'loc {len(locs)} ≠ 페이지 {len(pages)}')
 mods = set(re.findall(r'<lastmod>(.*?)</lastmod>', sm))
 if len(mods) < 2:
-    fail('sitemap', 'lastmod 가 전부 같음')
+    warns.append('sitemap: lastmod 가 전부 같음 (전 페이지 본문이 한 커밋에서 바뀐 경우 정상)')
 if sm.count('<image:loc>') < len(pages):
     fail('sitemap', '이미지 항목 부족')
 rb = open(os.path.join(OUT, 'robots.txt'), encoding='utf-8').read()
