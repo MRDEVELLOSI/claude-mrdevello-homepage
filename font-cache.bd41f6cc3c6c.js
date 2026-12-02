@@ -1,6 +1,6 @@
 'use strict';
-const FONT_URLS=["/assets/pretendard-subset.67a5fb6bc9.woff2"];
-const CACHE='devello-fonts-67a5fb6bc9';
+const FONT_URLS=["/assets/pretendard-subset.c8ecbe05ce.woff2"];
+const CACHE='devello-fonts-c8ecbe05ce';
 self.addEventListener('install',event=>event.waitUntil(
  caches.open(CACHE).then(cache=>cache.addAll(FONT_URLS)).then(()=>self.skipWaiting())
 ));
