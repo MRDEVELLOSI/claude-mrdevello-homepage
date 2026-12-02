@@ -1,15 +1,20 @@
 /* 서비스 히어로 · 시안 A — 연결된 3단계 흐름 (5개 상품 공통) */
+#starter_hero{--shf-c:#7560c9;--shf-tx:#7560c9;--shf-on:#fff;--shf-l:#d9d4f5;--shf-sh:rgba(117,96,201,.28)}
+#pro_hero{--shf-c:#1687df;--shf-tx:#1687df;--shf-on:#fff;--shf-l:#c9e1f7;--shf-sh:rgba(22,135,223,.26)}
+#team_hero{--shf-c:#e0742b;--shf-tx:#e0742b;--shf-on:#fff;--shf-l:#f6d6bf;--shf-sh:rgba(224,116,43,.26)}
+#check_hero{--shf-c:#34634c;--shf-tx:#34634c;--shf-on:#fff;--shf-l:#c6d8ce;--shf-sh:rgba(52,99,76,.26)}
+#booster_hero{--shf-c:#f5b70a;--shf-tx:#9a6c00;--shf-on:#111;--shf-l:#f3dc9a;--shf-sh:rgba(245,183,10,.3)}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf{margin-top:32px;max-width:608px;width:100%;text-align:left;word-break:keep-all;overflow-wrap:break-word}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf>.shf-lbl{display:block;margin:0 0 16px;line-height:1.5;color:#6b6b76;letter-spacing:-.01em}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf>.shf-lbl::before{content:none;display:none}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;position:relative}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li{position:relative;padding:52px 0 0;margin:0}
-#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li::before{content:"";position:absolute;top:19px;left:44px;right:-24px;height:2px;background:repeating-linear-gradient(90deg,#d9d4f5 0 6px,transparent 6px 12px)}
+#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li::before{content:"";position:absolute;top:19px;left:44px;right:-24px;height:2px;background:repeating-linear-gradient(90deg,var(--shf-l) 0 6px,transparent 6px 12px)}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li:last-child::before{display:none}
-#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-ic{position:absolute;top:0;left:0;width:40px;height:40px;border-radius:12px;background:#7560c9;color:#fff;display:grid;place-items:center;box-shadow:0 6px 16px rgba(117,96,201,.28);transform:none}
-#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li:nth-child(n+2) .shf-ic{background:#fff;color:#7560c9;border:1.5px solid #d9d4f5;box-shadow:none}
+#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-ic{position:absolute;top:0;left:0;width:40px;height:40px;border-radius:12px;background:var(--shf-c);color:var(--shf-on);display:grid;place-items:center;box-shadow:0 6px 16px var(--shf-sh);transform:none}
+#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li:nth-child(n+2) .shf-ic{background:#fff;color:var(--shf-tx);border:1.5px solid var(--shf-l);box-shadow:none}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-ic svg{display:block;width:20px;height:20px;max-width:none}
-#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-n{display:block;margin:0 0 6px;line-height:1.4;color:#7560c9;letter-spacing:.04em}
+#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-n{display:block;margin:0 0 6px;line-height:1.4;color:var(--shf-tx);letter-spacing:.04em}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-t{display:block;margin:0 0 6px;line-height:1.4;color:#111;letter-spacing:-.02em}
 #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-d{display:block;line-height:1.6;color:#5d5d68}
 @media (min-width:768px) and (max-width:1279px){#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list{gap:20px}#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li::before{right:-16px}}
@@ -18,6 +23,6 @@
  #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list{grid-template-columns:1fr;gap:0}
  #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li{padding:0 0 22px 56px;min-height:40px}
  #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li:last-child{padding-bottom:0}
- #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li::before{top:44px;bottom:2px;left:19px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,#d9d4f5 0 6px,transparent 6px 12px)}
+ #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li::before{top:44px;bottom:2px;left:19px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--shf-l) 0 6px,transparent 6px 12px)}
  #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-n{margin-top:2px}
 }
