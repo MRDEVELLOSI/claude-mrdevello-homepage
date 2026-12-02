@@ -77,7 +77,7 @@ document.querySelectorAll('.starter-source a[href^="#"]').forEach(function(a){
  function sendVisibility(){var r=stage.getBoundingClientRect();var overlap=Math.max(0,Math.min(r.bottom,innerHeight)-Math.max(r.top,0));frame.style.setProperty('--cue-play',overlap/Math.min(r.height,innerHeight)>.35?'running':'paused');}
  var step=0,requests=false,chatReply=false,instruction=document.getElementById('demo-instruction'),steps=stage.querySelectorAll('.demo-steps li');
  function paint(){
-  var copy=['‘모임 열기’ 버튼을 클릭하면 시연을 시작합니다.',requests?'도착한 신청의 ‘승인’ 버튼으로 참여를 확정합니다.':'모임을 생성했습니다. 잠시 후 참여 신청이 도착합니다.','채팅방을 열고 메시지를 입력해 전송합니다.',chatReply?'예시 답장을 확인한 뒤 왼쪽 위 버튼으로 홈에서 결과를 확인합니다.':'메시지를 전송했습니다. 잠시 후 예시 답장을 표시합니다.','모임 생성부터 참여 승인·채팅까지 체험했습니다. 다른 화면도 자유롭게 탐색합니다.'];
+  var copy=['‘모임 열기’ 버튼을 클릭하면 시연을 시작합니다.',requests?'도착한 신청의 ‘승인’ 버튼으로 참여를 확정합니다.':'모임을 생성했습니다. 잠시 후 참여 신청이 도착합니다.','채팅방을 열고 메시지를 입력해 전송합니다.',chatReply?'답장을 확인한 뒤 왼쪽 위 버튼으로 홈에서 결과를 확인합니다.':'메시지를 전송했습니다. 잠시 후 답장을 표시합니다.','모임 생성부터 참여 승인·채팅까지 체험했습니다. 다른 화면도 자유롭게 탐색합니다.'];
   instruction.textContent=copy[step];stage.dataset.demoStep=step;
   steps.forEach(function(item,i){item.classList.toggle('is-done',i<step);if(i===step)item.setAttribute('aria-current','step');else item.removeAttribute('aria-current');});
  }
