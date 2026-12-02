@@ -293,3 +293,5 @@
 #__page .bd-act b{padding:7px 16px;border-radius:8px;background:#111;color:#fff;font-size:12px;animation:bd_pulse 2s ease-in-out infinite}
 @media (max-width:767px){#__page .bd-paper,#__page .bd-job{padding:18px 16px}#__page .bd-sign{position:static;margin-top:12px;width:max-content;margin-left:auto}#__page .bd-send{position:static;display:inline-block;margin:0 18px 14px}}
 @media (prefers-reduced-motion:reduce){#__page .bd *{animation:none!important}}
+/* BOOSTER 부서별: 세로로 쌓이는 모바일에서는 화살표를 아래로 */
+@media (max-width:1023px){#__page [data-lvp^="dept:"] span[style*="width:44px"]{transform:rotate(90deg)}}
