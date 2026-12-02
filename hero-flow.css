@@ -26,3 +26,13 @@
  #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li::before{top:44px;bottom:2px;left:19px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--shf-l) 0 6px,transparent 6px 12px)}
  #__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-n{margin-top:2px}
 }
+/* STEP 01→03 순서대로 색이 채워지는 애니메이션 */
+#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li .shf-ic{border:1.5px solid var(--shf-l);animation:shf_on 4.5s ease-in-out infinite both}
+#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li:nth-child(2) .shf-ic{animation-delay:1.5s}
+#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li:nth-child(3) .shf-ic{animation-delay:3s}
+@keyframes shf_on{0%{background:#fff;color:var(--shf-tx);border-color:var(--shf-l);box-shadow:none;transform:none}6%,28%{background:var(--shf-c);color:var(--shf-on);border-color:var(--shf-c);box-shadow:0 6px 16px var(--shf-sh);transform:scale(1.08)}12%{transform:scale(1)}34%,100%{background:#fff;color:var(--shf-tx);border-color:var(--shf-l);box-shadow:none;transform:none}}
+#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li .shf-n{animation:shf_n 4.5s ease-in-out infinite both}
+#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li:nth-child(2) .shf-n{animation-delay:1.5s}
+#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero):is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li:nth-child(3) .shf-n{animation-delay:3s}
+@keyframes shf_n{0%,34%,100%{opacity:.55}6%,28%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li .shf-ic,#__page :is(#starter_hero,#pro_hero,#check_hero,#team_hero,#booster_hero) .shf-list>li .shf-n{animation:none}}
