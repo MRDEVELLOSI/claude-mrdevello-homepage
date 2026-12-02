@@ -29,27 +29,6 @@
       toast: '영업 채널에 새 문의 알림 전달 완료'
     },
     {
-      tab: '영수증 → 지출결의',
-      srcLabel: '들어온 자료 · 영수증 사진',
-      src:
-        '<div class="rcpt-wrap"><div class="rcpt">한결한식 마포점<br>2026.11.18 12:41<hr>정식 x4 &nbsp; 52,000<br>음료 x4 &nbsp;&nbsp; 16,000<hr><span class="tot">합계 &nbsp;&nbsp;&nbsp; 68,000</span><br>신용 승인 완료</div>' +
-        '<div class="rcpt-note"><b style="color:#141619">메모</b><br>“거래처 미팅 점심”<br><span style="color:#6d7073">사진 1장 · 업로드 12:55</span></div></div>',
-      fields: [
-        ['사용일', '2026.11.18'],
-        ['가맹점', '한결한식 마포점'],
-        ['금액', '68,000원'],
-        ['계정 과목', '접대비 <span class="ai-badge">AI 추천</span>'],
-        ['참석자', '4명 · 명단 없음', 'flag', '입력 필요']
-      ],
-      count: '5개 항목',
-      checkTitle: '참석자 명단 확인 필요',
-      checkText: '사내 규정에 따라 참석자를 입력합니다.',
-      approve: '명단 넣고 결재 요청',
-      doneTitle: '지출결의서 작성 · 결재 요청 완료',
-      doneText: '접대비 68,000원 · 팀장 결재 대기',
-      toast: '팀장에게 결재 요청 알림 전달 완료'
-    },
-    {
       tab: '발주서 통일',
       srcLabel: '들어온 자료 · 거래처 발주 3건',
       src:
@@ -172,7 +151,7 @@
     outEl.querySelectorAll('.flag').forEach(function (f) { f.classList.remove('flag'); });
     outEl.querySelectorAll('.flag-badge').forEach(function (b) { b.className = 'ai-badge'; b.textContent = '확인됨'; });
     act('<div class="bst-done"><span class="ok">' + CHECK + '</span><div class="bst-act-text"><b>' + s.doneTitle + '</b>' + s.doneText + '</div></div>' +
-        '<button type="button" class="bst-btn ghost" data-annotation-target="booster-demo-action" data-act="next">다른 예시 보기</button>');
+        '<button type="button" class="bst-btn ghost" data-annotation-target="booster-demo-action" data-act="next">다른 업무 보기</button>');
     aiText.textContent = '담당자 확인 후 시스템 등록 완료';
     toastText.textContent = s.toast;
     later(function () { toastEl.classList.add('show'); }, 150);
