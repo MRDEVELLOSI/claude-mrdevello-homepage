@@ -27,7 +27,7 @@
   "tag": "script",
   "attrs": {
    "defer": "",
-   "src": "/navigation.js?v=e98175695b"
+   "src": "/navigation.js?v=7a76fb46c6"
   },
   "inner": null
  },
@@ -42,7 +42,7 @@
   "tag": "link",
   "attrs": {
    "rel": "preload",
-   "href": "/assets/pretendard-subset.8c989298d3.woff2",
+   "href": "/assets/pretendard-subset.0765eeb10b.woff2",
    "as": "font",
    "type": "font/woff2",
    "crossorigin": ""
@@ -53,7 +53,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/page-experience.0be3a66ff9a5.css?v=90fd8375"
+   "href": "/page-experience.0be3a66ff9a5.css?v=212bec31"
   },
   "inner": null
  },
@@ -123,6 +123,22 @@
   "attrs": {
    "src": "/header-scroll.js?v=4",
    "defer": ""
+  },
+  "inner": null
+ },
+ {
+  "tag": "link",
+  "attrs": {
+   "rel": "stylesheet",
+   "href": "/soft-motion.css?v=31c25266"
+  },
+  "inner": null
+ },
+ {
+  "tag": "script",
+  "attrs": {
+   "defer": "",
+   "src": "/soft-motion.js?v=8a686963"
   },
   "inner": null
  }
