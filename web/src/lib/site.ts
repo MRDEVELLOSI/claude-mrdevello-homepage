@@ -9,7 +9,7 @@ export const SITE_NAME = '미스터디벨로';
 export const OG_SITE_NAME = '미스터 디벨로';
 
 /** 링크 공유 썸네일 기본값 (1200×630) — 페이지별 ogImage 가 없으면 사용 */
-export const DEFAULT_OG = { url: '/og-image.jpg', width: 1200, height: 630 };
+export const DEFAULT_OG = { url: '/og-cover.jpg', width: 1200, height: 630 };
 
 /** 검색엔진 소유 확인 (기존 mrdevello.com 과 동일) */
 export const VERIFICATION = {
