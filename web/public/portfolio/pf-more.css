@@ -82,3 +82,17 @@
 .pfr-main~.mf .mf-info,.pfr-main~.mf .mf-info span{color:#A8A8B0!important}
 .pfr-main~.mf .mf-info em,.pfr-main~.mf .mf-copy{color:#6E6E78!important}
 .pfr-main~.mf .mf-info i{color:#3A3A42!important}
+/* 화면 미공개 카드: 빈 이미지 + 클릭 시 토스트 */
+button.pfm-card{width:100%;border:0;margin:0;font:inherit;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none}
+.pfm-blank{position:relative;width:min(100%,240px);height:160px;border-radius:14px 14px 0 0;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#6E6E78;transition:transform .4s cubic-bezier(.2,.8,.3,1)}
+.pfm-blank-bar{position:absolute;left:14px;top:12px;width:28px;height:6px;border-radius:6px;background:rgba(255,255,255,.1)}
+.pfm-blank-bar::after{content:"";position:absolute;left:36px;top:0;width:60px;height:6px;border-radius:6px;background:rgba(255,255,255,.06)}
+.pfm-blank-ic{display:flex;width:44px;height:44px;border-radius:44px;align-items:center;justify-content:center;background:rgba(255,255,255,.06);color:#A8A8B0}
+.pfm-blank-tx{color:#6E6E78;letter-spacing:0;font-size:12px!important;line-height:1.4}
+.pfm-card:hover .pfm-blank{transform:translateY(-6px)}
+.pfm-toast{position:fixed;left:50%;bottom:40px;z-index:200;transform:translate(-50%,16px);display:flex;align-items:center;gap:10px;max-width:calc(100% - 40px);padding:14px 22px;border-radius:999px;background:#fff;color:#111;box-shadow:0 12px 40px rgba(0,0,0,.4);opacity:0;visibility:hidden;pointer-events:none;white-space:nowrap;transition:opacity .25s,transform .25s cubic-bezier(.2,.8,.3,1),visibility 0s .25s}
+.pfm-toast.is-on{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .25s,transform .25s cubic-bezier(.2,.8,.3,1)}
+.pfm-toast svg{flex:none;color:#111}
+@media (max-width:1023px){.pfm-blank{height:136px}}
+@media (max-width:767px){.pfm-blank{height:96px;border-radius:10px 10px 0 0;gap:6px}.pfm-blank-ic{width:32px;height:32px}.pfm-blank-ic svg{width:16px;height:16px}.pfm-blank-bar{left:10px;top:9px;width:20px;height:4px}.pfm-blank-bar::after{left:26px;width:36px;height:4px}.pfm-toast{bottom:24px;padding:12px 18px}}
+@media (prefers-reduced-motion:reduce){.pfm-toast{transition:none}}

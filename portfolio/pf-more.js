@@ -18,6 +18,16 @@
     if (live) live.textContent = `${chip.textContent.replace(/\d+$/, '').trim()} ${n}개 프로젝트`;
     chip.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
   }));
+  const toast = sec.querySelector('.pfm-toast');
+  let tt;
+  const LOCK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+  sec.querySelectorAll('.pfm-lock').forEach((b) => b.addEventListener('click', () => {
+    if (!toast) return;
+    toast.innerHTML = LOCK + '<span></span>';
+    toast.lastChild.textContent = `${b.dataset.name} · 화면 미공개 프로젝트예요`;
+    toast.classList.remove('is-on'); void toast.offsetWidth; toast.classList.add('is-on');
+    clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('is-on'), 2200);
+  }));
   if ('IntersectionObserver' in window) {
     new IntersectionObserver((en) => sec.classList.toggle('is-paused', !en[0].isIntersecting), { rootMargin: '100px 0px' }).observe(sec);
   }
