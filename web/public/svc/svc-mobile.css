@@ -165,3 +165,11 @@
 #__page .fit-card .fit-ic{position:absolute;top:24px;right:24px;width:72px;height:72px;object-fit:contain;pointer-events:none}
 #__page .fit-card>span:first-of-type,#__page .fit-card>h3{padding-right:80px}
 @media (max-width:767px){#__page .fit-card .fit-ic{top:18px;right:18px;width:56px;height:56px}#__page .fit-card>span:first-of-type,#__page .fit-card>h3{padding-right:64px}}
+/* FAQ 질문: 검정 글자 + 상품색 하이라이트 */
+#__page .svl summary:has(.fq-t),#__page .svl details[open] summary:has(.fq-t){color:#111!important}
+#__page .svl .fq-t{color:#111;padding:0 .1em;border-radius:5px;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:var(--fq-h)}
+#__page .lv-starter{--fq-h:rgba(167,110,248,.24)}
+#__page .lv-pro{--fq-h:rgba(16,160,232,.2)}
+#__page .lv-team{--fq-h:rgba(252,108,40,.2)}
+#__page .lv-check{--fq-h:rgba(4,184,76,.2)}
+#__page .lv-booster{--fq-h:#FCD448}

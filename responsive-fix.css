@@ -603,3 +603,71 @@ br.mo-br,br.tb-br,br.pc-br,br.mt-br{display:none}
 #__page .fit-grid .c2 .fv-ph-btn{animation:fv_btn 1.8s ease-in-out infinite}
 @keyframes fv_btn{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
 @media (prefers-reduced-motion:reduce){#__page .fit-grid .c1 *,#__page .fit-grid .c2 *,#__page .fit-grid .c1 .fv-doc,#__page .fit-grid .c2 .fv-slides,#__page .fit-grid .c2 .fv-phone{animation:none!important}}
+/* TEAM 오픈 후 문제 카드 애니메이션 */
+#__page .fx-chat .m{animation:fx_msg 4.8s ease infinite both}
+#__page .fx-chat .m:nth-child(2){animation-delay:.35s}#__page .fx-chat .m:nth-child(3){animation-delay:.7s}
+@keyframes fx_msg{0%{opacity:0;transform:translateY(10px) scale(.96)}12%,82%{opacity:1;transform:none}94%,100%{opacity:0;transform:translateY(-4px)}}
+#__page .fx-badge{animation:fx_badge 4.8s ease infinite}
+@keyframes fx_badge{0%,22%{transform:scale(0)}30%{transform:scale(1.25)}36%,82%{transform:scale(1)}44%{transform:scale(1.12)}50%{transform:scale(1)}94%,100%{transform:scale(0)}}
+#__page .fx-tix .t{animation:fx_tix 5s ease infinite both}
+#__page .fx-tix .t:nth-child(2){animation-delay:.5s}#__page .fx-tix .t:nth-child(3){animation-delay:1s}
+@keyframes fx_tix{0%{opacity:0;transform:translateX(-18px)}12%,85%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateX(8px)}}
+#__page .fx-tix .t:nth-child(3){--o:.7}
+#__page .fx-tix .t em{animation:fx_wait 1.4s ease-in-out infinite}
+@keyframes fx_wait{0%,100%{opacity:1}50%{opacity:.35}}
+#__page .fx-seats>div{animation:fx_seat 3.6s ease-in-out infinite}
+#__page .fx-seats>div:nth-child(2){animation-delay:.4s}#__page .fx-seats>div:nth-child(3){animation-delay:.8s}
+@keyframes fx_seat{0%,60%,100%{transform:none;border-color:#CFCFCF}20%{transform:translateY(-6px);border-color:#FC6C28}}
+#__page .fx-seats .q{animation:fx_q 3.6s ease-in-out infinite}
+#__page .fx-seats>div:nth-child(2) .q{animation-delay:.4s}#__page .fx-seats>div:nth-child(3) .q{animation-delay:.8s}
+@keyframes fx_q{0%,60%,100%{transform:none}14%{transform:rotate(-14deg)}26%{transform:rotate(12deg)}36%{transform:none}}
+@media (prefers-reduced-motion:reduce){#__page .fx-chat .m,#__page .fx-badge,#__page .fx-tix .t,#__page .fx-tix .t em,#__page .fx-seats>div,#__page .fx-seats .q{animation:none!important}}
+/* CHECK 문제 카드 애니메이션 */
+#__page .fx-acc .a{animation:fx_row 5s ease infinite both}
+#__page .fx-acc .a:nth-of-type(2){animation-delay:.4s}#__page .fx-acc .a:nth-of-type(3){animation-delay:.8s}
+@keyframes fx_row{0%{opacity:0;transform:translateX(-14px)}12%,86%{opacity:1;transform:none}96%,100%{opacity:0}}
+#__page .fx-acc .a em{animation:fx_alert 1.6s ease-in-out infinite}
+@keyframes fx_alert{0%,100%{box-shadow:0 0 0 0 rgba(247,92,102,0)}50%{box-shadow:0 0 0 4px rgba(247,92,102,.18)}}
+#__page .fx-bars .bs i{transform-origin:50% 100%;animation:fx_bar 4.4s cubic-bezier(.3,0,.2,1) infinite both}
+#__page .fx-bars .bs i:nth-child(2){animation-delay:.15s}#__page .fx-bars .bs i:nth-child(3){animation-delay:.3s}#__page .fx-bars .bs i:nth-child(4){animation-delay:.45s}#__page .fx-bars .bs i:nth-child(5){animation-delay:.6s}
+@keyframes fx_bar{0%{transform:scaleY(0)}22%,88%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+#__page .fx-bars .bs i.hi{animation-name:fx_bar_hi}
+@keyframes fx_bar_hi{0%{transform:scaleY(0)}22%{transform:scaleY(1.06)}28%,88%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+#__page .fx-ai .q{animation:fx_pop 5s ease infinite both}
+#__page .fx-ai .a{animation:fx_pop 5s ease .6s infinite both}
+#__page .fx-ai .no{animation:fx_pop 5s ease 1.2s infinite both}
+@keyframes fx_pop{0%{opacity:0;transform:translateY(8px)}12%,86%{opacity:1;transform:none}96%,100%{opacity:0}}
+#__page .fx-ai .a span{animation:fx_blink 5s ease infinite both}
+#__page .fx-ai .a span:nth-child(1){animation-delay:.7s}#__page .fx-ai .a span:nth-child(2){animation-delay:.85s}#__page .fx-ai .a span:nth-child(3){animation-delay:1s}
+@keyframes fx_blink{0%{opacity:0;transform:scale(.8)}10%,86%{opacity:1;transform:none}96%,100%{opacity:0}}
+/* BOOSTER 문제 카드 애니메이션 */
+#__page .fx-prompt .p{animation:fx_slide 5.4s ease infinite both}
+#__page .fx-prompt .p:nth-child(2){animation-delay:.5s}#__page .fx-prompt .p:nth-child(3){animation-delay:1s}
+@keyframes fx_slide{0%{transform:translateY(10px);clip-path:inset(0 100% 0 0)}14%,84%{transform:none;clip-path:inset(0 0 0 0)}96%,100%{transform:translateY(-4px);clip-path:inset(0 0 0 100%)}}
+#__page .fx-loop{animation:fx_spinchip 5.4s ease infinite}
+@keyframes fx_spinchip{0%,40%{transform:scale(.9)}48%{transform:scale(1.12)}56%,100%{transform:scale(1)}}
+#__page .fx-q .r i{transform-origin:0 50%;animation:fx_grow 4.6s cubic-bezier(.3,0,.2,1) infinite both}
+#__page .fx-q .r:nth-child(3) i{animation-delay:.25s}#__page .fx-q .r:nth-child(4) i{animation-delay:.5s}
+@keyframes fx_grow{0%{transform:scaleX(0)}24%,86%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+#__page .fx-flow .fx-chip{animation:fx_step 4.8s ease infinite}
+#__page .fx-flow .fx-chip:nth-child(2){animation-delay:.6s}#__page .fx-flow .fx-chip:nth-child(3){animation-delay:1.2s}#__page .fx-flow .fx-chip:nth-child(4){animation-delay:1.8s}
+@keyframes fx_step{0%,100%{transform:none}8%{transform:translateY(-5px) scale(1.06)}16%{transform:none}}
+/* PRO 문제 카드 애니메이션 */
+#__page .fx-scr{animation:fx_float 4s ease-in-out infinite}
+#__page .fx-scr.alt{animation:fx_float_alt 4s ease-in-out .5s infinite}
+@keyframes fx_float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes fx_float_alt{0%,100%{transform:rotate(3deg) translateY(0)}50%{transform:rotate(5deg) translateY(-6px)}}
+#__page .fx-neq{animation:fx_neq 2s ease-in-out infinite}
+@keyframes fx_neq{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+#__page .fx-stack .fx-chip:not(.drop){animation:fx_pile 5s ease infinite both}
+#__page .fx-stack .fx-chip:nth-child(2){animation-delay:.3s}#__page .fx-stack .fx-chip:nth-child(3){animation-delay:.6s}#__page .fx-stack .fx-chip:nth-child(4){animation-delay:.9s}
+@keyframes fx_pile{0%{opacity:0;transform:translateY(-10px)}10%,86%{opacity:1;transform:none}96%,100%{opacity:0}}
+#__page .fx-stack .fx-chip.drop{animation:fx_drop 5s ease 1.2s infinite both}
+@keyframes fx_drop{0%{opacity:0;transform:rotate(0) translateY(-10px)}10%{opacity:1;transform:rotate(0)}24%,86%{opacity:1;transform:rotate(12deg) translateY(4px)}96%,100%{opacity:0;transform:rotate(12deg) translateY(4px)}}
+#__page .fx-av{animation:fx_sweat 2.4s ease-in-out infinite}
+@keyframes fx_sweat{0%,100%{transform:rotate(0)}25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+#__page .fx-gantt .r i{transform-origin:0 50%;animation:fx_grow 5s cubic-bezier(.3,0,.2,1) infinite both}
+#__page .fx-gantt .r i.over{animation-delay:.9s}
+#__page .fx-flag{animation:fx_flag 5s ease infinite both}
+@keyframes fx_flag{0%,30%{opacity:0;transform:translateY(-6px)}40%,86%{opacity:1;transform:none}96%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){#__page .fit-x *{animation:none!important}}
