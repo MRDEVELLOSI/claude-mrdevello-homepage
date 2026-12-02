@@ -331,3 +331,24 @@
 #__page .c9i .s6 .bars{height:128px}
 @media(max-width:767px){#__page .c9i .idx{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;overflow:visible}#__page .c9i .idx button{padding:8px 4px;text-align:center;border-radius:10px 10px 0 0}#__page .c9i .idx button span{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#__page .c9i .ph em.pf{display:none}#__page .c9i .ph span:last-child{margin-right:0}#__page .c9i .stamp{top:auto!important;bottom:56px!important;right:8px!important}}
 @media(max-width:767px){#__page .c9i .stamp{top:-18px!important;bottom:auto!important;right:-6px!important}}
+/* BOOSTER 스킬 파일 섹션 — 모바일 압축 */
+@media (max-width:767px){
+#__page .skf .skf-mono>div:last-child{padding:16px 18px!important}
+#__page .skf .skf-mono p{font-size:12px!important;line-height:1.6!important;margin:0!important}
+#__page .skf .skf-side{gap:8px!important;margin-top:16px}
+#__page .skf .skf-side>img{display:none!important}
+#__page .skf .skf-side .card{display:grid!important;grid-template-columns:32px 1fr!important;gap:12px!important;align-items:start!important;padding:14px 16px!important;border-radius:16px!important}
+#__page .skf .skf-side .card>span{width:32px!important;height:32px!important;border-radius:10px!important;font-size:12px!important;margin:0!important}
+#__page .skf .skf-side .card h3{margin:0 0 2px!important}
+#__page .skf .skf-side .card p{margin:0!important;line-height:1.5!important}
+}
+/* BOOSTER 귀사가 하실 일: 화면에 들어오면 한 번만 채워지고 유지 */
+#__page .bwc-box,#__page .bwc-box svg,#__page .bwc-cd{animation:none}
+#__page .bwc.in .bwc-box{animation:bwc_box1 .5s ease forwards;animation-delay:calc(.4s + var(--i)*.6s)}
+#__page .bwc.in .bwc-box svg{animation:bwc_ck1 .4s ease forwards;animation-delay:calc(.55s + var(--i)*.6s)}
+@keyframes bwc_box1{0%{background:#fff;border-color:#111;transform:scale(1)}50%{transform:scale(1.15)}100%{background:#04B84C;border-color:#04B84C;transform:scale(1)}}
+@keyframes bwc_ck1{from{stroke-dashoffset:22}to{stroke-dashoffset:0}}
+#__page .bwc-cd{opacity:.4;transform:translateY(8px)}
+#__page .bwc.in .bwc-cd{animation:bwc_cd1 .5s ease forwards;animation-delay:calc(.5s + var(--i)*.6s)}
+@keyframes bwc_cd1{to{opacity:1;transform:none;border-color:#FCD448;box-shadow:0 10px 24px rgba(229,160,0,.12)}}
+@media (prefers-reduced-motion:reduce){#__page .bwc-cd{opacity:1;transform:none}}
