@@ -174,3 +174,64 @@
 #__page .lv-team{--fq-h:rgba(252,108,40,.38)}
 #__page .lv-check{--fq-h:rgba(4,184,76,.36)}
 #__page .lv-booster{--fq-h:rgba(252,212,72,.7)}
+/* BOOSTER 하실 일 · FAQ 분리 */
+#__page .bx-who{max-width:880px;margin-left:auto;margin-right:auto}
+#__page .bx-faq{max-width:880px;margin-left:auto;margin-right:auto;width:100%}
+/* CHECK 진단 결과 — 보고서 표지 + 요약 페이지 */
+#__page .ckr{margin-top:56px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:32px;align-items:center;word-break:keep-all;text-align:left}
+#__page .ckr *{box-sizing:border-box}
+#__page .ckr-cover{position:relative;aspect-ratio:1/1.414;border-radius:6px;background:#0f1512;color:#fff;padding:28px 24px;box-shadow:0 30px 60px rgba(0,0,0,.2);display:flex;flex-direction:column;justify-content:space-between;animation:ckr_fl 5s ease-in-out infinite}
+@keyframes ckr_fl{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(-4deg) translateY(-8px)}}
+#__page .ckr-cover small{display:block;color:#5fe08f;letter-spacing:.06em}
+#__page .ckr-cover i{display:block;width:40%;height:4px;border-radius:4px;background:#04B84C;margin:14px 0 18px}
+#__page .ckr-cover b{display:block;line-height:1.35;color:#fff}
+#__page .ckr-cover span{color:#9bb3a6}
+#__page .ckr-sheet{position:relative;border-radius:6px;background:#fff;box-shadow:0 24px 60px rgba(0,0,0,.1),0 0 0 1px #ececec;padding:28px 30px}
+#__page .ckr-sheet::before{content:"";position:absolute;inset:8px -8px -8px 8px;background:#f2f3f2;border-radius:6px;z-index:-1}
+#__page .ckr-sh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #111;padding-bottom:10px;margin-bottom:14px}
+#__page .ckr-sh span{color:#888}
+#__page .ckr-two{display:grid;grid-template-columns:1fr 1.3fr;gap:24px}
+#__page .ckr-two h4{margin:0 0 8px;color:#888}
+#__page .ckr-st{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px dashed #eee}
+#__page .ckr-st em{font-style:normal;padding:2px 8px;border-radius:6px}
+#__page .ckr-st em.r{background:#FDE6E8;color:#F75C66}#__page .ckr-st em.o{background:#FFEDE5;color:#FC6C28}#__page .ckr-st em.g{background:#E1F6EA;color:#04B84C}
+#__page .ckr-pr{display:grid;grid-template-columns:20px 1fr auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #f2f2f2}
+#__page .ckr-pr i{font-style:normal;color:#bbb}#__page .ckr-pr small{color:#888}
+#__page .ckr-pr span{position:relative;z-index:1;justify-self:start}
+#__page .ckr-pr.hl span::before{content:"";position:absolute;left:-3px;right:-3px;bottom:1px;height:45%;background:#FCD448;z-index:-1;transform-origin:0;animation:ckr_hl 5s ease infinite}
+#__page .ckr-pr.hl:nth-child(3) span::before{animation-delay:.3s}
+@keyframes ckr_hl{0%,10%{transform:scaleX(0)}25%,90%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+#__page .ckr-ba{margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#__page .ckr-ba>div{border-radius:10px;background:#f7f8f7;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+#__page .ckr-ba s{color:#F75C66}#__page .ckr-ba em{font-style:normal;color:#04B84C;font-weight:800}
+#__page .ckr-pen{position:absolute;right:30px;bottom:-12px;width:150px;height:12px;border-radius:6px;background:linear-gradient(90deg,#111 0 80%,#FCD448 80%);transform:rotate(-24deg);box-shadow:0 6px 12px rgba(0,0,0,.15)}
+@media (max-width:1023px){#__page .ckr{grid-template-columns:220px minmax(0,1fr);gap:24px}#__page .ckr-two{grid-template-columns:1fr}}
+@media (max-width:767px){#__page .ckr{grid-template-columns:1fr;gap:28px;margin-top:40px}#__page .ckr-cover{width:58%;margin:0 auto;padding:20px 18px}#__page .ckr-sheet{padding:20px 16px}#__page .ckr-ba{grid-template-columns:1fr}#__page .ckr-pen{display:none}}
+@media (prefers-reduced-motion:reduce){#__page .ckr-cover,#__page .ckr-pr span::before{animation:none}}
+/* BOOSTER 3시간 → 20분 (시계 두 개) */
+@property --bzt{syntax:'<number>';inherits:true;initial-value:0}
+#__page .bzt{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:20px;word-break:keep-all;text-align:left}
+#__page .bzt *{box-sizing:border-box}
+#__page .bzt-ck{border-radius:28px;padding:32px;display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:center}
+#__page .bzt-ck.b{background:#F3F3F3}#__page .bzt-ck.a{background:#111;color:#fff}
+#__page .bzt-face{position:relative;width:200px;height:200px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 8px #E7E7E7}
+#__page .bzt-ck.a .bzt-face{background:#1c1c1c;box-shadow:inset 0 0 0 8px #2a2a2a}
+#__page .bzt-face::before{content:"";position:absolute;inset:8px;border-radius:50%;background:conic-gradient(var(--c) 0 calc(var(--bzt)*1deg),transparent 0)}
+#__page .bzt-ck.b .bzt-face{--c:rgba(17,17,17,.85);animation:bzt_b 6s ease-in-out infinite}
+#__page .bzt-ck.a .bzt-face{--c:#FCD448;animation:bzt_a 6s ease-in-out infinite}
+@keyframes bzt_b{0%{--bzt:0}35%,90%{--bzt:90}100%{--bzt:0}}
+@keyframes bzt_a{0%,40%{--bzt:0}60%,90%{--bzt:10}100%{--bzt:0}}
+#__page .bzt-face::after{content:"";position:absolute;inset:44%;border-radius:50%;background:#111}
+#__page .bzt-ck.a .bzt-face::after{background:#FCD448}
+#__page .bzt-tk{position:absolute;inset:0}
+#__page .bzt-tk i{position:absolute;left:50%;top:12px;width:3px;height:10px;margin-left:-1.5px;background:#BBB;transform-origin:50% 88px;border-radius:2px}
+#__page .bzt-ck small{display:block;color:#888}#__page .bzt-ck.a small{color:#FCD448}
+#__page .bzt-big{letter-spacing:-.04em;line-height:1.1;margin:6px 0 12px}
+#__page .bzt-ck.b .bzt-big{color:#111}#__page .bzt-ck.a .bzt-big{color:#FCD448}
+#__page .bzt-ck ul{list-style:none;margin:0;padding:0;line-height:1.9}
+#__page .bzt-ck.b li{color:#555}#__page .bzt-ck.a li{color:#DDD}
+#__page .bzt-ck.a li span{display:inline-block;padding:0 8px;border-radius:6px;background:rgba(252,212,72,.18);color:#FCD448;margin-right:6px}
+#__page .bzt-note{grid-column:1/-1;text-align:center;color:#04B84C;margin:4px 0 0}
+@media (max-width:1023px){#__page .bzt{grid-template-columns:1fr}}
+@media (max-width:767px){#__page .bzt{margin-top:40px}#__page .bzt-ck{grid-template-columns:120px 1fr;gap:18px;padding:22px 18px}#__page .bzt-face{width:120px;height:120px}#__page .bzt-tk i{top:9px;height:7px;transform-origin:50% 51px}}
+@media (prefers-reduced-motion:reduce){#__page .bzt-face{animation:none}#__page .bzt-ck.b .bzt-face{--bzt:90}#__page .bzt-ck.a .bzt-face{--bzt:10}}
