@@ -8,7 +8,7 @@ targets=glob.glob(R+'/content/*/head.json')+glob.glob(R+'/content/*/body.html')
 n=0
 for c in changed:
   rel=c.split('public/',1)[1]
-  if not re.search(r'\.(css|js)$',rel): continue
+  if not re.search(r'\.(css|js)$',rel) or not os.path.exists(R+'/public/'+rel): continue
   h=hashlib.md5(open(R+'/public/'+rel,'rb').read()).hexdigest()[:8]
   url='/'+rel
   for t in targets:

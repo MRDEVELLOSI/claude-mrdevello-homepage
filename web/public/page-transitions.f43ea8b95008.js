@@ -7,9 +7,10 @@
   if(!link||link.hasAttribute('download')||(link.target&&link.target!=='_self'))return;
   const url=new URL(link.href,location.href);
   const path=url.pathname.replace(/\/?$/,'/');
-  if(url.origin!==location.origin||url.search||!routes.has(path)||path===location.pathname.replace(/\/?$/,'/')||requested.has(path))return;
-  requested.add(path);
-  const hint=document.createElement('link');hint.rel='prefetch';hint.as='document';hint.href=path;document.head.append(hint);
+  const key=path+url.search;
+  if(url.origin!==location.origin||(url.search&&path!=='/inquiry/')||!routes.has(path)||path===location.pathname.replace(/\/?$/,'/')||requested.has(key))return;
+  requested.add(key);
+  const hint=document.createElement('link');hint.rel='prefetch';hint.as='document';hint.href=key;document.head.append(hint);
  }
  document.addEventListener('pointerover',prefetch,{passive:true});
  document.addEventListener('focusin',prefetch);
