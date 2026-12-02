@@ -167,7 +167,8 @@
 @media (max-width:767px){#__page .fit-card .fit-ic{top:18px;right:18px;width:56px;height:56px}#__page .fit-card>span:first-of-type,#__page .fit-card>h3{padding-right:64px}}
 /* FAQ 질문: 검정 글자 + 상품색 하이라이트 */
 #__page .svl summary:has(.fq-t),#__page .svl details[open] summary:has(.fq-t){color:#111!important}
-#__page .svl .fq-t{color:#111;padding:0 4px;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(transparent 58%,var(--fq-h) 58%)}
+#__page .svl .fq-w{display:block;flex:1;min-width:0}
+#__page .svl .fq-t{display:inline;color:#111;padding:0 4px;margin:0 -4px;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(transparent 58%,var(--fq-h) 58%)}
 #__page .lv-starter{--fq-h:rgba(167,110,248,.38)}
 #__page .lv-pro{--fq-h:rgba(16,160,232,.32)}
 #__page .lv-team{--fq-h:rgba(252,108,40,.32)}
