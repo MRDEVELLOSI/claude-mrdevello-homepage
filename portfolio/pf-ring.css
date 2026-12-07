@@ -37,10 +37,24 @@ body.hdr-dark #contentful-header.devello-site-header{transition:background .3s e
 .pfr-name{margin:0;line-height:1.15;word-break:keep-all;letter-spacing:-0.04em;text-shadow:0 6px 40px rgba(0,0,0,.5)}
 .pfr-chips{display:flex;flex-wrap:wrap;gap:8px}
 .pfr-chip{padding:6px 12px;border-radius:999px;line-height:1.5;background:rgba(255,255,255,.12);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-.pfr-desc{margin:0;line-height:1.65;color:rgba(255,255,255,.88);text-shadow:0 2px 16px rgba(0,0,0,.5);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;min-height:4.95em}
-.pfr-go{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 30px;border-radius:999px;background:#fff;color:#111!important;box-shadow:0 0 40px color-mix(in srgb,var(--c2) 55%,transparent);transition:transform .2s ease}
-.pfr-go:hover{transform:translateY(-2px)}
-.pfr-go svg{width:14px;height:16px;flex:none}
+.pfr-desc{margin:0;line-height:1.65;color:rgba(255,255,255,.88);text-shadow:0 2px 16px rgba(0,0,0,.5);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;min-height:4.95em;word-break:keep-all}
+@property --pfr-a{syntax:'<angle>';inherits:false;initial-value:0deg}
+.pfr-go{position:relative;align-self:flex-start;display:inline-flex;align-items:center;gap:16px;height:60px;padding:0 8px 0 28px;border-radius:999px;color:#fff!important;isolation:isolate;overflow:hidden;
+  background:linear-gradient(120deg,rgba(255,255,255,.16),rgba(255,255,255,.04));-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);
+  box-shadow:0 18px 50px -12px color-mix(in srgb,var(--c2) 60%,transparent),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease,background .35s ease}
+.pfr-go::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;padding:1.5px;pointer-events:none;
+  background:conic-gradient(from var(--pfr-a),var(--c2),rgba(255,255,255,.95) 18%,var(--c2) 34%,rgba(255,255,255,.12) 55%,rgba(255,255,255,.12) 80%,var(--c2));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:pfrGoSpin 4s linear infinite}
+.pfr-go::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:36%;z-index:-1;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-20deg);animation:pfrGoShine 3.6s ease-in-out 1.2s infinite}
+.pfr-go-t{letter-spacing:-.02em;white-space:nowrap}
+.pfr-go-i{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#fff;color:#111;box-shadow:0 6px 18px -4px color-mix(in srgb,var(--c2) 70%,transparent);transition:transform .45s cubic-bezier(.2,.8,.2,1),background .3s ease,color .3s ease}
+.pfr-go-i svg{width:18px;height:18px}
+.pfr-go:hover{transform:translateY(-2px);background:linear-gradient(120deg,rgba(255,255,255,.24),rgba(255,255,255,.08));box-shadow:0 24px 60px -10px color-mix(in srgb,var(--c2) 80%,transparent),inset 0 1px 0 rgba(255,255,255,.3)}
+.pfr-go:hover .pfr-go-i{transform:rotate(-45deg);background:var(--c2);color:#fff}
+.pfr-go:focus-visible{outline:2px solid #fff;outline-offset:4px}
+@keyframes pfrGoSpin{to{--pfr-a:360deg}}
+@keyframes pfrGoShine{0%,55%{left:-40%}100%{left:130%}}
+@media (prefers-reduced-motion:reduce){.pfr-go::before,.pfr-go::after{animation:none}}
 
 /* ── 3D 링 ── */
 .pfr-stage{position:absolute;left:0;right:0;bottom:max(28px,5vh);height:380px;z-index:3}
@@ -129,7 +143,8 @@ body.hdr-dark #contentful-header.devello-site-header{transition:background .3s e
  .pfr-logo{height:calc(var(--lh,44px) * .58);max-width:220px}
  .pfr-desc{display:none}
  .pfr-chip{padding:5px 10px}
- .pfr-go{height:48px;padding:0 22px;gap:8px}
+ .pfr-go{height:52px;padding:0 6px 0 22px;gap:12px}
+ .pfr-go-i{width:40px;height:40px}
  .pfr-beam{width:120px;height:760px;top:-160px;filter:blur(16px)}.pfr-beam--l{left:-40px}.pfr-beam--r{right:-40px}
  .pfr-stage{bottom:max(16px,2.5vh);height:300px}
  .pfr-floor{width:360px;height:80px;margin-left:-180px;bottom:40px}
