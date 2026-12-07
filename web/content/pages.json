@@ -127,7 +127,7 @@
   "description": "국립세계문자박물관 아카이브는 박물관이 소장한 세계 문자 유산과 전시·교육·행사 기록을 한곳에서 찾아볼 수 있는 디지털 아카이브입니다. 통합검색 한 번으로 소장자료와 기관기록을 찾고, 시대·국적·재질·인물별로 소장자료를 탐색하며, 기증자 구술기록과 전…",
   "ogImage": "/portfolio/writing-museum/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -138,7 +138,7 @@
   "description": "파우더룸은 화장품 리뷰와 체험단, 랭킹·어워드, 매거진이 모이는 뷰티 커뮤니티 앱입니다. 월·수·금 열리는 체험단에 신청해 채널별 미션을 제출하고, 룸메 리뷰 기반 랭킹과 어워드, 오픈룸·매거진, 포인트로 이용하는 공감몰까지 하나의 앱에서 이어집니다.",
   "ogImage": "/portfolio/powder-room/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -149,7 +149,7 @@
   "description": "셀레그램은 생일, 고백, 응원, 위로처럼 팬이 원하는 순간에 맞춰 셀럽이 맞춤 영상을 만들어 주는, 팬과 셀럽을 잇는 감성 콘텐츠 플랫폼입니다. 셀럽에게는 새로운 수익과 팬과의 연결 기회를, 팬에게는 잊지 못할 순간을 선물합니다. 셀럽 찾기와 의뢰,…",
   "ogImage": "/portfolio/celegram/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -160,7 +160,7 @@
   "description": "셀레링크는 행사에 맞는 셀럽을 섭외하고, 견적 요청부터 채팅·결제까지 한 번에 연결하는 셀럽 섭외 플랫폼입니다. 의뢰서를 작성하면 조건에 맞는 셀럽에게 의뢰가 전달되고, 견적 확인과 채팅, 안전 결제, 행사 종료 후 정산까지 셀레링크 안에서 이어집니…",
   "ogImage": "/portfolio/celelink/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -171,7 +171,7 @@
   "description": "샤리수뷰티는 속눈썹펌 등 뷰티 시술을 온라인 강의와 오프라인 실습으로 배우는 뷰티 교육 플랫폼입니다. 코스와 패키지를 비교해 고르고, 쿠폰 적용과 결제, 동의서 서명과 수강까지 한 흐름으로 이어집니다.",
   "ogImage": "/portfolio/sharisu/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -182,7 +182,7 @@
   "description": "커리어스캔은 후보자와 실제로 함께 일했던 레퍼리의 평판을 모아 AI 평판 보고서로 정리하는 레퍼런스 체크 서비스입니다. 기업은 AI 커스텀 질문으로 평판 조회를 요청하고, 후보자는 레퍼리를 지정하며, 레퍼리는 재직 이력 인증 후 평판 설문에 답합니다…",
   "ogImage": "/portfolio/careerscan/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -193,7 +193,7 @@
   "description": "K-건축 아카이브(Korean Architecture Archive)는 한국 건축의 사진과 도면 자료를 모으고 이어가는 아카이브입니다. 지역·연대·용도별 컬렉션 검색과 지도 콘텐츠, 테마스토리와 갤러리로 한국 건축 자료를 다양한 방식으로 탐색할 수 …",
   "ogImage": "/portfolio/k-architecture/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -204,7 +204,7 @@
   "description": "포근포근은 반려동물과 함께 갈 수 있는 장소를 찾는 플레이스 서비스입니다. 카페·동물병원·미용실·장례업체까지 반려동물과 함께 갈 수 있는 곳을 한곳에 모으고, 대형견·실내 동반·야간 진료처럼 보호자에게 꼭 필요한 정보를 포근포근 필터로 빠르게 찾을 …",
   "ogImage": "/portfolio/pogeun/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -215,7 +215,7 @@
   "description": "졸리팟은 보고 싶은 요리에서 해 먹는 요리로 이어지는 레시피 앱입니다. 영상 링크로 나만의 레시피를 만들고, 냉장고 속 재료로 오늘 한 끼를 추천받고, 재료부터 조리 순서까지 한눈에 볼 수 있습니다.",
   "ogImage": "/portfolio/jollypot/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -226,7 +226,7 @@
   "description": "컴활의 정석은 컴퓨터활용능력 시험을 앱에서 준비하고, 웹에서도 이어서 공부할 수 있는 학습 서비스입니다. 연도·회차별 기출문제 풀이와 이어풀기, 오답·중요 문제 다시 풀기로 과목별 학습 현황을 한눈에 관리할 수 있습니다.",
   "ogImage": "/portfolio/comhwal/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -237,7 +237,7 @@
   "description": "The Voice of HMG Leadership은 현대자동차그룹 정의선 회장의 메시지를 비롯해 그룹 주요 CEO 및 사장단의 비전과 철학을 임직원들이 쉽고 편리하게 접할 수 있도록 지원하는 디지털 플랫폼입니다. 단순한 콘텐츠 제공을 넘어, 그룹의 미래지향적 가치와 경영 철학을 반…",
   "ogImage": "/portfolio/hyundai/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -248,7 +248,7 @@
   "description": "LG헬로비전의 교육공간혁신 플랫폼 링스쿨은 교실 내 디지털 기기와 학습 환경을 하나의 플랫폼에서 통합 제어할 수 있는 디지털 교육 플랫폼입니다. 교사와 학생이 직관적인 UI/UX 환경에서 기기 간 연결, 자료 공유, 수업 모니터링 등을 손쉽게 실행할 수 있으며, 교실 환경 제어 및…",
   "ogImage": "/portfolio/link-school/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -259,7 +259,7 @@
   "description": "파라다이스호텔 부산 앱은 고객에게 더욱 빠르고 편리한 비대면 투숙 경험을 제공합니다. 모바일 체크인과 체크아웃 기능을 통해 프론트 데스크를 거치지 않고, 주차장에서 바로 객실로 이동할 수 있습니다. 모바일 키, 예약 조회, 멤버십 관리 등 다양한 기능을 제공하고 있어, 투숙 전부터…",
   "ogImage": "/portfolio/paradise-busan/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -270,7 +270,7 @@
   "description": "파라다이스 호텔 및 카지노 고객을 위한 프리미엄 라이프스타일 통합 앱입니다. 객실 예약부터 모바일 체크인, 룸 키 서비스, 멤버십 혜택 확인까지 모든 과정을 앱 하나로 간편하게 제공합니다. 호텔뿐 아니라 아트 전시, 공연 등 다양한 엔터테인먼트 정보도 함께 제공하여 고객에게 더 나…",
   "ogImage": "/portfolio/paradise-incheon/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -281,7 +281,7 @@
   "description": "부릉은 자체 개발한 물류 첨단 기술과 물류 인프라를 바탕으로 고객의 유통 물류를 통합하고 디지털화하는 서비스 브랜드입니다. 중앙화된 직영 이륜 배송 네트워크를 통해 기업 고객을 위한 맞춤형 라스트 마일 서비스를 제공하며, ‘VROONG TMS Engine’이 탑재된 운송관리 시스템…",
   "ogImage": "/portfolio/vroong/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -292,7 +292,7 @@
   "description": "OCU는 한국열린사이버대학교 학생들이 과제를 놓치지 않고, 강의를 효율적으로 수강하며, 학습 성과를 체계적으로 관리할 수 있도록 도와주는 학습 파트너입니다. 학생들의 전공과 학년 정보를 기반으로 맞춤형 강의 및 과제 일정을 제공합니다. 실시간 강의 정보, 강의 평가, 강의 이어보기…",
   "ogImage": "/portfolio/ocu/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -303,7 +303,7 @@
   "description": "똑똑365는 집 청소부터 정리수납까지, 생활공간의 전반적인 관리 서비스를 제공하는 토탈 홈케어 플랫폼입니다. 사용자는 자신이 중요하게 생각하는 청소 포인트나 생활 패턴에 맞춰 맞춤형 서비스를 신청할 수 있습니다. 단순한 매칭을 넘어, 욕실 하수구 청소, 가구 밑 먼지 제거, 러그…",
   "ogImage": "/portfolio/ttokttok365/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -314,7 +314,7 @@
   "description": "Dear Monday는 아름다운 뷰로 리프레시 할 수 있는 장소에 창의력과 몰입을 극대화하는 공간을 큐레이션 합니다. 최적의 업무 환경을 갖춘 숙소와 코워킹 스페이스에서 워케이션을 즐기며 업무 생산성을 극대화하세요. 다양한 지역에서 제공되는 프리미엄 워케이션 공간을 통해, 일과 휴…",
   "ogImage": "/portfolio/dear-monday/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -325,7 +325,7 @@
   "description": "아트라상은 재회 상담 및 컨설팅 전문 서비스로, 15년간 축적된 노하우와 수만 건에 달하는 상담 경험을 바탕으로 내담자에게 실질적인 솔루션을 제공합니다. 연인과 재회를 희망하거나, 관계 문제로 고민 중인 분들에게 맞춤형 조언을 제공하며 체계적인 절차와 전문성 높은 상담을 통해 사용…",
   "ogImage": "/portfolio/atrasan/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -336,7 +336,7 @@
   "description": "폰의 민족은 휴대폰 구매를 위한 견적과 상담 정보를 확인하는 서비스입니다. 빠른 견적과 상세 견적, 받은 견적 확인, 휴대폰 정보 및 거래 후기 화면을 통해 구매에 필요한 정보를 살펴볼 수 있습니다.",
   "ogImage": "/portfolio/phone-people/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -347,7 +347,7 @@
   "description": "놀토 앱은 자녀의 학년에 맞는 역사 여행지와 체험 프로그램을 추천해주는 모바일 앱 서비스입니다. 전국 500개 이상의 문화유적지와 체험 장소 정보를 기반으로, 학년별, 시대별 맞춤 콘텐츠를 제공하여 자녀가 즐겁게 역사와 문화를 배울 수 있도록 돕습니다. 놀토 앱으로 유익한 역사 여…",
   "ogImage": "/portfolio/nolto/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -358,7 +358,7 @@
   "description": "아티켓은 다양한 예술가들이 자신의 작품을 소개하고 판매할 수 있는 창작 마켓플레이스입니다. 사용자들은 피드를 통해 작품을 감상하고, 마음에 드는 작품을 직접 구매할 수 있습니다. 사용자는 예술가에게 문의 메시지를 보내거나 구매한 작품의 리뷰를 작성하며 예술가와 소통할 수 있습니다.…",
   "ogImage": "/portfolio/artiket/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -369,7 +369,7 @@
   "description": "닥터두피는 두피와 모발 건강에 관심있는 사람들을 위한 스마트케어 앱입니다. 지역 기반 병원 정보부터, 전문가 Q&A, AI 기반 두피/모발 분석까지 사용자에게 꼭 맞는 맞춤형 솔루션을 제공합니다. 사용자 주변 인기 병원 추천, 두피 관련 정보 콘텐츠, 키워드 검색 기능 등을 통해…",
   "ogImage": "/portfolio/drdp/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -380,7 +380,7 @@
   "description": "반려시대는 반려견 유치원을 쉽고 빠르게 찾고 예약할 수 있는 반려견 유치원 CRM 서비스입니다. 1,000만 반려인 시대에 발맞춰, 지역별, 유형별 유치원을 한눈에 비교하고 실제 후기와 사진을 통해 신뢰도 높은 선택이 가능하도록 도와줍니다. 등록된 유치원에서는 반려견의 상태를 실시…",
   "ogImage": "/portfolio/pet-era/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -391,7 +391,7 @@
   "description": "킹스랜드는 부동산 거래의 효율성과 전문성을 높이기 위한 컨설턴트 솔루션 서비스입니다. 복잡한 토지 정보를 손쉽게 파악할 수 있도록 도와주는 마스터 추천 기능과 맞춤형 토지 분석, 컨설팅까지 원스톱으로 제공하는 전문 서비스를 갖추고 있습니다. 지역별 상세 정보와 실시간 거래 현황,…",
   "ogImage": "/portfolio/kingsland/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -402,7 +402,7 @@
   "description": "운세나우는 타로, 토정비결, 궁합, 정통사주 등 다양한 운세 콘텐츠를 기반으로 한 운세 상담 화상 서비스입니다. 사용자는 비대면 환경에서도 검증된 상담 전문가들과 화상 통화를 통해 쉽고 빠르게 상담을 받을 수 있으며, 심리 상담 및 신점 상담도 함께 제공되어 맞춤형 조언을 받을 수…",
   "ogImage": "/portfolio/unsae-now/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
@@ -413,7 +413,7 @@
   "description": "하트쉐어는 앱 포인트를 활용해 누구나 쉽게 기부에 참여할 수 있는 모바일 기부 플랫폼입니다. 일상 속에서 적립된 포인트를 모아 손쉽게 기부할 수 있으며, 기부금의 사용 내역을 투명하게 공개하여 신뢰를 더합니다. 하트쉐어는 기부 대상자의 감사 인사를 공유하고, 사회적 가치를 실현할…",
   "ogImage": "/portfolio/heart-share/og.jpg",
   "icon": null,
-  "bodyClass": "ph-body-page portfolio-detail",
+  "bodyClass": "ph-body-page portfolio-detail hdr-dark",
   "htmlClass": "",
   "htmlStyle": null
  },
