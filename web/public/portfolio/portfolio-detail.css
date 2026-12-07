@@ -170,49 +170,39 @@ main.pd-page .pd-hero.pd-hero--k4::before{display:none}
   .pd-k4-bg img,.pd-k4-panel,.pd-k4-edge,.pd-hero--k4 .pd-hero-txt>*,.pd-k4-badge{animation:none}
 }
 
-/* ── 다음 포트폴리오 (2026-12 리디자인) ──
-   배경 = 다음 프로젝트 상세 최상단(히어로)과 같은 이미지 / 히어로와 같은 사선 판·포인트 색 경계선 / 유리 배지 로고 */
-.pd-nx{width:calc(100% - 48px);margin:40px auto 96px}
-.pd-nx-card{--g:max(0px,calc((100% - 1200px) / 2));position:relative;display:block;height:560px;border-radius:32px;overflow:hidden;color:#fff!important;isolation:isolate;background:#05070B}
-.pd-nx-bg{position:absolute;inset:0;z-index:-3;overflow:hidden}
-.pd-nx-bg img{width:100%;height:100%;object-fit:cover;object-position:60% center;transform:scale(1.04);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
-.pd-nx-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(0deg,rgba(4,6,10,.55),rgba(4,6,10,0) 45%)}
-.pd-nx-panel,.pd-nx-edge{position:absolute;left:0;top:0;bottom:0;width:calc(var(--g) + 760px);z-index:-1;pointer-events:none;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
-.pd-nx-panel{background:radial-gradient(70% 60% at 20% 50%,color-mix(in srgb,var(--nx-accent) 22%,transparent),transparent 70%),linear-gradient(160deg,rgba(6,9,14,.86),rgba(10,16,26,.8));clip-path:polygon(0 0,100% 0,76% 100%,0 100%)}
-.pd-nx-edge{background:var(--nx-accent);clip-path:polygon(calc(100% - 3px) 0,100% 0,76% 100%,calc(76% - 3px) 100%)}
-.pd-nx-in{position:relative;height:100%;width:min(1200px,calc(100% - 64px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:40px}
-.pd-nx-txt{display:flex;flex-direction:column;align-items:flex-start;gap:18px;max-width:520px}
-.pd-nx-label{display:inline-flex;align-items:center;gap:12px;letter-spacing:.16em;color:rgba(255,255,255,.72)}
-.pd-nx-label i{display:block;width:32px;height:2px;border-radius:2px;background:var(--nx-accent);transform-origin:left;transition:width .5s cubic-bezier(.2,.7,.2,1)}
-.pd-nx-name{line-height:1.2;letter-spacing:-.05em;color:#fff}
-.pd-nx-lead{color:rgba(255,255,255,.78);line-height:1.7;word-break:keep-all;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}
-.pd-nx-go{position:relative;display:inline-flex;align-items:center;gap:14px;height:56px;margin-top:8px;padding:0 6px 0 24px;border-radius:999px;color:#fff;
-  background:linear-gradient(120deg,rgba(255,255,255,.16),rgba(255,255,255,.04));-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.24),0 16px 40px -14px color-mix(in srgb,var(--nx-accent) 70%,transparent);transition:background .35s ease}
-.pd-nx-gi{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#fff;color:#111;transition:transform .45s cubic-bezier(.2,.8,.2,1),background .3s ease,color .3s ease}
+/* ── 다음 포트폴리오 (2026-12, 캔버스 '다음 포트폴리오 ② 화이트 스플릿 · 사진 창') ──
+   본문 1200 폭 안 / 왼쪽 밝은 판(이름·소개 2줄·버튼) / 오른쪽 사선 사진 창(다음 프로젝트 히어로와 같은 이미지) + 유리 배지 로고 */
+.pd-nx{width:min(1200px,calc(100% - 48px));margin:40px auto 96px}
+.pd-page .pd-nx-card{color:#111}
+.pd-nx-card{display:grid;grid-template-columns:minmax(0,1fr) 600px;height:320px;border-radius:28px;overflow:hidden;background:#F4F6FA;transition:grid-template-columns .8s cubic-bezier(.2,.7,.2,1)}
+.pd-nx-txt{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;padding:0 56px;min-width:0}
+.pd-nx-name{line-height:1.3;letter-spacing:-.04em;color:#111;transition:color .4s ease}
+.pd-nx-lead{max-width:440px;color:#555;line-height:1.7;word-break:keep-all;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}
+.pd-nx-go{display:inline-flex;align-items:center;gap:12px;margin-top:8px;color:#111}
+.pd-nx-gi{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#111;color:#fff;transition:transform .45s cubic-bezier(.2,.8,.2,1),background .3s ease}
 .pd-nx-gi svg{width:18px;height:18px}
-.pd-nx-badge{flex:none;display:flex;align-items:center;justify-content:center;min-width:260px;max-width:400px;padding:32px 36px;border-radius:26px;background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);border:1px solid rgba(255,255,255,.22);box-shadow:0 30px 70px -20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.2);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-.pd-nx-badge img{display:block;width:auto;height:auto;max-width:300px;max-height:120px;object-fit:contain}
-.pd-nx-card:hover .pd-nx-bg img{transform:scale(1.1)}
-.pd-nx-card:hover .pd-nx-panel,.pd-nx-card:hover .pd-nx-edge{transform:translateX(28px)}
-.pd-nx-card:hover .pd-nx-label i{width:56px}
-.pd-nx-card:hover .pd-nx-go{background:linear-gradient(120deg,rgba(255,255,255,.26),rgba(255,255,255,.08))}
-.pd-nx-card:hover .pd-nx-gi{transform:rotate(-45deg);background:var(--nx-accent);color:#fff}
-.pd-nx-card:hover .pd-nx-badge{transform:translateY(-8px)}
+.pd-nx-ph{position:relative;overflow:hidden;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);transition:clip-path .8s cubic-bezier(.2,.7,.2,1)}
+.pd-nx-ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.pd-nx-sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,7,11,.5),rgba(5,7,11,0) 60%)}
+.pd-nx-badge{position:absolute;right:28px;bottom:28px;display:flex;align-items:center;justify-content:center;padding:16px 20px;border-radius:18px;background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.24)}
+.pd-nx-badge img{display:block;width:auto;height:auto;max-width:160px;max-height:56px;object-fit:contain}
+.pd-nx-card:hover{grid-template-columns:minmax(0,1fr) 660px}
+.pd-nx-card:hover .pd-nx-ph{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.pd-nx-card:hover .pd-nx-ph>img{transform:scale(1.06)}
+.pd-nx-card:hover .pd-nx-name{color:var(--nx-accent)}
+.pd-nx-card:hover .pd-nx-gi{transform:translateX(6px);background:var(--nx-accent)}
 .pd-nx-card:focus-visible{outline:2px solid #111;outline-offset:4px}
 @media (max-width:1100px){
-  .pd-nx-panel,.pd-nx-edge{width:calc(var(--g) + 600px)}
-  .pd-nx-badge{min-width:200px;padding:24px 26px}
-  .pd-nx-badge img{max-width:200px;max-height:90px}
+  .pd-nx-card{grid-template-columns:minmax(0,1fr) 440px}
+  .pd-nx-card:hover{grid-template-columns:minmax(0,1fr) 480px}
+  .pd-nx-txt{padding:0 40px}
 }
 @media (max-width:860px){
   .pd-nx{width:calc(100% - 32px);margin:24px auto 64px}
-  .pd-nx-card{height:auto;min-height:460px;border-radius:24px}
-  .pd-nx-panel,.pd-nx-edge{display:none}
-  .pd-nx-shade{background:linear-gradient(180deg,rgba(4,6,10,.2) 0%,rgba(4,6,10,.55) 40%,rgba(4,6,10,.94) 100%)}
-  .pd-nx-in{width:calc(100% - 44px);min-height:460px;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:26px 0 28px}
-  .pd-nx-badge{order:-1;min-width:0;padding:14px 18px;border-radius:18px}
-  .pd-nx-badge img{max-width:150px;max-height:56px}
-  .pd-nx-go{height:50px;padding:0 5px 0 20px}
-  .pd-nx-gi{width:40px;height:40px}
+  .pd-nx-card,.pd-nx-card:hover{grid-template-columns:1fr;grid-template-rows:200px auto;height:auto;border-radius:24px}
+  .pd-nx-ph,.pd-nx-card:hover .pd-nx-ph{order:-1;clip-path:none}
+  .pd-nx-txt{padding:24px 22px 28px;gap:10px}
+  .pd-nx-badge{right:16px;bottom:16px;padding:10px 14px;border-radius:14px}
+  .pd-nx-badge img{max-width:120px;max-height:40px}
 }
-@media (prefers-reduced-motion:reduce){.pd-nx-bg img,.pd-nx-panel,.pd-nx-edge,.pd-nx-badge,.pd-nx-gi,.pd-nx-label i{transition:none}}
+@media (prefers-reduced-motion:reduce){.pd-nx-card,.pd-nx-ph,.pd-nx-ph>img,.pd-nx-gi,.pd-nx-name{transition:none}}
