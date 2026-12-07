@@ -146,6 +146,7 @@ main.pd-page .pd-hero.pd-hero--k4::before{display:none}
   background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);border:1px solid rgba(255,255,255,.22);box-shadow:0 30px 70px -20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.2);animation:pdK4Badge 1s cubic-bezier(.2,.7,.2,1) 1.1s both}
 .pd-k4-badge img{display:block;width:auto;height:auto;max-width:340px;max-height:140px;object-fit:contain}
 @media (min-width:861px){.pd-k4-badge--low{top:auto;bottom:12%;transform:none}}
+.pd-k4-badge--dark{background:rgba(8,10,14,.55)}
 @keyframes pdK4Kb{0%{transform:scale(1.14)}100%{transform:scale(1.02)}}
 @keyframes pdK4Slide{0%{transform:translateX(-100%)}100%{transform:none}}
 @keyframes pdK4Up{0%{opacity:0;transform:translateY(24px)}100%{opacity:1;transform:none}}
