@@ -58,7 +58,7 @@
   "tag": "link",
   "attrs": {
    "rel": "preload",
-   "href": "/assets/pretendard-subset.0765eeb10b.woff2",
+   "href": "/assets/pretendard-subset.ba41bda49f.woff2",
    "as": "font",
    "type": "font/woff2",
    "crossorigin": ""
@@ -69,7 +69,7 @@
   "tag": "link",
   "attrs": {
    "rel": "stylesheet",
-   "href": "/page-experience.0be3a66ff9a5.css?v=212bec31"
+   "href": "/page-experience.0be3a66ff9a5.css?v=0c619de4"
   },
   "inner": null
  },
