@@ -58,7 +58,7 @@
         },
         {
           "id": "hero_company_pdf",
-          "href": "https://mrdevello.com/files/mrdevello-introduction.pdf"
+          "href": "/files/mrdevello-introduction.pdf"
         },
         {
           "id": "hero_portfolio_pdf",
@@ -752,7 +752,7 @@
         },
         {
           "id": "inquiry_company_pdf",
-          "href": "https://mrdevello.com/files/mrdevello-introduction.pdf"
+          "href": "/files/mrdevello-introduction.pdf"
         },
         {
           "id": "inquiry_submit",
