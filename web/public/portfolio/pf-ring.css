@@ -37,7 +37,7 @@ body.hdr-dark #contentful-header.devello-site-header{transition:background .3s e
 .pfr-name{margin:0;line-height:1.15;word-break:keep-all;letter-spacing:-0.04em;text-shadow:0 6px 40px rgba(0,0,0,.5)}
 .pfr-chips{display:flex;flex-wrap:wrap;gap:8px}
 .pfr-chip{padding:6px 12px;border-radius:999px;line-height:1.5;background:rgba(255,255,255,.12);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-.pfr-desc{margin:0;line-height:1.65;color:rgba(255,255,255,.88);text-shadow:0 2px 16px rgba(0,0,0,.5)}
+.pfr-desc{margin:0;line-height:1.65;color:rgba(255,255,255,.88);text-shadow:0 2px 16px rgba(0,0,0,.5);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;min-height:4.95em}
 .pfr-go{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 30px;border-radius:999px;background:#fff;color:#111!important;box-shadow:0 0 40px color-mix(in srgb,var(--c2) 55%,transparent);transition:transform .2s ease}
 .pfr-go:hover{transform:translateY(-2px)}
 .pfr-go svg{width:14px;height:16px;flex:none}
