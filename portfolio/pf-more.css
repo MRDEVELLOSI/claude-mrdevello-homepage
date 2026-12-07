@@ -96,3 +96,11 @@ button.pfm-card{width:100%;border:0;margin:0;font:inherit;text-align:left;cursor
 @media (max-width:1023px){.pfm-blank{height:136px}}
 @media (max-width:767px){.pfm-blank{height:96px;border-radius:10px 10px 0 0;gap:6px}.pfm-blank-ic{width:32px;height:32px}.pfm-blank-ic svg{width:16px;height:16px}.pfm-blank-bar{left:10px;top:9px;width:20px;height:4px}.pfm-blank-bar::after{left:26px;width:36px;height:4px}.pfm-toast{bottom:24px;padding:12px 18px}}
 @media (prefers-reduced-motion:reduce){.pfm-toast{transition:none}}
+
+/* 대표 이미지(사진) 썸네일 */
+.pfm-ph--photo{position:relative;padding:0;align-items:stretch;overflow:hidden;background:#121217}
+.pfm-ph--photo img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.3,1)}
+.pfm-ph--photo::after{content:"";position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(180deg,rgba(18,18,23,0),#121217);pointer-events:none}
+.pfm-card:hover .pfm-ph--photo img{transform:scale(1.04)}
+.pfm-lockbadge{position:absolute;left:12px;top:12px;z-index:1;display:inline-flex;align-items:center;gap:4px;height:24px;padding:0 10px;border-radius:999px;background:rgba(11,11,15,.62);color:#E6E6EA;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font-size:12px!important;line-height:1;letter-spacing:-.02em}
+@media (max-width:767px){.pfm-lockbadge{left:8px;top:8px;height:22px;padding:0 8px}}
