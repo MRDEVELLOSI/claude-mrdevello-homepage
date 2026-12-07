@@ -24,9 +24,9 @@
   sec.querySelectorAll('.pfm-lock').forEach((b) => b.addEventListener('click', () => {
     if (!toast) return;
     toast.innerHTML = LOCK + '<span></span>';
-    toast.lastChild.textContent = `${b.dataset.name} · 화면 미공개 프로젝트예요`;
+    toast.lastChild.textContent = '고객사와의 비밀유지 약속으로 화면은 공개하지 않아요';
     toast.classList.remove('is-on'); void toast.offsetWidth; toast.classList.add('is-on');
-    clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('is-on'), 2200);
+    clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('is-on'), 3000);
   }));
   if ('IntersectionObserver' in window) {
     new IntersectionObserver((en) => sec.classList.toggle('is-paused', !en[0].isIntersecting), { rootMargin: '100px 0px' }).observe(sec);

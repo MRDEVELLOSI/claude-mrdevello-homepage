@@ -106,3 +106,6 @@ button.pfm-card{width:100%;border:0;margin:0;font:inherit;text-align:left;cursor
 @media (max-width:767px){.pfm-lockbadge{left:8px;top:8px;height:22px;padding:0 8px}}
 /* 이미지 준비 전 빈 썸네일(블랭크) */
 .pfm-ph--blank{background:radial-gradient(100% 120% at 50% 0%,var(--t),rgba(18,18,23,0) 70%)}
+
+/* 잠금 안내 토스트: 모바일 줄바꿈 */
+@media (max-width:767px){.pfm-toast{white-space:normal;word-break:keep-all;width:max-content;border-radius:20px;line-height:1.4;text-wrap:balance}}
