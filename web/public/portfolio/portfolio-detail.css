@@ -206,3 +206,6 @@ main.pd-page .pd-hero.pd-hero--k4::before{display:none}
   .pd-nx-badge img{max-width:120px;max-height:40px}
 }
 @media (prefers-reduced-motion:reduce){.pd-nx-card,.pd-nx-ph,.pd-nx-ph>img,.pd-nx-gi,.pd-nx-name{transition:none}}
+/* 이미지 준비 전 빈 썸네일(블랭크) — 이미지가 오면 img 를 다시 넣으면 됨 */
+.pd-k4-bg--blank{background:radial-gradient(60% 70% at 72% 45%,var(--pd-glow1,rgba(255,255,255,.12)),transparent 70%),linear-gradient(160deg,#10131A,#07090D)}
+.pd-nx-ph--blank{background:radial-gradient(80% 90% at 70% 40%,color-mix(in srgb,var(--nx-accent) 40%,transparent),transparent 72%),linear-gradient(160deg,#1A1D24,#0E1015)}

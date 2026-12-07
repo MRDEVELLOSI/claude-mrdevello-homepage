@@ -104,3 +104,5 @@ button.pfm-card{width:100%;border:0;margin:0;font:inherit;text-align:left;cursor
 .pfm-card:hover .pfm-ph--photo img{transform:scale(1.04)}
 .pfm-lockbadge{position:absolute;left:12px;top:12px;z-index:1;display:inline-flex;align-items:center;gap:4px;height:24px;padding:0 10px;border-radius:999px;background:rgba(11,11,15,.62);color:#E6E6EA;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font-size:12px!important;line-height:1;letter-spacing:-.02em}
 @media (max-width:767px){.pfm-lockbadge{left:8px;top:8px;height:22px;padding:0 8px}}
+/* 이미지 준비 전 빈 썸네일(블랭크) */
+.pfm-ph--blank{background:radial-gradient(100% 120% at 50% 0%,var(--t),rgba(18,18,23,0) 70%)}
