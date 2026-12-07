@@ -28,7 +28,7 @@
 .pfm-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .pfm-name{color:#fff;letter-spacing:-.03em;line-height:1.5}
 .pfm-tag{color:#A8A8B0;white-space:nowrap}
-.pfm-desc{color:#A8A8B0;line-height:1.55}
+.pfm-desc{color:var(--dc,#A8A8B0);line-height:1.55}
 .pfm-card:hover .pfm-ph img{transform:translateY(-6px)}
 .pfm-card:hover .pfm-in{background:#16161c}
 .pfm-card:focus-visible{outline:2px solid #fff;outline-offset:3px}
