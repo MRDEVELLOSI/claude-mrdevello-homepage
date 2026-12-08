@@ -61,6 +61,7 @@
 .mf .mf-c{padding:26px 12px 26px 0}
 .mf .mf-ct{grid-column:1/-1}
 .mf .mf-info span{white-space:normal}
+.mf .mf-info span.mf-nw{white-space:nowrap}
 .mf .mf-info br{display:none}
 .mf .mf-info i.mf-mb{display:inline}
 }
